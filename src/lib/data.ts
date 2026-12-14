@@ -1,45 +1,45 @@
+const phone = "+91 7064719630";
+const digits = phone.replace(/\D/g, "");
+const street = "Plot 190/2972, E Canal Road, beside Shibani Enclave, Bomikhal";
+const postalCode = "751010";
+const openDays = ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+const sessions = [
+  { opens: "10:00", closes: "13:30" },
+  { opens: "17:00", closes: "20:30" },
+];
+
+function time(value: string) {
+  const [hour, minutes] = value.split(":");
+  return `${Number(hour) % 12 || 12}:${minutes} ${Number(hour) >= 12 ? "PM" : "AM"}`;
+}
+
 export const clinicInfo = {
-  name: "YourDentist Laser Dental Clinic",
-  tagline: "Your Smile, Our Passion",
-  description: "Advanced laser dental care in Bhubaneswar",
-  address:
-    "Plot 190/2972, E Canal Rd, beside SHIBANI ENCLAVE, Bomikhal, Bhubaneswar, Odisha",
-  mapUrl: "https://maps.app.goo.gl/V4AjCU2EzFhuXABy6",
-  phone: "+91 7064719630",
-  phoneLink: "tel:+917064719630",
-  whatsapp:
-    "https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.",
+  name: "YourDentist Dental Clinic",
+  street, postalCode,
+  address: `${street}, Bhubaneswar, Odisha ${postalCode}`,
+  mapUrl: "https://www.google.com/maps?cid=9814548482837352794",
+  directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=20.2858073%2C85.8612643",
+  fee: 200,
+  phone,
+  phoneLink: `tel:+${digits}`,
+  whatsapp: `https://wa.me/${digits}?text=Hi%2C%20I%20would%20like%20to%20request%20an%20appointment.`,
   email: "yourdentist27@gmail.com",
-  hours: {
-    tuesdayToSunday: {
-      morning: "10:00 AM - 1:30 PM",
-      evening: "5:00 PM - 8:30 PM",
-    },
-    monday: "Closed",
-  },
+  sessions, openDays,
+  days: "Tuesday–Sunday",
+  hours: sessions.map(({ opens, closes }) => `${time(opens)} – ${time(closes)}`).join(" · "),
+  closed: "Closed Mondays",
   copyright: "Crustsoft Solutions Pvt Ltd",
 };
 
 export const doctor = {
   name: "Dr. Arpita Dash",
-  title: "Dental Surgeon & Smile Specialist",
-  experience: "10+",
-  patients: "5000+",
-  procedures: "10000+",
-  image: "/images/gallery/Image-1.jpeg",
+  title: "Dentist",
+  image: "/images/gallery/1.jpg",
   bio: [
-    "With over a decade of expertise in dentistry, I am committed to providing exceptional care and crafting confident, healthy smiles. Specialising in Root Canal Treatment, Orthodontic Treatment with Braces and Aligners, advanced restorative procedures, Crowns Bridges and Fixed prosthesis, Aesthetic Dentistry, including Smile Designing etc, I blend cutting-edge techniques with a personalised approach to meet each patient's unique needs.",
-    "Whether it's restoring damaged teeth, or straightening your smile, we take pride in delivering results that enhance both function and aesthetics. My philosophy revolves around creating a comfortable environment where oral health thrives and patients leave with renewed confidence in their smiles.",
+    "Dr. Arpita Dash sees patients at YourDentist Dental Clinic in Bomikhal, Bhubaneswar.",
+    "Bring any previous dental reports and your questions. Ask about your options, the likely number of visits and the cost before deciding on treatment.",
   ],
-  philosophy:
-    "Creating a comfortable environment where oral health thrives and patients leave with renewed confidence in their smiles.",
-  specializations: [
-    "Root Canal Treatment",
-    "Orthodontic Treatment (Braces & Aligners)",
-    "Crowns, Bridges & Fixed Prosthesis",
-    "Aesthetic Dentistry",
-    "Smile Designing",
-  ],
+  specializations: ["Root canal treatment", "Braces and aligners", "Dental implants", "Crowns and bridges", "Preventive dental care"],
 };
 
 export const testimonials = [
@@ -94,19 +94,12 @@ export const testimonials = [
 ];
 
 export const galleryImages = [
-  { id: 2, src: "/images/gallery/Image-2.jpeg", alt: "Dental treatment room at YourDentist Laser Dental Clinic in Bhubaneswar" },
-  { id: 3, src: "/images/gallery/Image-3.jpeg", alt: "Advanced dental equipment at YourDentist clinic in Bhubaneswar" },
-  { id: 4, src: "/images/gallery/Image-5.jpeg", alt: "Sterilization area at YourDentist Laser Dental Clinic Bhubaneswar" },
-  { id: 5, src: "/images/gallery/Image-6.jpeg", alt: "Patient care at YourDentist dental clinic in Bhubaneswar" },
-  { id: 6, src: "/images/gallery/Image-7.jpeg", alt: "Consultation room at YourDentist Laser Dental Clinic Bhubaneswar" },
-  { id: 7, src: "/images/gallery/Image-8.jpeg", alt: "Advanced dental technology at YourDentist clinic in Bhubaneswar" },
-  { id: 8, src: "/images/gallery/Image-9.jpeg", alt: "Smile transformation results at YourDentist Laser Dental Clinic Bhubaneswar" },
-  { id: 9, src: "/images/gallery/Image-10.jpeg", alt: "Clinic interior at YourDentist Laser Dental Clinic in Bhubaneswar" },
-  { id: 10, src: "/images/gallery/Image-11.jpeg", alt: "Waiting area at YourDentist dental clinic in Bhubaneswar" },
-  { id: 11, src: "/images/gallery/Image-12.jpeg", alt: "Modern dental chair at YourDentist Laser Dental Clinic Bhubaneswar" },
-  { id: 12, src: "/images/gallery/image-13.jpg", alt: "Office view at YourDentist dental clinic in Bhubaneswar" },
-  { id: 13, src: "/images/gallery/image-14.jpg", alt: "Dental equipment detail at YourDentist Laser Dental Clinic Bhubaneswar" },
-  { id: 14, src: "/images/gallery/1.jpg", alt: "Clinic overview of YourDentist Laser Dental Clinic in Bhubaneswar" },
+  { id: 1, src: "/images/gallery/Image-2.jpeg", alt: "Reception at YourDentist in Bomikhal" },
+  { id: 2, src: "/images/gallery/Image-7.jpeg", alt: "Waiting area beside reception" },
+  { id: 3, src: "/images/gallery/Image-11.jpeg", alt: "Dental chair and examination light" },
+  { id: 4, src: "/images/gallery/Image-1.jpeg", alt: "Hallway leading to the treatment rooms" },
+  { id: 5, src: "/images/gallery/Image-10.jpeg", alt: "Seating in the waiting area" },
+  { id: 6, src: "/images/gallery/Image-9.jpeg", alt: "Inside a treatment room" },
 ];
 
 export const serviceVideos: Record<string, string> = {
@@ -174,56 +167,11 @@ export const talkVideos = [
 ];
 
 export const faqItems = [
-  {
-    question: "Is root canal treatment painful?",
-    answer:
-      "Modern root canal treatment is virtually painless. We use advanced anesthesia techniques to ensure your comfort throughout the procedure. Most patients report feeling no more discomfort than a routine filling.",
-  },
-  {
-    question: "How long do dental implants last?",
-    answer:
-      "With proper care and maintenance, dental implants can last a lifetime. Regular dental check-ups and good oral hygiene are essential for their longevity.",
-  },
-  {
-    question: "At what age should my child first visit a dentist?",
-    answer:
-      "The American Dental Association recommends that children have their first dental visit by their first birthday or within six months after their first tooth erupts.",
-  },
-  {
-    question: "How often should I get professional teeth cleaning?",
-    answer:
-      "We recommend professional cleaning every six months. However, some patients with gum disease may need more frequent visits as recommended by their dentist.",
-  },
-  {
-    question: "Are clear aligners as effective as braces?",
-    answer:
-      "Clear aligners are highly effective for mild to moderate orthodontic issues. For complex cases, traditional braces may be more suitable. A consultation will help determine the best option for you.",
-  },
-  {
-    question: "How long does teeth whitening last?",
-    answer:
-      "Professional teeth whitening results typically last 1-3 years, depending on your diet and oral hygiene habits. Avoiding staining foods and beverages can help maintain results longer.",
-  },
-  {
-    question: "Where is YourDentist Laser Dental Clinic located in Bhubaneswar?",
-    answer:
-      "YourDentist Laser Dental Clinic is located at Plot 190/2972, E Canal Rd, beside SHIBANI ENCLAVE, Bomikhal, Bhubaneswar, Odisha 751019. We are easily accessible from Saheed Nagar, Bapuji Nagar, Nayapalli, Rasulgarh, and other parts of Bhubaneswar.",
-  },
-  {
-    question: "Do you offer emergency dental care in Bhubaneswar?",
-    answer:
-      "Yes, we provide emergency dental care for urgent cases such as severe toothache, broken teeth, dental abscess, and knocked-out teeth. Call us at +91 7064719630 for emergency appointments during clinic hours.",
-  },
-  {
-    question: "What are the dental treatment costs in Bhubaneswar?",
-    answer:
-      "Dental treatment costs in Bhubaneswar vary by procedure. At YourDentist, root canal treatment starts from ₹3,000, braces from ₹25,000, dental implants from ₹15,000, and teeth whitening from ₹5,000. We offer transparent pricing with no hidden charges. Consultation is required for an exact quote.",
-  },
-  {
-    question: "How do I book an appointment at your Bhubaneswar dental clinic?",
-    answer:
-      "You can book an appointment at YourDentist Laser Dental Clinic by calling +91 7064719630, sending a WhatsApp message, or using our online booking form. We are open Tuesday to Sunday, 10:00 AM - 1:30 PM and 5:00 PM - 8:30 PM. Monday is closed.",
-  },
+  { question: "How much is a general dental check-up?", answer: `A general check-up with ${doctor.name} costs ₹${clinicInfo.fee}. Ask about any additional charges for investigations or treatment before proceeding.` },
+  { question: "Where is the clinic?", answer: `Our clinic is at ${clinicInfo.address}. Please use the Bomikhal address when planning your visit.` },
+  { question: "Is the clinic open on Sundays?", answer: `Yes. We see patients ${clinicInfo.days}, ${clinicInfo.hours}. ${clinicInfo.closed}.` },
+  { question: "How do I request a visit?", answer: `Call ${clinicInfo.phone} during clinic hours or send a WhatsApp request. Your appointment is booked once the team confirms a time.` },
+  { question: "Can I ask for a visit today?", answer: "Please call during clinic hours to check availability before travelling. WhatsApp messages may not be read immediately." },
 ];
 
 export const navLinks = [
@@ -238,7 +186,7 @@ export const navLinks = [
 
 export const serviceList = [
   { slug: "root-canal-treatment", title: "Root Canal Treatment", icon: "Heart" },
-  { slug: "orthodontic-treatment", title: "Orthodontic Treatment", icon: "AlignCenterHorizontal" },
+  { slug: "orthodontic-treatment", title: "Braces and Clear Aligners", icon: "AlignCenterHorizontal" },
   { slug: "crown-and-bridge", title: "Crown and Bridge", icon: "CircleDot" },
   { slug: "complete-removable-dentures", title: "Complete & Removable Dentures", icon: "Smile" },
   { slug: "oral-prophylaxis", title: "Oral Prophylaxis", icon: "Sparkles" },

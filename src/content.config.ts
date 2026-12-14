@@ -10,6 +10,7 @@ const blog = defineCollection({
     date: z.coerce.date(),
     readTime: z.string(),
     lastUpdated: z.coerce.date().optional(),
+    reviewedOn: z.coerce.date().optional(),
   }),
 });
 
@@ -18,7 +19,6 @@ const services = defineCollection({
   schema: z.object({
     title: z.string(),
     slug: z.string(),
-    priceRange: z.string().optional(),
     shortDescription: z.string(),
     icon: z.string(),
     benefits: z.array(z.string()),

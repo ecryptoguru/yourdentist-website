@@ -3,12 +3,13 @@ title: "Signs You Need a Root Canal — 7 Symptoms Not to Ignore"
 excerpt: "Severe tooth pain, sensitivity, and gum swelling may mean you need a root canal. Learn 7 warning signs and when to visit YourDentist Bhubaneswar."
 category: "Root Canal"
 date: 2026-07-28
-readTime: "7 min read"
+readTime: "6 min read"
+lastUpdated: 2026-12-15
 ---
 
 Root canal treatment is one of the most feared dental procedures, but the symptoms that lead to it are far worse than the treatment itself. If you recognise the warning signs early, you can save your tooth and avoid severe infection.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash sees patients every week who ignored early symptoms until the pain became unbearable. This article explains the seven main signs that you may need a root canal.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash sees patients every week who ignored early symptoms until the pain became unbearable. This article explains the seven main signs that you may need a root canal.
 
 ## 1. Severe tooth pain, especially when chewing or at night
 
@@ -60,7 +61,7 @@ If the infection is not treated, it can spread through the root tip into the bon
 
 Do not wait for the pain to go away on its own. Dental infections do not heal without treatment. Antibiotics may reduce swelling temporarily, but they do not remove the source of infection inside the tooth.
 
-Call YourDentist Laser Dental Clinic in Bhubaneswar as soon as possible. We will take an X-ray, test the tooth, and let you know whether root canal treatment can save it.
+Call YourDentist Dental Clinic in Bhubaneswar as soon as possible. We will take an X-ray, test the tooth, and let you know whether root canal treatment can save it.
 
 ## Root canal diagnosis at YourDentist Bhubaneswar
 
@@ -79,13 +80,6 @@ Based on this, we will recommend the most appropriate treatment.
 Yes, in most cases. Root canal treatment removes the infected pulp and seals the tooth. A crown placed afterward protects the tooth and restores function. This is almost always better than extraction, which leads to bone loss and shifting of neighbouring teeth.
 
 ## Cost of root canal treatment at YourDentist Bhubaneswar
-
-| Tooth type | Cost range (INR) |
-| --- | --- |
-| Front tooth | ₹4,000 - ₹5,000 |
-| Premolar | ₹4,000 - ₹6,000 |
-| Molar | ₹5,000 - ₹8,000 |
-| Laser-assisted single-sitting RCT | ₹6,000 - ₹10,000 |
 
 The cost does not include the crown. We provide a written estimate before treatment.
 
@@ -106,7 +100,7 @@ A root canal done early is usually simpler, more comfortable, and more successfu
 - Single-sitting root canal treatment for most cases.
 - Laser-assisted disinfection for better outcomes.
 - Digital X-rays for accurate diagnosis.
-- Painless anesthesia techniques.
+- More comfortable anesthesia techniques.
 - Central Bomikhal location for patients across Bhubaneswar.
 - Transparent pricing and flexible payment options.
 
@@ -136,5 +130,3 @@ Antibiotics may reduce symptoms temporarily, but they do not remove the infected
 
 ### What happens if I ignore the symptoms?
 The infection can spread, cause severe pain, damage bone, and may require extraction or hospital treatment in extreme cases.
-
-If you have any of these warning signs, do not wait. Call YourDentist Laser Dental Clinic in Bhubaneswar at +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.) for an urgent consultation.

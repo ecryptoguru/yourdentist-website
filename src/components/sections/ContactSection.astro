@@ -65,7 +65,7 @@ const InfoHeading = hideHeader ? 'h2' : 'h3';
                 </div>
                 <div>
                   <p class="text-xs text-slate-500 dark:text-warm-400 mb-0.5 tracking-wide uppercase">Address</p>
-                  <a href={clinicInfo.mapUrl} target="_blank" rel="noopener noreferrer" class="text-slate-900 dark:text-warm-100 font-medium hover:text-teal-700 dark:hover:text-teal-400 transition-colors text-[15px] leading-relaxed">{clinicInfo.address}</a>
+                  <a href={clinicInfo.directionsUrl} target="_blank" rel="noopener noreferrer" class="text-slate-900 dark:text-warm-100 font-medium hover:text-teal-700 dark:hover:text-teal-400 transition-colors text-[15px] leading-relaxed">{clinicInfo.address}</a>
                 </div>
               </li>
               <li class="flex items-start gap-4">
@@ -75,10 +75,9 @@ const InfoHeading = hideHeader ? 'h2' : 'h3';
                 <div>
                   <p class="text-xs text-slate-500 dark:text-warm-400 mb-0.5 tracking-wide uppercase">Opening Hours</p>
                   <div class="text-slate-900 dark:text-warm-100 text-[15px]">
-                    <p>Tuesday - Sunday</p>
-                    <p class="text-slate-500 dark:text-warm-400 text-sm">Morning: {clinicInfo.hours.tuesdayToSunday.morning}</p>
-                    <p class="text-slate-500 dark:text-warm-400 text-sm">Evening: {clinicInfo.hours.tuesdayToSunday.evening}</p>
-                    <p class="text-slate-500 dark:text-warm-400 text-sm mt-1">Monday: Closed</p>
+                    <p>{clinicInfo.days}</p>
+                    <p class="text-slate-500 dark:text-warm-400 text-sm">{clinicInfo.hours}</p>
+                    <p class="text-slate-500 dark:text-warm-400 text-sm mt-1">{clinicInfo.closed}</p>
                   </div>
                 </div>
               </li>
@@ -87,7 +86,7 @@ const InfoHeading = hideHeader ? 'h2' : 'h3';
 
           <a href={clinicInfo.whatsapp} target="_blank" rel="noopener noreferrer" class="btn-premium w-full bg-teal-700 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white gap-2 py-6 text-base rounded-lg font-medium transition-all duration-300 shadow-none hover:shadow-premium-lg inline-flex items-center justify-center">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-            Book Appointment via WhatsApp
+            Request a visit on WhatsApp
         </a>
         </div>
       </div>
@@ -103,7 +102,7 @@ const InfoHeading = hideHeader ? 'h2' : 'h3';
             allowfullscreen
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
-            title="YourDentist Laser Dental Clinic Location on Google Maps"
+            title="YourDentist Dental Clinic Location on Google Maps"
             class="block"
           ></iframe>
         </div>

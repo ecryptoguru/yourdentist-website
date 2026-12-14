@@ -4,11 +4,12 @@ excerpt: "Early dental visits protect your child's smile for life. Learn the rig
 category: "Paediatric Dentistry"
 date: 2026-06-17
 readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 Many parents in Bhubaneswar wait until a child complains of tooth pain before visiting a dentist. By then, a small problem may have become a bigger one. The first dental visit should happen by the time the first tooth appears or by the child's first birthday, whichever comes first, and it should be a positive, low-stress experience.
 
-At YourDentist Laser Dental Clinic, we work with parents to make children's dentistry comfortable and educational. Dr. Arpita Dash believes that a child's first impression of the dentist shapes their attitude for years.
+At YourDentist Dental Clinic, we work with parents to make children's dentistry comfortable and educational. Dr. Arpita Dash believes that a child's first impression of the dentist shapes their attitude for years.
 
 ## When should your child first see a dentist?
 
@@ -120,13 +121,6 @@ Yes, in the right amount. Fluoride toothpaste should be used in a small amount, 
 
 ## Cost of paediatric dental visits in Bhubaneswar
 
-| Service | Cost range (INR) |
-| --- | --- |
-| Child dental checkup | ₹300 - ₹800 |
-| Cleaning and fluoride | ₹800 - ₹2,000 |
-| Dental sealant | ₹500 - ₹1,500 per tooth |
-| Paediatric filling | ₹800 - ₹2,500 |
-
 These are general ranges. We provide exact costs after examination.
 
 ## Related dental services at YourDentist
@@ -155,5 +149,3 @@ Yes. Untreated cavities in baby teeth can cause pain, infection, and problems wi
 
 ### How can I make brushing fun for my child?
 Use a timer, a favourite song, a reward chart, or an app. Let your child choose a toothbrush with their favourite character.
-
-Give your child the best start for lifelong oral health. Book a paediatric dental visit at YourDentist Laser Dental Clinic in Bhubaneswar. Call +91 7064719630 or [WhatsApp us](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.) today.

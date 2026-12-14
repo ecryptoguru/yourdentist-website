@@ -1,16 +1,19 @@
 ---
 title: "Dental Emergency in Bhubaneswar — What Counts and Where to Go"
-excerpt: "Know what qualifies as a dental emergency and where to get urgent care in Bhubaneswar. YourDentist offers same-day emergency appointments."
+excerpt: "Know what qualifies as a dental emergency and where to get urgent care in Bhubaneswar. Call during opening hours to check availability."
 category: "General Dental Health"
 date: 2025-12-23
 readTime: "8 min read"
+lastUpdated: 2026-12-15
 ---
+
+**For heavy bleeding that will not stop or severe swelling affecting breathing, seek emergency hospital care immediately.** Do not wait for a clinic reply. [NHS emergency dental guidance](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/)
 
 Dental emergencies can happen at any time and often cause severe pain or anxiety. Knowing what counts as a dental emergency and where to go can save your tooth and prevent complications. Studies show that about 22% of people experience a dental emergency each year, yet many are unprepared when it happens.
 
 In Bhubaneswar, many patients are unsure whether their dental problem requires immediate attention or can wait for a regular appointment. Delaying treatment for true emergencies like a knocked-out tooth or abscess can lead to permanent tooth loss or serious infections. Knowing what to do and where to go before an emergency occurs can make all the difference. Having a trusted emergency dentist in Bhubaneswar saved in your contacts ensures quick access when you need it most.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash provides same-day emergency dental care for urgent cases, ensuring patients get prompt relief from pain and the best chance of saving damaged teeth.
+[Check clinic hours](/contact/) and call to ask about availability. Do not wait for a WhatsApp reply in an emergency.
 
 ## What is a dental emergency?
 
@@ -93,7 +96,7 @@ Go to the hospital emergency department if you have:
 
 ## Emergency dental services at YourDentist
 
-We provide same-day appointments for:
+Call during opening hours to check availability for:
 
 - Severe toothache
 - Knocked-out teeth
@@ -103,16 +106,6 @@ We provide same-day appointments for:
 - Broken braces or wires
 - Soft tissue injuries
 - Swelling and infections
-
-## Emergency dental cost in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Emergency consultation | ₹500 - ₹1,000 |
-| Filling | ₹1,000 - ₹5,000 |
-| Root canal | ₹4,000 - ₹10,000 |
-| Extraction | ₹1,000 - ₹3,000 |
-| Re-cementing crown | ₹500 - ₹2,000 |
 
 ## Preventing dental emergencies
 
@@ -142,16 +135,6 @@ Following this guide during emergencies helps preserve teeth and prevent complic
 
 ## Emergency dental costs and insurance
 
-| Treatment | Cost (INR) | Insurance coverage | Time needed |
-| --- | --- | --- | --- |
-| Emergency consultation | ₹500 - ₹1,000 | Sometimes | 30 minutes |
-| Emergency filling | ₹1,000 - ₹5,000 | Partial | 30 to 60 minutes |
-| Emergency root canal | ₹4,000 - ₹10,000 | Partial | 60 to 90 minutes |
-| Emergency extraction | ₹1000 - ₹3,000 | Sometimes | 30 to 60 minutes |
-| Re-cementing crown | ₹500 - ₹2,000 | Sometimes | 30 minutes |
-| Abscess drainage | ₹1,000 - ₹5,000 | Sometimes | 45 to 60 minutes |
-| Tooth reimplantation | ₹2,000 - ₹8,000 | Sometimes | 60 to 90 minutes |
-
 We provide detailed bills for insurance submission. Emergency treatment is often partially covered, especially for infections and trauma.
 
 ## Dental emergency kit for home
@@ -173,9 +156,9 @@ Having these supplies ready can help you act quickly in a dental emergency and i
 
 ## Why choose YourDentist for emergency dental care
 
-- Same-day emergency appointments.
+- Same-day visits subject to availability.
 - Experienced dentist, Dr. Arpita Dash.
-- Painless treatment for urgent cases.
+- More comfortable treatment for urgent cases.
 - Modern equipment for accurate diagnosis.
 - Transparent pricing.
 - Central Bomikhal location.
@@ -199,10 +182,7 @@ Go to the hospital if you have difficulty breathing, severe swelling, high fever
 Within 30 to 60 minutes for the best chance of saving the tooth.
 
 ### Does YourDentist offer same-day emergency appointments?
-Yes, we offer same-day appointments for dental emergencies. Call +91 7064719630.
-
-### How much does emergency dental treatment cost?
-Costs depend on the treatment. Emergency consultations start from ₹500 at YourDentist.
+Please call during opening hours to check availability.
 
 ### What should I do if my tooth is knocked out?
 Pick up the tooth by the crown (not the root), rinse gently with milk or saline, try to place it back in the socket, and get to a dentist within 30 to 60 minutes.
@@ -214,15 +194,13 @@ If there is no severe pain or bleeding, a broken tooth may wait until the next d
 A lost filling is not always an emergency, but it can cause sensitivity and pain. See a dentist within 1 to 2 days to prevent further damage to the tooth.
 
 ### Does YourDentist handle dental emergencies on weekends?
-Yes, YourDentist offers emergency appointments including weekends. Call +91 7064719630 for urgent care.
+Yes, YourDentist offers emergency appointments including weekends. Call [the clinic](/contact/) for urgent care.
 
 ### What should I do if I cannot reach a dentist immediately?
-If you cannot reach Dr. Dash immediately, go to the nearest hospital emergency department if you have severe swelling, difficulty breathing, or uncontrolled bleeding. For less severe emergencies, take pain medication, apply cold compresses, and keep calling the clinic. Save +91 7064719630 in your phone for quick access.
+If you cannot reach Dr. Dash immediately, go to the nearest hospital emergency department if you have severe swelling, difficulty breathing, or uncontrolled bleeding. For less severe emergencies, take pain medication, apply cold compresses, and keep calling the clinic. Save [the clinic](/contact/) in your phone for quick access.
 
 ### Can children have dental emergencies?
 Yes, children frequently have dental emergencies from falls, sports injuries, and toothaches. If a child's baby tooth is knocked out, do not try to reimplant it. If a permanent tooth is knocked out, follow the same steps as for adults and see Dr. Dash immediately.
 
 ### How can I prevent dental emergencies during sports?
 Wear a custom-fitted mouthguard from Dr. Dash. Over-the-counter mouthguards offer some protection, but custom mouthguards fit better and provide superior protection against knocked-out teeth, broken teeth, and soft tissue injuries.
-
-For emergency dental care in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

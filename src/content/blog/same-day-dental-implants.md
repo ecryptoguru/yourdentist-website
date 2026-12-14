@@ -3,14 +3,15 @@ title: "Same-Day Dental Implants — Immediate Tooth Replacement Guide"
 excerpt: "Same-day dental implants place an implant and temporary tooth in one visit. Learn who qualifies, the procedure, cost, and risks at YourDentist Bhubaneswar."
 category: "Dental Implants"
 date: 2026-07-17
-readTime: "8 min read"
+readTime: "6 min read"
+lastUpdated: 2026-12-15
 ---
 
 Same-day dental implants, also called immediate implants, place the implant and a temporary tooth in a single visit. This means you walk out of the clinic with a replacement tooth the same day your natural tooth is removed, or the same day your implant is placed. Immediate implants have a success rate of approximately 90 to 95% when case selection is done properly.
 
 In Bhubaneswar, many patients are drawn to same-day implants because they want to avoid having a visible gap in their smile. This is especially important for front teeth and for professionals who interact with people regularly. However, same-day implants are not suitable for everyone and require careful evaluation.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash offers same-day implants for suitable candidates, using CBCT-guided planning to ensure the best possible outcomes.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash offers same-day implants for suitable candidates, using CBCT-guided planning to ensure the best possible outcomes.
 
 ## What are same-day dental implants?
 
@@ -79,10 +80,7 @@ Once healing is complete, the temporary crown is replaced with a permanent crown
 
 | Procedure | Cost range (INR) |
 | --- | --- |
-| Same-day implant (single tooth) | ₹30,000 - ₹55,000 |
-| Same-day implant with extraction | ₹35,000 - ₹60,000 |
 | Temporary crown | Included in package |
-| Permanent crown (zirconia) | ₹12,000 - ₹20,000 |
 
 ## Risks of same-day implants
 
@@ -146,7 +144,7 @@ Dr. Dash evaluates all these factors before recommending same-day implants.
 
 ## Related dental services at YourDentist
 
-- [Dental implants](/services/dental-implants/) — permanent tooth replacement
+- [Dental implants](/services/dental-implants/) — options for missing teeth
 - [Crown and bridge](/services/crown-and-bridge/) — implant crowns and bridges
 - [Teeth extraction](/services/teeth-extraction/) — extraction with immediate implant
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — smile designing with implants
@@ -155,9 +153,6 @@ Dr. Dash evaluates all these factors before recommending same-day implants.
 
 ### Can I get a dental implant the same day as extraction?
 Yes, in suitable cases. Dr. Dash will assess your bone and gum condition to determine if same-day implant is possible.
-
-### How much does a same-day implant cost in Bhubaneswar?
-A same-day implant costs ₹30,000 to ₹55,000 at YourDentist, including the temporary crown.
 
 ### Is same-day implant safe?
 Yes, when done by an experienced dentist on a suitable candidate. The success rate is slightly lower than traditional implants but still high.
@@ -179,5 +174,3 @@ Same-day implants cost slightly more due to the immediate temporary crown and mo
 
 ### Can I get same-day implants for multiple teeth?
 Yes, in some cases multiple teeth can be replaced with same-day implants. Dr. Dash will assess whether you are a suitable candidate based on bone quality and overall oral health.
-
-For a same-day implant consultation in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

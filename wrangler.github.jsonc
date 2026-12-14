@@ -3,7 +3,13 @@
   "name": "yourdentist-website",
   "compatibility_date": "2026-07-16",
   "account_id": "9a2d4aa85b83718699d0a955373d487b",
+  "main": "worker.mjs",
+  "durable_objects": { "bindings": [{ "name": "COUNTS", "class_name": "VisitCounts" }] },
+  "migrations": [{ "tag": "v1-visit-counts", "new_sqlite_classes": ["VisitCounts"] }],
+  "ratelimits": [{ "name": "VISIT_LIMIT", "namespace_id": "706471", "simple": { "limit": 20, "period": 60 } }],
   "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "directory": "./dist",
     "not_found_handling": "404-page"
   },

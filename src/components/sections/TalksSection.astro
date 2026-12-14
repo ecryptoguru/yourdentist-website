@@ -7,10 +7,10 @@ import { talkVideos } from '@/lib/data';
     <div class="text-center mb-16 lg:mb-20 reveal">
       <span class="text-teal-700 dark:text-teal-400 font-medium text-sm tracking-[0.15em] uppercase">Dr. Arpita's Talk</span>
       <h2 class="font-heading text-4xl sm:text-[42px] font-semibold text-slate-900 dark:text-warm-100 mt-4 mb-5 tracking-tight leading-[1.1]">
-        Expert <span class="text-gradient-teal">Insights</span>
+        Meet Dr. Dash and see the clinic
       </h2>
       <p class="text-slate-500 dark:text-warm-400 max-w-2xl mx-auto text-[15px] leading-relaxed">
-        Watch Dr. Arpita share valuable dental health information and treatment insights.
+        Watch a clinic tour or browse our Odia dental health videos.
       </p>
     </div>
 
@@ -25,7 +25,7 @@ import { talkVideos } from '@/lib/data';
             <div class="relative aspect-video bg-slate-900 rounded-xl overflow-hidden mb-4 border border-slate-200/40 dark:border-warm-600 shadow-premium group-hover:shadow-premium-hover transition-all duration-300">
               <video
                 src={video.src}
-                preload="metadata"
+                preload="none" poster={video.src.replace("/videos/", "/images/posters/").replace(".mp4", ".jpg")}
                 muted
                 playsinline
                 class="object-cover w-full h-full opacity-90 group-hover:opacity-100 transition-opacity duration-300"
@@ -64,15 +64,6 @@ import { talkVideos } from '@/lib/data';
 </div>
 
 <script>
-  // Thumbnail videos - set to first frame
-  document.querySelectorAll('[data-thumb-video]').forEach((v) => {
-    const el = v as HTMLVideoElement;
-    el.addEventListener('loadedmetadata', () => {
-      el.currentTime = 0.1;
-      el.pause();
-    });
-  });
-
   const modal = document.getElementById('video-modal');
   const player = document.getElementById('video-player') as HTMLVideoElement;
 

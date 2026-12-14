@@ -4,13 +4,14 @@ excerpt: "Seniors face unique dental challenges like dry mouth, gum disease, and
 category: "General Dental Health"
 date: 2025-12-01
 readTime: "8 min read"
+lastUpdated: 2026-12-15
 ---
 
 As we age, our oral health needs change. Seniors are more likely to experience dry mouth, gum disease, tooth decay, and tooth loss. In India, a significant number of adults over 60 have lost most or all of their natural teeth, often due to decades of untreated dental problems. The WHO reports that nearly 30% of adults aged 65 to 74 have lost all their natural teeth, highlighting the need for better senior dental care.
 
 In Bhubaneswar, many seniors neglect dental care due to mobility issues, cost concerns, or the belief that tooth loss is a normal part of ageing. However, with modern dental care, it is entirely possible to keep most or all of your natural teeth well into your 70s and 80s. Family members often play a key role in encouraging seniors to seek dental care.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash provides gentle, senior-friendly dental care tailored to the unique needs of older adults, including those with medical conditions like diabetes, hypertension, and arthritis.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash provides gentle, senior-friendly dental care tailored to the unique needs of older adults, including those with medical conditions like diabetes, hypertension, and arthritis.
 
 ## Common dental problems in seniors
 
@@ -97,17 +98,6 @@ Smoking and tobacco increase the risk of gum disease, tooth loss, and oral cance
 - Soak in water or solution when not in use
 - Visit the dentist if dentures feel loose or cause sores
 
-## Cost of senior dental care in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Senior dental checkup | ₹300 - ₹1,000 |
-| Cleaning | ₹800 - ₹2,000 |
-| Filling | ₹1,000 - ₹5,000 |
-| Crown | ₹4,000 - ₹18,000 |
-| Denture | ₹10,000 - ₹50,000 |
-| Dental implant | ₹15,000 - ₹50,000 |
-
 ## Why dental health matters for overall health in seniors
 
 Poor oral health in seniors is linked to:
@@ -173,7 +163,7 @@ Dr. Dash can recommend specific adaptive tools based on each senior patient's in
 ## Related dental services at YourDentist
 
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning and scaling
-- [Dental implants](/services/dental-implants/) — permanent tooth replacement
+- [Dental implants](/services/dental-implants/) — options for missing teeth
 - [Complete dentures](/services/complete-removable-dentures/) — full and partial dentures
 - [Crown and bridge](/services/crown-and-bridge/) — crowns and bridges
 
@@ -214,5 +204,3 @@ Caregivers should ensure seniors brush twice daily, attend dental checkups every
 
 ### Are dental implants safe for seniors with heart conditions?
 In most cases, yes. Dr. Dash will review your medical history and consult with your cardiologist if needed. Antibiotic prophylaxis may be recommended for certain heart conditions. The implant procedure is minimally invasive and well tolerated by older adults.
-
-For senior dental care in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

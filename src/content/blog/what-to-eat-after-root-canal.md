@@ -4,13 +4,14 @@ excerpt: "After a root canal, your tooth needs gentle care. This 7-day diet guid
 category: "Root Canal"
 date: 2026-09-13
 readTime: "8 min read"
+lastUpdated: 2026-12-15
 ---
 
 After root canal treatment, your tooth and surrounding gum need time to settle. The right diet helps healing and prevents damage to the treated tooth. The wrong food can dislodge the temporary filling, irritate the gum, or cause pain. Studies show that proper post-treatment diet and care can reduce recovery time by up to 40%.
 
 In Bhubaneswar, many patients are unsure about what to eat after a root canal and end up either eating too soon, choosing the wrong foods, or skipping meals altogether. This guide makes it simple with a day-by-day plan using foods commonly available in Bhubaneswar.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash and her team give every patient clear aftercare instructions, including what to eat. This 7-day diet guide will help you recover smoothly.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash and her team give every patient clear aftercare instructions, including what to eat. This 7-day diet guide will help you recover smoothly.
 
 ## What to eat on day 1 after a root canal
 
@@ -170,7 +171,7 @@ Following this progression ensures the treated tooth heals properly without unne
 
 ## Related dental services at YourDentist
 
-- [Root canal treatment](/services/root-canal-treatment/) — painless RCT with aftercare support
+- [Root canal treatment](/services/root-canal-treatment/) — what happens during RCT with aftercare support
 - [Crown and bridge](/services/crown-and-bridge/) — permanent crown after root canal
 - [Dental restoration](/services/dental-restoration/) — fillings and temporary restorations
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning and checkups after recovery
@@ -199,12 +200,10 @@ After the permanent crown is placed, you can eat most hard foods. Until then, be
 Avoid alcohol for at least 48 hours after treatment, especially if you are taking pain medication or antibiotics. Alcohol can interfere with healing and medication effectiveness.
 
 ### What if my temporary filling falls out while eating?
-Call YourDentist immediately at +91 7064719630. Do not eat on that side and avoid hard or sticky foods. We will schedule a same-day appointment to replace the filling and protect the tooth.
+[Contact the clinic](/contact/) during opening hours. Do not eat on that side and avoid hard or sticky foods. Please confirm a time before travelling.
 
 ### Can I eat non-vegetarian food after a root canal?
 Yes, but wait until day 3 or 4. Start with tender, well-cooked fish or chicken. Avoid chewy meats, bones, and hard pieces until the permanent crown is placed.
 
 ### Is it normal to have no appetite after a root canal?
 Yes, mild discomfort and medication can reduce appetite. Eat small, frequent meals of soft, nutritious foods like dal, yogurt, and smoothies. Stay hydrated with plenty of water.
-
-For more guidance on recovery after root canal treatment, contact YourDentist Laser Dental Clinic in Bhubaneswar at +91 7064719630 or [WhatsApp us](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

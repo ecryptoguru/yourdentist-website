@@ -1,7 +1,6 @@
 ---
 title: "Aesthetic Dentistry"
 slug: "aesthetic-dentistry"
-priceRange: "₹10,000 – ₹50,000"
 shortDescription: "Smile makeover and cosmetic procedures for your dream smile."
 icon: "Palette"
 benefits:
@@ -30,7 +29,3 @@ Our smile designing process uses digital technology to analyze your facial propo
 ## Veneers and Composite Bonding
 
 Dental veneers are ultra-thin shells bonded to the front of teeth to correct discoloration, chips, gaps, and minor misalignment. Composite bonding uses tooth-colored resin to repair chips and reshape teeth in a single visit. Both procedures deliver dramatic aesthetic improvements.
-
-## Cost of Aesthetic Dentistry in Bhubaneswar
-
-Aesthetic dentistry costs in Bhubaneswar vary widely based on the procedures involved. Veneers start from ₹10,000 per tooth, while a complete smile makeover can range from ₹10,000 to ₹50,000. We provide detailed treatment plans with transparent pricing.

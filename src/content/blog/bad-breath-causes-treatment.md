@@ -3,14 +3,15 @@ title: "Bad Breath Causes and Treatment — How to Get Rid of Halitosis"
 excerpt: "Bad breath or halitosis can be embarrassing. Learn the causes, home remedies, and professional treatments available at YourDentist Bhubaneswar."
 category: "Oral Hygiene"
 date: 2025-09-15
-readTime: "8 min read"
+readTime: "6 min read"
+lastUpdated: 2026-12-15
 ---
 
 Bad breath, also called halitosis, is a common problem that affects confidence and social interactions. In most cases, it originates in the mouth from bacteria, food particles, or gum disease. The good news is that bad breath is usually treatable. Studies estimate that up to 50% of adults experience bad breath at some point, with tongue coating and gum disease being the most common causes.
 
 In Bhubaneswar, many people with bad breath are unaware they have it, or they try to mask it with mouthwash instead of treating the underlying cause. Bad breath can strain personal and professional relationships. Identifying and treating the root cause is far more effective than temporary fixes.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps patients identify the cause of bad breath and treat it effectively through professional cleaning, gum disease treatment, and personalised oral hygiene guidance.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps patients identify the cause of bad breath and treat it effectively through professional cleaning, gum disease treatment, and personalised oral hygiene guidance.
 
 ## Common causes of bad breath
 
@@ -152,15 +153,6 @@ Most bad breath originates in the mouth. If dental treatment does not resolve it
 
 Following this routine consistently prevents most cases of bad breath.
 
-## Bad breath treatment cost in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Professional cleaning | ₹1,000 - ₹2,000 |
-| Deep cleaning for gum disease | ₹1,500 - ₹4,000 |
-| Cavity filling | ₹1,000 - ₹3,000 |
-| Laser gum therapy | ₹4,000 - ₹8,000 |
-
 ## Why choose YourDentist for bad breath treatment
 
 - Comprehensive oral examination to find the cause.
@@ -205,5 +197,3 @@ Yes, many medications cause dry mouth, which leads to bad breath. If you suspect
 
 ### Is bad breath hereditary?
 No, bad breath is not hereditary. However, some genetic conditions can affect oral bacteria balance. Good oral hygiene prevents bad breath regardless of genetics.
-
-For bad breath treatment in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

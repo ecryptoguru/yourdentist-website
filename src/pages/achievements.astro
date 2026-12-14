@@ -3,12 +3,15 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import { achievementPhotos, achievementNarrative } from '@/lib/data';
+import { achievementPhotos } from '@/lib/data';
+
+// Only publish cases after clinical and publication consent checks.
+const approvedCases: number[] = [];
 ---
 
 <BaseLayout
-  title="Dental Care Achievements in Bhubaneswar | YourDentist Laser Dental Clinic"
-  description="Discover the achievements and milestones of YourDentist Laser Dental Clinic in Bhubaneswar. 10+ years of excellence, 5,000+ happy patients, and 10,000+ procedures completed."
+  title="Dental Care Achievements in Bhubaneswar | YourDentist Dental Clinic"
+  description="Visit YourDentist Dental Clinic in Bomikhal, Bhubaneswar. Meet Dr. Arpita Dash and contact the clinic."
 >
   <Header />
   <main class="flex-1 pt-36">
@@ -20,18 +23,18 @@ import { achievementPhotos, achievementNarrative } from '@/lib/data';
           Our <span class="text-gradient-teal">Achievements</span>
         </h1>
         <p class="text-slate-500 dark:text-warm-400 max-w-2xl mx-auto text-[15px] leading-relaxed">
-          Milestones that reflect our commitment to excellence in dental care.
+          Explore our treatment guides and discuss your options with Dr. Dash.
         </p>
       </div>
 
       <div class="max-w-4xl mx-auto mb-16 lg:mb-20 reveal">
         <div class="prose prose-slate dark:prose-invert max-w-none text-[15px] leading-[1.75] text-slate-600 dark:text-warm-300">
-          <p>{achievementNarrative}</p>
+          <a href="/services/" class="underline">Explore dental services</a>
         </div>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-        {achievementPhotos.map((photo, i) => (
+        {achievementPhotos.filter(photo => approvedCases.includes(photo.id)).map((photo, i) => (
           <div class="stagger-item" style={`transition-delay: ${Math.min(i * 0.08, 0.6)}s`}>
             <button
               data-lightbox-src={photo.src}

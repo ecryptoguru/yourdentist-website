@@ -1,7 +1,6 @@
 ---
 title: "Dental Restoration"
 slug: "dental-restoration"
-priceRange: "₹1,000 – ₹5,000"
 shortDescription: "Fillings, inlays, and onlays to repair damaged teeth."
 icon: "Hammer"
 benefits:
@@ -17,7 +16,7 @@ process:
   - "Bite adjustment"
 ---
 
-We restore damaged teeth at YourDentist Laser Dental Clinic in Bhubaneswar using tooth-colored fillings, inlays, and onlays. Our restorations are both functional and aesthetic, ensuring your teeth look natural while being fully protected from further damage.
+We restore damaged teeth at YourDentist Dental Clinic in Bhubaneswar using tooth-colored fillings, inlays, and onlays. Our restorations are both functional and aesthetic, ensuring your teeth look natural while being fully protected from further damage.
 
 ## What is Dental Restoration?
 
@@ -30,7 +29,3 @@ We use composite resin and glass ionomer materials that match your natural tooth
 ## Why Timely Restoration Matters
 
 Untreated cavities progress deeper into the tooth, eventually reaching the pulp and causing pain and infection. Early restoration prevents the need for more extensive treatments like root canals or extractions. Regular dental check-ups at our Bhubaneswar clinic help detect cavities early.
-
-## Cost of Dental Restoration in Bhubaneswar
-
-Dental restoration costs in Bhubaneswar range from ₹1,000 for basic fillings to ₹5,000 for inlays and onlays. The cost depends on the material used, the size of the restoration, and the tooth's location.

@@ -1,7 +1,6 @@
 ---
 title: "Laser Dentistry"
 slug: "laser-dentistry"
-priceRange: "₹2,000 – ₹10,000"
 shortDescription: "Advanced laser-assisted procedures for precision and comfort."
 icon: "Zap"
 benefits:
@@ -16,7 +15,7 @@ process:
   - "Post-treatment care"
 ---
 
-Experience the future of dental care with laser dentistry at YourDentist Laser Dental Clinic in Bhubaneswar. Lasers allow for more precise, less invasive procedures with reduced bleeding, swelling, and discomfort compared to traditional methods.
+Experience the future of dental care with laser dentistry at YourDentist Dental Clinic in Bhubaneswar. Lasers allow for more precise, less invasive procedures with reduced bleeding, swelling, and discomfort compared to traditional methods.
 
 ## What is Laser Dentistry?
 
@@ -28,8 +27,8 @@ Laser dentistry offers several benefits over conventional methods: minimal bleed
 
 ## Laser Procedures Available in Bhubaneswar
 
-At YourDentist, we use laser technology for gum contouring, cavity treatment, teeth whitening activation, periodontal therapy, and soft tissue surgeries. Laser-assisted root canal treatment is one of our specialties, providing superior cleaning and disinfection of root canals.
+At YourDentist, we use laser technology for gum contouring, cavity treatment, teeth whitening activation, periodontal therapy, and soft tissue surgeries. Ask whether a laser is appropriate for your case.
 
 ## Is Laser Dentistry Right for You?
 
-Most patients are excellent candidates for laser dental treatment. During your consultation at our Bhubaneswar clinic, Dr. Arpita Dash will assess your condition and recommend the most appropriate laser procedure for your needs.
+During your consultation at our Bhubaneswar clinic, Dr. Arpita Dash will assess your condition and recommend the most appropriate laser procedure for your needs.

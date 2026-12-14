@@ -1,24 +1,15 @@
 ---
 title: "Teeth Whitening Cost in Bhubaneswar — Laser vs Chemical Guide"
-excerpt: "Teeth whitening in Bhubaneswar costs ₹5,000 to ₹12,000. Compare laser and chemical whitening prices, results, and options at YourDentist."
+excerpt: "Compare what is included in an estimate for teeth whitening and what to ask at your consultation."
 category: "Cosmetic Dentistry"
 date: 2026-08-15
-readTime: "7 min read"
+readTime: "6 min read"
+lastUpdated: 2026-12-15
 ---
-
-Teeth whitening is one of the most requested cosmetic dental treatments. It is affordable, quick, and can dramatically improve your smile. In Bhubaneswar, professional teeth whitening costs ₹5,000 to ₹12,000 depending on the method used. Teeth whitening is the most popular cosmetic dental procedure worldwide, with demand growing rapidly in India.
 
 In Bhubaneswar, many people try over-the-counter whitening products that are often ineffective or can damage enamel. Professional whitening at a dental clinic is safer, more effective, and provides longer-lasting results. With the rise of social media and video calls, more people in Bhubaneswar are seeking brighter smiles.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash offers both laser and chemical whitening options, tailored to each patient's needs and budget.
-
-## Types of teeth whitening
-
-| Type | Method | Cost (INR) | Time | Results |
-| --- | --- | --- | --- | --- |
-| Laser whitening | Laser activates whitening gel | ₹8,000 - ₹12,000 | 60 to 90 min | 5 to 8 shades |
-| Chemical whitening | Gel applied with trays | ₹5,000 - ₹8,000 | 2 to 3 visits | 3 to 5 shades |
-| Take-home whitening | Custom trays + gel | ₹4,000 - ₹7,000 | 2 to 4 weeks | 3 to 5 shades |
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash offers both laser and chemical whitening options, tailored to each patient's needs and budget.
 
 ## Laser teeth whitening
 
@@ -72,14 +63,6 @@ Chemical whitening uses a peroxide-based gel applied to the teeth with custom tr
 - Root canal treatment
 
 Whitening works best on extrinsic stains. Intrinsic stains may need veneers or crowns.
-
-## Teeth whitening cost in Bhubaneswar
-
-| Method | Cost range (INR) | Sessions | Time per session |
-| --- | --- | --- | --- |
-| Laser whitening | ₹8,000 - ₹12,000 | 1 | 60 to 90 min |
-| Chemical whitening (in-office) | ₹5,000 - ₹8,000 | 2 to 3 | 30 to 45 min |
-| Take-home whitening kit | ₹4,000 - ₹7,000 | 2 to 4 weeks | 30 min/day |
 
 ## The whitening procedure at YourDentist
 
@@ -170,9 +153,6 @@ Following these tips can keep your smile bright for 2 to 3 years after whitening
 
 ## Frequently asked questions
 
-### How much does teeth whitening cost in Bhubaneswar?
-Laser whitening costs ₹8,000 to ₹12,000. Chemical whitening costs ₹5,000 to ₹8,000 at YourDentist.
-
 ### Is laser whitening better than chemical whitening?
 Laser whitening is faster and can achieve more shades of improvement in one session. Chemical whitening is gentler and more affordable.
 
@@ -196,5 +176,3 @@ Professional whitening can be done every 6 to 12 months. Over-whitening can dama
 
 ### Are over-the-counter whitening kits safe?
 Over-the-counter kits are less effective and can damage gums if not used correctly. Professional whitening at a dental clinic uses controlled gel concentrations and gum protection for safe, predictable results.
-
-For teeth whitening in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

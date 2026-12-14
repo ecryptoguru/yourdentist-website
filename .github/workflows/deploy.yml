@@ -33,9 +33,20 @@ jobs:
       - name: Test
         run: npm test
 
+      - name: Prepare Worker secrets
+        env:
+          REPORT_TOKEN: ${{ secrets.YOURDENTIST_REPORT_TOKEN }}
+        run: |
+          node --input-type=module <<'JS'
+          import { writeFileSync } from 'node:fs';
+          const { REPORT_TOKEN, RUNNER_TEMP } = process.env;
+          const secrets = REPORT_TOKEN ? { REPORT_TOKEN } : {};
+          writeFileSync(RUNNER_TEMP + '/yourdentist-secrets.json', JSON.stringify(secrets), { mode: 0o600 });
+          JS
+
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy --config wrangler.github.jsonc
+          command: deploy --config wrangler.github.jsonc --secrets-file ${{ runner.temp }}/yourdentist-secrets.json

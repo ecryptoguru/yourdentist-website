@@ -3,14 +3,15 @@ title: "Diabetes and Dental Health — How Blood Sugar Affects Your Teeth"
 excerpt: "Diabetes increases the risk of gum disease, cavities, and infections. Learn how to protect your dental health at YourDentist Bhubaneswar."
 category: "General Dental Health"
 date: 2025-12-27
-readTime: "8 min read"
+readTime: "6 min read"
+lastUpdated: 2026-12-15
 ---
 
 Diabetes affects many parts of the body, including the mouth. India has the second largest number of people with diabetes in the world, and Odisha is seeing a steady rise in cases. People with diabetes are at higher risk of gum disease, cavities, dry mouth, and oral infections. In fact, gum disease is considered the sixth most common complication of diabetes. Good blood sugar control and regular dental care can prevent these problems and protect both your oral and overall health.
 
 Many patients in Bhubaneswar are unaware of the connection between diabetes and dental health. They manage their blood sugar with medication and diet but neglect their oral hygiene, leading to a cycle where gum disease worsens blood sugar control and poor blood sugar control worsens gum disease.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash works with diabetic patients to protect their oral health through preventive care, early intervention, and laser treatments that are particularly suitable for patients who heal slowly.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash works with diabetic patients to protect their oral health through preventive care, early intervention, and laser treatments that are particularly suitable for patients who heal slowly.
 
 ## How diabetes affects oral health
 
@@ -142,16 +143,6 @@ Diabetic patients should watch for signs of oral infection, including:
 
 Oral infections can spread more quickly in diabetic patients and need prompt treatment.
 
-## Cost of dental care for diabetic patients in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Routine checkup and cleaning | ₹300 - ₹2,000 |
-| Deep cleaning | ₹2,000 - ₹8,000 |
-| Laser gum therapy | ₹8,000 - ₹25,000 |
-| Filling | ₹1,000 - ₹5,000 |
-| Root canal | ₹3,000 - ₹10,000 |
-
 ## Why choose YourDentist for diabetic dental care
 
 - Understanding of diabetes-related oral health risks.
@@ -196,5 +187,3 @@ Yes, dry mouth reduces saliva, which normally protects teeth from decay. Diabeti
 
 ### Can improving gum health help control diabetes?
 Yes, research shows that treating gum disease can improve blood sugar control. Reducing gum inflammation helps the body respond better to insulin.
-
-For diabetes-related dental care in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

@@ -3,14 +3,15 @@ title: "Oral Care During Pregnancy — Keeping Your Teeth and Baby Healthy"
 excerpt: "Pregnancy increases the risk of gum disease and cavities. Learn safe oral care tips, dental treatments, and common concerns at YourDentist Bhubaneswar."
 category: "Oral Hygiene"
 date: 2026-06-06
-readTime: "8 min read"
+readTime: "6 min read"
+lastUpdated: 2026-12-15
 ---
 
 Pregnancy causes many changes in the body, including changes in oral health. Hormonal changes can make gums more sensitive and prone to inflammation. At the same time, morning sickness and cravings can increase the risk of cavities. Taking care of your teeth during pregnancy is important for both you and your baby. Studies show that pregnant women with gum disease have a higher risk of premature birth and low birth weight babies.
 
 In Bhubaneswar, many expectant mothers are unaware that pregnancy can affect their oral health. Some avoid visiting the dentist during pregnancy due to safety concerns. However, dental care during pregnancy is not only safe but essential for both maternal and fetal health. Regular checkups can prevent pregnancy gingivitis and catch problems early.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash provides safe dental care for pregnant women at every stage, using pregnancy-safe medications and gentle techniques.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash provides safe dental care for pregnant women at every stage, using pregnancy-safe medications and gentle techniques.
 
 ## How pregnancy affects oral health
 
@@ -133,12 +134,6 @@ Taking care of your oral health during pregnancy protects both you and your baby
 
 ## Cost of dental care during pregnancy
 
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Routine checkup and cleaning | ₹300 - ₹2,000 |
-| Filling | ₹1,000 - ₹5,000 |
-| Gum treatment | ₹2,000 - ₹8,000 |
-
 Most preventive care is affordable and important for both mother and baby.
 
 ## Why choose YourDentist for dental care during pregnancy
@@ -185,5 +180,3 @@ Teeth whitening is best avoided during pregnancy as a precaution. Wait until aft
 
 ### Will pregnancy cause me to lose teeth?
 No, the old myth that pregnancy causes tooth loss is false. With good oral hygiene and regular dental visits, your teeth will remain healthy throughout pregnancy.
-
-For pregnancy-safe dental care in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

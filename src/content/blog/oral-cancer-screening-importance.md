@@ -3,14 +3,15 @@ title: "Oral Cancer Screening — Why Early Detection Saves Lives"
 excerpt: "Oral cancer can be life-threatening if not caught early. Learn the risk factors, signs, and screening process at YourDentist Bhubaneswar."
 category: "General Dental Health"
 date: 2026-06-03
-readTime: "7 min read"
+readTime: "9 min read"
+lastUpdated: 2026-12-15
 ---
 
 Oral cancer includes cancers of the lips, tongue, cheeks, floor of the mouth, hard and soft palate, sinuses, and throat. Early detection greatly improves survival rates. Regular oral cancer screening during dental checkups can catch changes before they become serious. India accounts for nearly one-third of the global oral cancer burden, making it the most common cancer among Indian men and the third most common among women.
 
 India has one of the highest rates of oral cancer in the world. Tobacco chewing, paan with supari, gutkha, and smoking are deeply embedded cultural habits in many parts of Odisha and eastern India. These habits significantly increase the risk of oral cancer. The good news is that when detected early, oral cancer is highly treatable. In Odisha, oral cancer rates are particularly high due to widespread tobacco and paan consumption.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash performs oral cancer screening as part of routine examinations. Every adult patient who visits for a checkup receives a screening at no additional cost.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash performs oral cancer screening as part of routine examinations. Every adult patient who visits for a checkup receives a screening at no additional cost.
 
 ## What is oral cancer screening?
 
@@ -57,7 +58,7 @@ The neck, jaw, and lymph nodes are felt for lumps or swelling. Enlarged lymph no
 If any suspicious area is found, Dr. Dash may recommend:
 
 - **Toluidine blue staining:** A special dye is applied to the suspicious area. Abnormal cells absorb the dye and appear dark blue.
-- **Brush biopsy:** A small brush collects cells from the suspicious area for laboratory analysis. This is painless and quick.
+- **Brush biopsy:** A small brush collects cells from the suspicious area for laboratory analysis. This is more comfortable and quick.
 - **Tissue biopsy:** A small tissue sample is taken under local anaesthesia for laboratory testing. This is the most definitive test.
 - **Referral to a specialist:** If cancer is confirmed, Dr. Dash refers you to an oral surgeon or oncologist for further treatment.
 
@@ -75,13 +76,6 @@ The key message is: do not panic, but do not delay.
 ## How often should you be screened?
 
 Adults should have an oral cancer screening at least once a year, usually during their routine dental checkup. People with high risk factors may need more frequent screening.
-
-## Oral cancer screening cost in Bhubaneswar
-
-| Service | Cost range (INR) |
-| --- | --- |
-| Oral cancer screening (included in checkup) | ₹300 - ₹1,000 |
-| Biopsy | ₹1,500 - ₹5,000 |
 
 ## Preventing oral cancer
 
@@ -173,7 +167,7 @@ Non-healing sores, red or white patches, lumps, difficulty swallowing, and persi
 Adults should be screened at least once a year, ideally during routine dental checkups.
 
 ### Is oral cancer screening painful?
-No, the screening is completely painless. It involves only a visual and physical examination. A biopsy may cause mild discomfort but is done under local anaesthesia.
+No, the screening is more comfortable. It involves only a visual and physical examination. A biopsy may cause mild discomfort but is done under local anaesthesia.
 
 ### Can oral cancer be cured?
 Yes, when detected early, oral cancer is highly treatable. Early-stage cancer has a survival rate of over 80%.
@@ -192,5 +186,3 @@ Leukoplakia is a white patch in the mouth that cannot be scraped off. It is a pr
 
 ### How can I quit tobacco to reduce oral cancer risk?
 Dr. Dash provides tobacco cessation counselling and can refer you to support programmes. Quitting tobacco immediately reduces your cancer risk, and your body begins healing within days. Nicotine replacement therapy and behavioural support can help you quit successfully.
-
-For oral cancer screening in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

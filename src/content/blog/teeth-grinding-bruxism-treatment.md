@@ -3,14 +3,15 @@ title: "Teeth Grinding (Bruxism) — Causes, Damage, and Treatment"
 excerpt: "Teeth grinding can wear down teeth and cause jaw pain. Learn the causes, symptoms, and treatment options at YourDentist Bhubaneswar."
 category: "General Dental Health"
 date: 2026-08-11
-readTime: "8 min read"
+readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 Teeth grinding, also called bruxism, is the habit of clenching or grinding teeth, often during sleep. Many people are unaware they grind their teeth until damage appears. Over time, bruxism can wear down enamel, crack teeth, and cause jaw pain.
 
 Studies estimate that 8 to 31% of adults grind their teeth during sleep. In India, stress-related bruxism is increasing due to demanding work schedules, academic pressure, and lifestyle changes. Many patients in Bhubaneswar only discover they grind their teeth when their dentist notices worn enamel during a routine checkup.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash diagnoses and treats teeth grinding to protect your smile and prevent long-term damage.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash diagnoses and treats teeth grinding to protect your smile and prevent long-term damage.
 
 ## What is bruxism?
 
@@ -89,14 +90,6 @@ Dr. Dash can diagnose bruxism through:
 - **Discussing sleep patterns:** A partner who hears grinding sounds at night is often the first to report the problem.
 - **Bite analysis:** Dr. Dash checks how your teeth meet and whether uneven contact is contributing to grinding.
 
-## Types of nightguards
-
-| Type | Description | Cost range (INR) |
-| --- | --- | --- |
-| Soft nightguard | Flexible, comfortable, for mild grinding | ₹4,000 - ₹6,000 |
-| Hard nightguard | Rigid, durable, for severe grinding | ₹6,000 - ₹8,000 |
-| Dual-laminate nightguard | Soft inside, hard outside, best comfort and durability | ₹5,000 - ₹10,000 |
-
 ## Treatment for teeth grinding
 
 ### Nightguard or splint
@@ -125,15 +118,6 @@ In severe cases, muscle relaxants or medications may be prescribed for short-ter
 - Do not chew gum during the day
 - Practice jaw relaxation exercises
 - Be aware of daytime clenching
-
-## Cost of bruxism treatment in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Nightguard | ₹4,000 - ₹6,000 |
-| Filling for worn tooth | ₹1,000 - ₹5,000 |
-| Crown for cracked tooth | ₹4,000 - ₹18,000 |
-| Orthodontic correction | ₹25,000 - ₹1,50,000 |
 
 ## Bruxism severity and treatment guide
 
@@ -186,9 +170,6 @@ Yes, grinding can wear enamel, crack teeth, and damage the jaw joint.
 ### How is teeth grinding treated?
 A custom nightguard, stress management, and bite correction are common treatments.
 
-### How much does a nightguard cost in Bhubaneswar?
-A custom nightguard costs ₹2,000 to ₹8,000 at YourDentist.
-
 ### Can stress cause teeth grinding?
 Yes, stress and anxiety are leading causes of bruxism. Managing stress through exercise, meditation, and adequate sleep can reduce grinding.
 
@@ -212,5 +193,3 @@ Children often outgrow bruxism as their permanent teeth erupt. However, if it ca
 
 ### Can bruxism cause ear pain?
 Yes, the TMJ joint is located near the ear canal. Grinding can cause referred pain that feels like an earache. If you have ear pain with no ear infection, bruxism may be the cause.
-
-For bruxism treatment in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

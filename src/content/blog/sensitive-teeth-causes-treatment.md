@@ -3,14 +3,15 @@ title: "Sensitive Teeth Causes and Treatment — Stop Tooth Sensitivity"
 excerpt: "Sensitive teeth cause sharp pain with hot, cold, or sweet foods. Learn the causes, treatments, and prevention at YourDentist Bhubaneswar."
 category: "Oral Hygiene"
 date: 2026-07-24
-readTime: "8 min read"
+readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 Tooth sensitivity is a common problem that affects millions of people worldwide. It causes a sharp, sudden pain when teeth are exposed to hot, cold, sweet, or acidic foods and drinks. Sensitivity usually happens when the protective enamel is worn down or gums recede, exposing the dentin underneath. Dentin contains microscopic tubules that connect to the tooth nerve, which is why temperature changes cause pain. Studies estimate that 1 in 8 adults experiences some form of tooth sensitivity.
 
 Many patients in Bhubaneswar experience tooth sensitivity but ignore it until it becomes severe. The habit of consuming very hot beverages, acidic foods, and sugary drinks is common in Odisha, contributing to enamel erosion. Early treatment can prevent the problem from worsening and save you from needing more complex procedures like root canals or gum surgery.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash treats tooth sensitivity by finding the root cause and providing targeted treatment.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash treats tooth sensitivity by finding the root cause and providing targeted treatment.
 
 ## What causes tooth sensitivity?
 
@@ -122,16 +123,6 @@ See Dr. Dash if:
 - You notice gum recession
 - Sensitivity interferes with eating and drinking
 
-## Cost of sensitivity treatment in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Desensitising toothpaste | ₹200 - ₹500 |
-| Fluoride treatment | ₹500 - ₹2,000 |
-| Filling for sensitivity | ₹1,000 - ₹5,000 |
-| Bonding for exposed roots | ₹2,000 - ₹8,000 |
-| Root canal for severe sensitivity | ₹3,000 - ₹10,000 |
-
 ## Preventing tooth sensitivity
 
 - Brush twice daily with a soft brush
@@ -221,5 +212,3 @@ Most desensitising toothpastes take 2 to 4 weeks of regular use to provide notic
 
 ### Can I prevent sensitivity from whitening?
 Yes. Use desensitising toothpaste for 2 weeks before and after whitening. Dr. Dash also offers low-sensitivity whitening options at YourDentist for patients prone to sensitivity.
-
-For tooth sensitivity treatment in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

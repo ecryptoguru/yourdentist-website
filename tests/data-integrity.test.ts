@@ -144,7 +144,7 @@ describe('data.ts content integrity', () => {
 
   describe('Clinic info', () => {
     it('should have correct mapUrl', () => {
-      expect(content).toMatch(/maps\.app\.goo\.gl\/V4AjCU2EzFhuXABy6/);
+      expect(content).toMatch(/www\.google\.com\/maps\?cid=9814548482837352794/);
     });
 
     it('should have correct phone number', () => {

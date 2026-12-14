@@ -16,37 +16,10 @@ describe('Component dark: variant coverage', () => {
       expect(content).toMatch(/bg-cream\s+dark:bg-warm-900/);
     });
 
-    it('should have dark variant on bg-teal-50 stat icon containers', () => {
-      expect(content).toMatch(/bg-teal-50\s+dark:bg-teal-900/);
-    });
-
-    it('should have dark variant on border-teal-100', () => {
-      expect(content).toMatch(/border-teal-100\s+dark:border-teal-800/);
-    });
-
-    it('should have dark variant on text-teal-700', () => {
-      expect(content).toMatch(/text-teal-700\s+dark:text-teal-400/);
-    });
-
-    it('should have dark variant on bg-amber-50', () => {
-      expect(content).toMatch(/bg-amber-50\s+dark:bg-amber-900/);
-    });
-
-    it('should have dark variant on border-amber-100', () => {
-      expect(content).toMatch(/border-amber-100\s+dark:border-amber-800/);
-    });
-
-    it('should have dark variant on text-amber-500', () => {
-      expect(content).toMatch(/text-amber-500\s+dark:text-amber-400/);
-    });
-
-    it('should have dark variant on text-amber-700', () => {
-      expect(content).toMatch(/text-amber-700\s+dark:text-amber-400/);
-    });
-
-    it('should have dark variant on glow orbs', () => {
-      expect(content).toMatch(/bg-teal-200\/30\s+dark:bg-teal-800/);
-      expect(content).toMatch(/bg-amber-200\/20\s+dark:bg-amber-800/);
+    it('keeps the primary actions before the portrait in both themes', () => {
+      expect(content).toMatch(/text-teal-700 dark:text-teal-400/);
+      expect(content).toContain('<VisitActions />');
+      expect(content.indexOf('<VisitActions')).toBeLessThan(content.indexOf('<img'));
     });
   });
 

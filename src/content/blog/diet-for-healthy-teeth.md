@@ -3,14 +3,15 @@ title: "Best Foods for Healthy Teeth — What to Eat and Avoid"
 excerpt: "Your diet affects your teeth. Learn the best foods for strong enamel, healthy gums, and a bright smile at YourDentist Bhubaneswar."
 category: "Oral Hygiene"
 date: 2026-02-13
-readTime: "7 min read"
+readTime: "9 min read"
+lastUpdated: 2026-12-15
 ---
 
 What you eat affects your teeth and gums as much as your brushing and flossing habits. Some foods strengthen enamel and fight cavities, while others increase the risk of decay and gum disease. Eating a tooth-friendly diet is one of the best ways to maintain oral health. Research shows that diet plays a significant role in dental health, with sugary and processed foods being the leading cause of tooth decay worldwide. The WHO recommends limiting free sugar intake to less than 10% of total energy intake for optimal dental health.
 
 In Bhubaneswar, traditional Indian diets can be both beneficial and harmful for teeth. While dairy products, vegetables, and nuts support oral health, the high consumption of sweet chai, sticky sweets, and acidic pickles can damage teeth. Understanding which foods to eat and which to limit is essential for maintaining a healthy smile. The Odia diet includes many tooth-friendly foods like curd, paneer, and vegetables, but also sugary festival sweets that can harm teeth.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash advises patients on diet as part of preventive dental care, helping them make informed choices that protect their teeth for life.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash advises patients on diet as part of preventive dental care, helping them make informed choices that protect their teeth for life.
 
 ## Foods that are good for teeth
 
@@ -226,5 +227,3 @@ Yes, green tea contains polyphenols that reduce bacteria and inflammation in the
 
 ### How does pregnancy affect dietary needs for teeth?
 Pregnancy increases the need for calcium, vitamin D, and folic acid. Hormonal changes make gums more susceptible to inflammation. Pregnant women should eat calcium-rich foods, avoid sugary snacks, and maintain regular dental checkups. Dr. Dash provides pregnancy-specific dietary advice for optimal oral health.
-
-For dietary advice for healthy teeth in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

@@ -16,7 +16,7 @@ process:
   - "Follow-up scheduling"
 ---
 
-We provide specialised dental care for children in Bhubaneswar at YourDentist Laser Dental Clinic, in a friendly, stress-free environment. Our team is trained to handle young patients with patience and care, making dental visits a positive experience for kids.
+We provide specialised dental care for children in Bhubaneswar at YourDentist Dental Clinic, in a friendly, stress-free environment. Our team is trained to handle young patients with patience and care, making dental visits a positive experience for kids.
 
 ## Why Pediatric Dental Care Matters
 

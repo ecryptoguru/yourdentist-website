@@ -63,28 +63,10 @@ describe('Footer component (Footer.astro)', () => {
 describe('Homepage (index.astro)', () => {
   const content = readFile('pages/index.astro');
 
-  it('should import aboutUsContent from data', () => {
-    expect(content).toMatch(/aboutUsContent/);
-  });
-
-  it('should have clinic-about section id', () => {
-    expect(content).toMatch(/id="clinic-about"/);
-  });
-
-  it('should render aboutUsContent paragraphs', () => {
-    expect(content).toMatch(/aboutUsContent\.paragraphs\.map/);
-  });
-
-  it('should have 3 highlight cards (Painless Treatments, Advanced Technology, Sterilisation Standards)', () => {
-    expect(content).toMatch(/Painless Treatments/);
-    expect(content).toMatch(/Advanced Technology/);
-    expect(content).toMatch(/Sterilisation Standards/);
-  });
-
-  it('should have dark mode variants on About Us section', () => {
-    expect(content).toMatch(/dark:bg-warm-900/);
-    expect(content).toMatch(/dark:text-warm-100/);
-    expect(content).toMatch(/dark:bg-warm-800/);
+  it('puts appointments before gallery and educational content', () => {
+    expect(content).toContain('id="appointment"');
+    expect(content.indexOf('<BookingForm')).toBeLessThan(content.indexOf('<TalksSection'));
+    expect(content).not.toMatch(/BeforeAfterSection|TestimonialsSection|2 hours/);
   });
 });
 

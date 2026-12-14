@@ -23,17 +23,17 @@ const year = new Date().getFullYear();
           </div>
           <div>
             <span class="font-heading font-semibold text-base text-white block leading-tight">YourDentist</span>
-            <span class="text-teal-400 text-[11px] tracking-wide uppercase">Laser Dental Clinic</span>
+            <span class="text-teal-400 text-[11px] tracking-wide uppercase">Dental Clinic</span>
           </div>
         </div>
         <p class="text-slate-400 text-sm mb-6 leading-[1.7]">
-          Advanced laser dental care in Bhubaneswar. Your smile is our passion. Experience painless treatments with cutting-edge technology.
+          General dental check-up ₹{clinicInfo.fee} · Bomikhal, Bhubaneswar
         </p>
         <a href={clinicInfo.whatsapp} target="_blank" rel="noopener noreferrer" class="btn-premium bg-teal-700 hover:bg-teal-600 text-white gap-2 rounded-lg h-10 text-sm font-medium transition-all duration-300 inline-flex items-center justify-center px-4">
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            Book via WhatsApp
+            Message on WhatsApp
         </a>
         <div class="flex items-center gap-3 mt-6">
           <a href={clinicInfo.mapUrl} target="_blank" rel="noopener noreferrer" aria-label="Find us on Google Maps" class="w-11 h-11 bg-slate-800 dark:bg-warm-800 hover:bg-teal-700 rounded-lg flex items-center justify-center transition-colors">
@@ -124,10 +124,9 @@ const year = new Date().getFullYear();
               <polyline points="12 6 12 12 16 14" />
             </svg>
             <div class="text-slate-400 text-sm">
-              <p>Tue - Sun</p>
-              <p class="text-slate-400 text-xs mt-0.5">Morning: {clinicInfo.hours.tuesdayToSunday.morning}</p>
-              <p class="text-slate-400 text-xs">Evening: {clinicInfo.hours.tuesdayToSunday.evening}</p>
-              <p class="text-slate-400 text-xs mt-1">Monday: Closed</p>
+              <p>{clinicInfo.days}</p>
+              <p class="text-slate-400 text-xs mt-0.5">{clinicInfo.hours}</p>
+              <p class="text-slate-400 text-xs mt-1">{clinicInfo.closed}</p>
             </div>
           </li>
         </ul>
@@ -138,7 +137,7 @@ const year = new Date().getFullYear();
 
     <div class="flex flex-col md:flex-row items-center justify-between gap-4">
       <p class="text-slate-400 text-sm">&copy; {year} {clinicInfo.copyright}. All rights reserved.</p>
-      <p class="text-slate-400 text-sm">Designed with care for YourDentist Laser Dental Clinic</p>
+      <p class="text-slate-400 text-sm">Designed with care for YourDentist Dental Clinic</p>
     </div>
   </div>
 </footer>

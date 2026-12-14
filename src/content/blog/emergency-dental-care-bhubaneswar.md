@@ -3,12 +3,15 @@ title: "Emergency Dental Care in Bhubaneswar — When to Call and What to Expect
 excerpt: "Need emergency dental care in Bhubaneswar? YourDentist handles severe toothache, broken teeth, swelling, and injuries. Learn when to call and what to expect."
 category: "Local Guide"
 date: 2026-02-24
-readTime: "8 min read"
+readTime: "6 min read"
+lastUpdated: 2026-12-15
 ---
+
+**For heavy bleeding that will not stop or severe swelling affecting breathing, seek emergency hospital care immediately.** Do not wait for a clinic reply. [NHS emergency dental guidance](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/)
 
 Dental emergencies rarely happen at a convenient time. A severe toothache can start at night. A sports injury can break a tooth on Sunday. Swelling can spread quickly. When this happens in Bhubaneswar, you need to know where to go and what to do before you reach the clinic.
 
-YourDentist Laser Dental Clinic in Bomikhal provides emergency dental care during clinic hours. This guide explains what counts as a dental emergency, what to do immediately, and how we handle urgent cases.
+YourDentist Dental Clinic in Bomikhal provides emergency dental care during clinic hours. This guide explains what counts as a dental emergency, what to do immediately, and how we handle urgent cases.
 
 ## What is a dental emergency?
 
@@ -101,7 +104,7 @@ Our goal is to stop pain and stabilise the problem. Some emergencies can be full
 
 ## Is emergency dental care expensive?
 
-The cost depends on the treatment needed. A simple emergency consultation and temporary filling may cost a few hundred rupees. A root canal or extraction will cost more. We provide a cost estimate before starting treatment, even in emergency situations.
+The cost depends on the treatment needed. Ask for an estimate before treatment. A root canal or extraction will cost more. We provide a cost estimate before starting treatment, even in emergency situations.
 
 ## When to go to a hospital instead of a dentist
 
@@ -146,12 +149,7 @@ Yes, if you reach a dentist within 30 to 60 minutes. Keep the tooth moist in mil
 Yes. Swelling often means infection and can spread. It needs prompt dental or medical attention.
 
 ### Do you accept walk-in dental emergencies?
-We prioritise emergencies, but it is best to call +91 7064719630 so we can prepare.
+We prioritise emergencies, but it is best to call [the clinic](/contact/) so we can prepare.
 
 ### What if my dental emergency happens on Monday?
 We are closed on Monday. If the situation is urgent, go to the nearest hospital emergency department. Otherwise, call us Tuesday morning.
-
-### How much does emergency dental treatment cost in Bhubaneswar?
-Costs vary. A consultation and temporary filling may cost ₹500 to ₹2,000. Major procedures like root canals or extractions have separate costs. We give estimates before treatment.
-
-If you need emergency dental care in Bhubaneswar, call YourDentist Laser Dental Clinic at +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.). For life-threatening emergencies, go to the nearest hospital immediately.

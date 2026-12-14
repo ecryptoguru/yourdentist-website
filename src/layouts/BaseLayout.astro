@@ -22,8 +22,8 @@ interface Props {
 }
 
 const {
-  title = 'Best Dental Clinic in Bhubaneswar | YourDentist Laser Dental Clinic',
-  description = 'Top-rated dental clinic in Bhubaneswar led by Dr. Arpita Dash. Painless root canal, braces, implants, laser dentistry & smile designing. 5,000+ happy patients. Book today!',
+  title = 'Dentist in Bomikhal, Bhubaneswar | YourDentist',
+  description = `Dental care with ${doctor.name} in Bomikhal. General check-up ₹${clinicInfo.fee}. Call ${clinicInfo.phone} to request a visit.`,
   ogImage = `${SITE_URL}/images/og/default.jpg`,
   canonical,
   noindex = false,
@@ -37,182 +37,40 @@ const canonicalUrl = canonical || new URL(Astro.url.pathname, SITE_URL).href;
 
 const dentistSchema = {
   '@context': 'https://schema.org',
-  '@type': ['Dentist', 'MedicalBusiness', 'LocalBusiness'],
-  name: 'YourDentist Laser Dental Clinic',
-  description: 'Advanced laser dental clinic in Bhubaneswar offering root canal treatment, orthodontics, dental implants, aesthetic dentistry, and painless dental care.',
-  image: `${SITE_URL}/images/clinic.jpg`,
-  logo: `${SITE_URL}/images/clinic.jpg`,
-  '@id': SITE_URL,
+  '@type': 'Dentist',
+  '@id': `${SITE_URL}/#organization`,
+  name: clinicInfo.name,
   url: SITE_URL,
-  telephone: '+91 7064719630',
-  email: 'yourdentist27@gmail.com',
-  priceRange: '$$',
-  currenciesAccepted: 'INR',
-  paymentAccepted: 'Cash, Credit Card, Debit Card, UPI',
+  telephone: clinicInfo.phone,
+  email: clinicInfo.email,
+  image: `${SITE_URL}/images/gallery/Image-2.jpeg`,
+  hasMap: clinicInfo.mapUrl,
   address: {
-    '@type': 'PostalAddress',
-    streetAddress: 'Plot 190/2972, E Canal Rd, beside SHIBANI ENCLAVE, Bomikhal',
-    addressLocality: 'Bhubaneswar',
-    addressRegion: 'Odisha',
-    postalCode: '751010',
-    addressCountry: 'IN',
+    '@type': 'PostalAddress', streetAddress: clinicInfo.street,
+    addressLocality: 'Bhubaneswar', addressRegion: 'Odisha',
+    postalCode: clinicInfo.postalCode, addressCountry: 'IN',
   },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 20.2858073,
-    longitude: 85.8612643,
-  },
-  areaServed: [
-    { '@type': 'City', name: 'Bhubaneswar' },
-    { '@type': 'City', name: 'Cuttack' },
-    { '@type': 'AdministrativeArea', name: 'Odisha' },
-    { '@type': 'AdministrativeArea', name: 'Bomikhal' },
-  ],
-  knowsLanguage: ['en', 'hi', 'or'],
-  contactPoint: [
-    {
-      '@type': 'ContactPoint',
-      contactType: 'reservations',
-      telephone: '+91 7064719630',
-      areaServed: 'IN',
-      availableLanguage: ['English', 'Hindi', 'Odia'],
-    },
-    {
-      '@type': 'ContactPoint',
-      contactType: 'emergency',
-      telephone: '+91 7064719630',
-      areaServed: 'IN',
-      availableLanguage: ['English', 'Hindi', 'Odia'],
-    },
-  ],
-  hasOfferCatalog: {
-    '@type': 'OfferCatalog',
-    name: 'Dental Services in Bhubaneswar',
-    itemListElement: serviceList.map((s) => ({
-      '@type': 'Offer',
-      itemOffered: {
-        '@type': 'MedicalTherapy',
-        name: s.title,
-        url: `${SITE_URL}/services/${s.slug}/`,
-      },
-    })),
-  },
-  medicalSpecialty: ['Dentistry', 'Orthodontics', 'Endodontics', 'CosmeticDentistry'],
-  knowsAbout: [
-    'Root Canal Treatment',
-    'Orthodontic Treatment',
-    'Dental Implants',
-    'Laser Dentistry',
-    'Aesthetic Dentistry',
-    'Smile Designing',
-    'Teeth Whitening',
-    'Crown and Bridge',
-    'Paediatric Dentistry',
-  ],
-  availableService: serviceList.map((s) => ({
-    '@type': 'MedicalTherapy',
-    name: s.title,
-    url: `${SITE_URL}/services/${s.slug}/`,
+  geo: { '@type': 'GeoCoordinates', latitude: 20.2858073, longitude: 85.8612643 },
+  openingHoursSpecification: clinicInfo.sessions.map(session => ({
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: clinicInfo.openDays,
+    ...session,
   })),
-  hasMap: 'https://maps.app.goo.gl/V4AjCU2EzFhuXABy6',
-  hasDriveThroughService: false,
-  potentialAction: {
-    '@type': 'ScheduleAction',
-    target: {
-      '@type': 'EntryPoint',
-      urlTemplate: `${SITE_URL}/#appointment`,
-      actionPlatform: ['https://schema.org/WebSite', 'https://schema.org/DesktopWebPlatform', 'https://schema.org/MobileWebPlatform'],
-    },
-    resultSpecification: {
-      '@type': 'Reservation',
-      name: 'Dental Appointment',
-    },
+  makesOffer: {
+    '@type': 'Offer', price: clinicInfo.fee, priceCurrency: 'INR',
+    itemOffered: { '@type': 'Service', name: 'General dental check-up' },
   },
-  openingHoursSpecification: [
-    {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '10:00',
-      closes: '13:30',
-    },
-    {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '17:00',
-      closes: '20:30',
-    },
-  ],
-  sameAs: [
-    'https://maps.app.goo.gl/V4AjCU2EzFhuXABy6',
-    'https://www.facebook.com/yourdentistpro',
-    'https://www.instagram.com/yourdentistpro',
-    'https://youtube.com/@yourdentistclinic',
-    'https://twitter.com/yourdentistpro',
-  ],
-  founder: {
-    '@type': 'Person',
-    name: 'Dr. Arpita Dash',
-    jobTitle: 'Dental Surgeon & Smile Specialist',
-  },
-  employee: {
-    '@type': 'Person',
-    name: 'Dr. Arpita Dash',
-    jobTitle: 'Dental Surgeon & Smile Specialist',
-  },
+  availableService: serviceList.map(({ title, slug }) => ({
+    '@type': 'MedicalProcedure', name: title, url: `${SITE_URL}/services/${slug}/`,
+  })),
+  employee: { '@id': `${SITE_URL}/#person` },
 };
 
 const personSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  '@id': `${SITE_URL}/#person`,
-  name: 'Dr. Arpita Dash',
-  jobTitle: 'Dental Surgeon & Smile Specialist',
-  worksFor: {
-    '@type': 'Dentist',
-    name: 'YourDentist Laser Dental Clinic',
-    url: SITE_URL,
-  },
-  image: `${SITE_URL}/images/gallery/Image-1.jpeg`,
-  url: `${SITE_URL}/about/`,
-  knowsAbout: doctor.specializations,
-  alumniOf: {
-    '@type': 'EducationalOrganization',
-    name: 'Institute of Dental Sciences, SOA University',
-  },
-  award: '10+ Years of Dental Excellence',
-  description: `Dr. Arpita Dash is a dental surgeon with ${doctor.experience} years of experience in Bhubaneswar, specializing in root canal treatment, orthodontics, dental implants, and aesthetic dentistry.`,
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: 'Bhubaneswar',
-    addressRegion: 'Odisha',
-    addressCountry: 'IN',
-  },
-};
-
-const orgSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  '@id': `${SITE_URL}/#organization`,
-  name: 'YourDentist Laser Dental Clinic',
-  url: SITE_URL,
-  logo: `${SITE_URL}/images/clinic.jpg`,
-  founder: { '@type': 'Person', name: 'Dr. Arpita Dash' },
-  foundingDate: '2014',
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: 'Plot 190/2972, E Canal Rd, beside SHIBANI ENCLAVE, Bomikhal',
-    addressLocality: 'Bhubaneswar',
-    addressRegion: 'Odisha',
-    postalCode: '751010',
-    addressCountry: 'IN',
-  },
-  contactPoint: {
-    '@type': 'ContactPoint',
-    contactType: 'customer service',
-    telephone: '+91 7064719630',
-    email: 'yourdentist27@gmail.com',
-    areaServed: 'IN',
-  },
+  '@context': 'https://schema.org', '@type': 'Person',
+  '@id': `${SITE_URL}/#person`, name: doctor.name, jobTitle: doctor.title,
+  worksFor: { '@id': dentistSchema['@id'] },
+  image: SITE_URL + doctor.image, url: `${SITE_URL}/about/`,
 };
 
 const faqSchema = {
@@ -231,7 +89,7 @@ const webPageSchema = {
   name: title,
   description: description,
   url: canonicalUrl,
-  isPartOf: { '@type': 'WebSite', name: 'YourDentist Laser Dental Clinic', url: SITE_URL },
+  isPartOf: { '@type': 'WebSite', name: 'YourDentist Dental Clinic', url: SITE_URL },
   ...(lastReviewed && { lastReviewed }),
   speakable: {
     '@type': 'SpeakableSpecification',
@@ -252,8 +110,7 @@ const webPageSchema = {
 
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="keywords" content="best dental clinic in Bhubaneswar, dentist near me Bhubaneswar, laser dental clinic Bhubaneswar, root canal treatment Bhubaneswar, braces Bhubaneswar, dental implants Bhubaneswar, painless dentistry Odisha, smile designing Bhubaneswar, teeth whitening Bhubaneswar, orthodontist Bhubaneswar, Dr. Arpita Dash, dental clinic Bomikhal" />
-    <meta name="author" content="Dr. Arpita Dash" />
+    <meta name="author" content={clinicInfo.name} />
     <meta name="geo.region" content="IN-OR" />
     <meta name="geo.placename" content="Bhubaneswar, Odisha" />
     <meta name="geo.position" content="20.2858073;85.8612643" />
@@ -265,13 +122,13 @@ const webPageSchema = {
     <meta property="og:type" content={type} />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:site_name" content="YourDentist Laser Dental Clinic" />
+    <meta property="og:site_name" content="YourDentist Dental Clinic" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="YourDentist Laser Dental Clinic - Dr. Arpita Dash" />
+    <meta property="og:image:alt" content="YourDentist Dental Clinic - Dr. Arpita Dash" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -287,14 +144,12 @@ const webPageSchema = {
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <!-- Preload hero image for LCP (homepage only) -->
-    {preloadHero && <link rel="preload" as="image" href="/images/hero-welcome-1200.webp" fetchpriority="high" />}
+    {preloadHero && <link rel="preload" as="image" href={doctor.image} fetchpriority="high" />}
 
     <!-- JSON-LD: Dentist/LocalBusiness -->
     <script type="application/ld+json" set:html={jsonLd(dentistSchema)} />
     <!-- JSON-LD: Person (Dr. Arpita Dash) -->
     <script type="application/ld+json" set:html={jsonLd(personSchema)} />
-    <!-- JSON-LD: Organization -->
-    <script type="application/ld+json" set:html={jsonLd(orgSchema)} />
     <!-- JSON-LD: FAQPage (only on pages that render the global FAQ section) -->
     {includeGlobalFaq && <script type="application/ld+json" set:html={jsonLd(faqSchema)} />}
     <!-- JSON-LD: WebPage -->
@@ -314,7 +169,7 @@ const webPageSchema = {
       })();
     </script>
   </head>
-  <body class="min-h-full flex flex-col font-sans">
+  <body class="min-h-full flex flex-col font-sans pb-24 md:pb-0">
     <a
       href="#main-content"
       class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-60 focus:bg-teal-700 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium"
@@ -331,6 +186,7 @@ const webPageSchema = {
     </div>
     <ScrollToTop />
     <StickyMobileCTA />
+    <script>import "@/lib/visit-events";</script>
 
     <!-- Global scroll reveal script -->
     <script>

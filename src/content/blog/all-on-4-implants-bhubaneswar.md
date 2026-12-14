@@ -3,14 +3,15 @@ title: "All-on-4 Dental Implants in Bhubaneswar — Full Arch Solution"
 excerpt: "All-on-4 dental implants replace a full arch of teeth with just 4 implants. Learn the procedure, cost, benefits, and recovery at YourDentist Bhubaneswar."
 category: "Dental Implants"
 date: 2025-09-04
-readTime: "9 min read"
+readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 All-on-4 dental implants are a revolutionary solution for patients who have lost most or all teeth in one arch. Instead of replacing each tooth individually, four implants support a full set of fixed teeth. This reduces cost, surgery time, and healing period while providing a permanent, natural-looking smile. The All-on-4 technique has transformed full-arch rehabilitation, with success rates above 95% over 10 years.
 
 In Bhubaneswar, many patients with missing teeth rely on removable dentures, which can be uncomfortable, unstable, and limit food choices. All-on-4 implants offer a life-changing alternative that feels and functions like natural teeth, allowing patients to eat, speak, and smile with confidence.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash offers All-on-4 implants for patients who want a stable, permanent alternative to dentures, using advanced CBCT-guided planning for precise implant placement.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash offers All-on-4 implants for patients who want a stable, permanent alternative to dentures, using advanced CBCT-guided planning for precise implant placement.
 
 ## What are All-on-4 implants?
 
@@ -63,12 +64,6 @@ The implants fuse with the bone over 2 to 6 months. During this time, you eat so
 Once healing is complete, the temporary bridge is replaced with a permanent, custom-made bridge. This is designed to look natural and fit comfortably.
 
 ## All-on-4 cost in Bhubaneswar
-
-| Procedure | Cost range (INR) |
-| --- | --- |
-| All-on-4 single arch | ₹2,00,000 - ₹3,50,000 |
-| All-on-4 both arches | ₹4,00,000 - ₹7,00,000 |
-| Additional bone grafting (if needed) | ₹10,000 - ₹30,000 |
 
 These costs include implants, surgery, abutments, and the final bridge. We provide a detailed written estimate before treatment.
 
@@ -150,15 +145,12 @@ Following the diet progression carefully ensures proper healing and implant inte
 
 ## Related dental services at YourDentist
 
-- [Dental implants](/services/dental-implants/) — permanent tooth replacement
+- [Dental implants](/services/dental-implants/) — options for missing teeth
 - [Crown and bridge](/services/crown-and-bridge/) — implant bridges and crowns
 - [Complete dentures](/services/complete-removable-dentures/) — removable alternative
 - [Teeth extraction](/services/teeth-extraction/) — extraction before implant placement
 
 ## Frequently asked questions
-
-### How much do All-on-4 implants cost in Bhubaneswar?
-All-on-4 implants cost ₹2,00,000 to ₹3,50,000 per arch at YourDentist.
 
 ### How long does All-on-4 treatment take?
 The full process takes 3 to 7 months, but you get temporary teeth on the same day as surgery.
@@ -183,5 +175,3 @@ With proper care, All-on-4 implants can last 15 to 25+ years. The bridge may nee
 
 ### Can smokers get All-on-4 implants?
 Smoking increases the risk of implant failure. Dr. Dash strongly recommends quitting smoking before and after All-on-4 surgery for the best long-term results.
-
-For an All-on-4 consultation in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

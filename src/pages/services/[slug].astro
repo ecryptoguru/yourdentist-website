@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import VisitActions from '@/components/VisitActions.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
@@ -37,45 +38,17 @@ const videoPoster = videoSrc ? `/images/posters/${videoSrc.split('/').pop()!.rep
 
 const serviceSchema = {
   '@context': 'https://schema.org',
-  '@type': 'MedicalTherapy',
+  '@type': 'Service',
   name: data.title,
   description: data.shortDescription,
   url: `${SITE_URL}/services/${slug}/`,
-  provider: {
-    '@type': 'Dentist',
-    name: 'YourDentist Laser Dental Clinic',
-    url: SITE_URL,
-    telephone: '+91 7064719630',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Plot 190/2972, E Canal Rd, beside SHIBANI ENCLAVE, Bomikhal',
-      addressLocality: 'Bhubaneswar',
-      addressRegion: 'Odisha',
-      postalCode: '751010',
-      addressCountry: 'IN',
-    },
-  },
-  areaServed: [
-    { '@type': 'City', name: 'Bhubaneswar' },
-    { '@type': 'City', name: 'Cuttack' },
-  ],
-  ...(data.priceRange && {
-    offers: {
-      '@type': 'Offer',
-      priceRange: data.priceRange,
-      priceCurrency: 'INR',
-      availability: 'https://schema.org/InStock',
-      availableAtOrFrom: {
-        '@type': 'Place',
-        name: 'YourDentist Laser Dental Clinic, Bhubaneswar',
-      },
-    },
-  }),
+  provider: { '@id': `${SITE_URL}/#organization` },
+  areaServed: 'Bhubaneswar',
 };
 
 ---
 
-<BaseLayout title={`${data.title} in Bhubaneswar | YourDentist Laser Dental Clinic`} description={`${data.shortDescription} Available at YourDentist Laser Dental Clinic in Bhubaneswar by Dr. Arpita Dash. Book your appointment today!`}>
+<BaseLayout title={`${data.title} in Bhubaneswar | YourDentist Dental Clinic`} description={`${data.shortDescription} Available at YourDentist Dental Clinic in Bhubaneswar by Dr. Arpita Dash. Request an appointment.`} includeGlobalFaq>
   <Fragment slot="head">
     <script type="application/ld+json" set:html={jsonLd(serviceSchema)} />
   </Fragment>
@@ -97,6 +70,12 @@ const serviceSchema = {
         </div>
       </div>
 
+      <div class="mb-9 text-slate-700 dark:text-warm-200">
+        <p class="speakable-summary mb-3">{data.shortDescription}</p>
+        <p class="font-semibold mb-4">₹{clinicInfo.fee} general check-up · Bomikhal · {clinicInfo.days}</p>
+        <VisitActions />
+        <p class="text-sm mt-3">The clinic confirms your visit. Ask for an estimate before treatment.</p>
+      </div>
       <div class="reveal" style="transition-delay: 0.1s">
         <div class="text-slate-600 dark:text-warm-300 leading-[1.75] mb-12 text-[15px] prose prose-slate dark:prose-invert max-w-none">
           <Content />
@@ -105,7 +84,8 @@ const serviceSchema = {
 
       {videoSrc && (
         <div class="reveal" style="transition-delay: 0.15s">
-          <video src={videoSrc} poster={videoPoster} controls playsinline class="w-full rounded-xl mb-12 border border-slate-200/60 dark:border-warm-600 shadow-premium" preload="metadata"></video>
+          <h2 class="font-heading font-semibold text-xl mb-3 text-slate-900 dark:text-warm-100">Video guide to {data.title.toLowerCase()}</h2>
+          <video aria-label={data.title} src={videoSrc} poster={videoPoster} controls playsinline class="w-full rounded-xl mb-12 border border-slate-200/60 dark:border-warm-600 shadow-premium" preload="metadata"></video>
         </div>
       )}
 
@@ -133,40 +113,11 @@ const serviceSchema = {
         </div>
       </div>
 
-      {data.priceRange && (
-        <div class="reveal" style="transition-delay: 0.25s">
-          <div class="bg-teal-50/40 dark:bg-teal-900/20 rounded-xl p-6 sm:p-8 border border-teal-100/60 dark:border-teal-800/60 mb-12">
-            <h2 class="font-heading text-xl font-semibold text-slate-900 dark:text-warm-100 mb-2 tracking-tight">Pricing</h2>
-            <p class="text-3xl font-semibold text-teal-700 dark:text-teal-400 mb-1">{data.priceRange}</p>
-            <p class="text-slate-500 dark:text-warm-400 text-sm mb-5 leading-relaxed">Final cost depends on complexity and materials. Consultation required for exact quote.</p>
-            <div class="flex flex-wrap gap-3">
-              <a href={clinicInfo.whatsapp} target="_blank" rel="noopener noreferrer" class="bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white gap-2 rounded-lg h-11 font-medium transition-all duration-300 shadow-none hover:shadow-premium inline-flex items-center justify-center px-4">
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-                Get Exact Quote
-              </a>
-              <a href={clinicInfo.phoneLink} class="border border-slate-300 dark:border-warm-600 text-slate-700 dark:text-warm-200 hover:bg-slate-100/80 dark:hover:bg-warm-700/80 hover:border-slate-400 dark:hover:border-warm-500 gap-2 rounded-lg h-11 transition-all duration-300 inline-flex items-center justify-center px-4">
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
-                Call to Discuss
-              </a>
-            </div>
-          </div>
-        </div>
-      )}
-
       <div class="reveal" style="transition-delay: 0.3s">
         <div class="bg-teal-50/40 dark:bg-teal-900/20 rounded-xl p-7 sm:p-8 border border-teal-100/60 dark:border-teal-800/60 mb-12">
-          <h2 class="font-heading text-xl font-semibold text-slate-900 dark:text-warm-100 mb-3 tracking-tight">Ready to Get Started?</h2>
-          <p class="text-slate-600 dark:text-warm-300 text-[15px] mb-6 leading-relaxed">Book a consultation with Dr. Arpita Dash and take the first step towards a healthier smile.</p>
-          <div class="flex flex-wrap gap-3">
-            <a href={clinicInfo.whatsapp} target="_blank" rel="noopener noreferrer" class="bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white gap-2 rounded-lg h-11 font-medium transition-all duration-300 shadow-none hover:shadow-premium inline-flex items-center justify-center px-4">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-              Book via WhatsApp
-            </a>
-            <a href={clinicInfo.phoneLink} class="border border-teal-200 dark:border-teal-700 text-teal-700 dark:text-teal-400 hover:bg-teal-50/60 dark:hover:bg-teal-900/30 hover:border-teal-300 dark:hover:border-teal-600 gap-2 rounded-lg h-11 transition-all duration-300 inline-flex items-center justify-center px-4">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
-              Call Us
-            </a>
-          </div>
+          <h2 class="font-heading text-xl font-semibold text-slate-900 dark:text-warm-100 mb-3 tracking-tight">Plan your visit to Bomikhal</h2>
+          <p class="text-slate-600 dark:text-warm-300 text-[15px] mb-6 leading-relaxed">{clinicInfo.hours} · {clinicInfo.closed}</p>
+          <VisitActions />
         </div>
       </div>
 
@@ -185,7 +136,7 @@ const serviceSchema = {
       </div>
     </div>
 
-    <FAQSection title={`${data.title} — FAQs`} subtitle={`Common questions about ${data.title.toLowerCase()} answered by Dr. Arpita Dash.`} />
+    <FAQSection title="Planning your visit" subtitle="Fees, directions and appointments in Bomikhal" />
   </main>
   <Footer />
 </BaseLayout>

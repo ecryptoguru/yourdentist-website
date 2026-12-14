@@ -4,13 +4,14 @@ excerpt: "What foods should you avoid with braces? Get a complete list of do's a
 category: "Orthodontics"
 date: 2026-03-03
 readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 Getting braces means making some changes to your diet. Hard, sticky, and chewy foods can break brackets, bend wires, and slow down treatment. The good news is that you can still enjoy most foods with a little care. About 25% of braces patients experience a broken bracket during treatment, often due to eating the wrong foods.
 
 In Bhubaneswar, many braces patients struggle with dietary restrictions, especially when it comes to traditional Odia foods. Understanding what to avoid and how to modify your diet can prevent costly repairs and keep your treatment on track.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash and her team give every braces patient a clear list of foods to avoid and practical tips for eating well during orthodontic treatment.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash and her team give every braces patient a clear list of foods to avoid and practical tips for eating well during orthodontic treatment.
 
 ## Why some foods are bad for braces
 
@@ -247,5 +248,3 @@ Eat soft foods like yogurt, soup, mashed potatoes, smoothies, and scrambled eggs
 
 ### Can I eat non-vegetarian food with braces?
 Yes, but avoid bones and tough meats. Fish, soft chicken, and minced meat are good options. Cut everything into small pieces.
-
-If you have questions about eating with braces, visit YourDentist Laser Dental Clinic in Bhubaneswar. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

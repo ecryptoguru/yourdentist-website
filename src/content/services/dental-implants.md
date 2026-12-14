@@ -1,14 +1,12 @@
 ---
 title: "Dental Implants"
 slug: "dental-implants"
-priceRange: "₹15,000 – ₹50,000"
-shortDescription: "Permanent tooth replacement with natural look and feel."
+shortDescription: "Discuss replacing a missing tooth with an implant, bridge or denture."
 icon: "Anchor"
 benefits:
-  - "Permanent tooth replacement"
-  - "Prevents bone loss"
-  - "Natural look and feel"
-  - "No impact on adjacent teeth"
+  - "Can support a replacement tooth"
+  - "May help restore chewing"
+  - "Can avoid preparing adjacent teeth for a bridge"
 process:
   - "Comprehensive assessment"
   - "Implant placement surgery"
@@ -17,20 +15,12 @@ process:
   - "Crown attachment"
 ---
 
-Dental implants are the gold standard for tooth replacement at YourDentist Laser Dental Clinic in Bhubaneswar. Our implant procedures provide a permanent solution that looks, feels, and functions just like natural teeth, restoring your confidence and quality of life.
+## Is an implant an option for me?
 
-## What are Dental Implants?
+Bring any available scans and a list of medicines to your visit. Gum health, available bone and medical history can affect suitability. Ask how a bridge or a removable denture would compare in your situation.
 
-A dental implant is a titanium post surgically placed into the jawbone to replace a missing tooth root. Once integrated with the bone, a crown is attached to create a fully functional, natural-looking tooth. Implants can replace a single tooth, multiple teeth, or support full-arch restorations.
+## What could the estimate include?
 
-## Why Choose Dental Implants in Bhubaneswar?
+Ask about imaging, the implant itself, the connector, the crown and follow-up care. Check if extra procedures are expected, what the risks are and how healing affects the timing.
 
-Dental implants are the only tooth replacement option that prevents bone loss and preserves facial structure. Unlike dentures, implants are permanent, don't slip, and allow you to eat all your favorite foods without restriction. At YourDentist, we use premium implant systems with high success rates.
-
-## The Implant Process
-
-The implant procedure is performed in stages over 3-6 months. After the implant is placed, a healing period allows osseointegration (bone fusion). Once healed, an abutment and custom crown are attached. The result is a permanent, natural-looking tooth replacement.
-
-## Cost of Dental Implants in Bhubaneswar
-
-Dental implant costs in Bhubaneswar range from ₹25,000 to ₹50,000 per tooth, depending on the implant brand, bone grafting requirements, and crown material. We provide detailed cost estimates after a comprehensive assessment.
+Read the [FDA patient guide to implant benefits and risks](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know).

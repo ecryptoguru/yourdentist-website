@@ -3,14 +3,15 @@ title: "Thumb Sucking and Dental Effects — When to Worry and How to Stop"
 excerpt: "Thumb sucking is normal in babies but can affect teeth if it continues. Learn when to intervene and tips to help your child stop at YourDentist Bhubaneswar."
 category: "Paediatric Dentistry"
 date: 2026-08-22
-readTime: "7 min read"
+readTime: "8 min read"
+lastUpdated: 2026-12-15
 ---
 
 Thumb sucking is a natural reflex that helps babies feel secure. Most children stop on their own between ages 2 and 4. However, if thumb sucking continues after permanent teeth start coming in, it can affect how the teeth and jaws develop. Research shows that prolonged thumb sucking beyond age 5 can lead to significant orthodontic problems that may require years of treatment to correct. Studies indicate that about 15% of children still suck their thumbs after age 5.
 
 In Bhubaneswar, many parents are unsure when to intervene. Some try to stop the habit too early, causing unnecessary stress, while others wait too long and end up needing orthodontic treatment. Understanding the right timing and approach is key to protecting your child's dental development. Cultural practices in Odisha sometimes encourage thumb sucking as a soothing mechanism, making it harder to break.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps parents manage thumb sucking and prevent dental problems through gentle, evidence-based strategies that respect the child's emotional needs.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps parents manage thumb sucking and prevent dental problems through gentle, evidence-based strategies that respect the child's emotional needs.
 
 ## Why do babies and children suck their thumbs?
 
@@ -134,11 +135,6 @@ This timeline helps parents gauge when to act and what approach is appropriate a
 
 | Problem | Severity | Treatment needed | Cost (INR) |
 | --- | --- | --- | --- |
-| Mild protrusion | Minor | Habit stops, self-correction | ₹0 - ₹2,000 |
-| Open bite | Moderate | Orthodontic evaluation | ₹25,000 - ₹60,000 |
-| Crossbite | Moderate | Palatal expander + braces | ₹35,000 - ₹80,000 |
-| Narrow upper jaw | Moderate | Palatal expander | ₹15,000 - ₹30,000 |
-| Severe protrusion | Severe | Full braces or aligners | ₹40,000 - ₹1,50,000 |
 | Speech problems | Varies | Speech therapy referral | Varies |
 
 Early intervention at age 4 to 5 can prevent many of these problems and save significant treatment costs.
@@ -195,5 +191,3 @@ In infants, thumb sucking is separate from feeding and does not usually interfer
 
 ### Is thumb sucking related to thumb sucking in sleep?
 Nighttime thumb sucking is common and often the hardest to stop because the child is unconscious. A sock over the hand or a gentle reminder device can help. Dr. Dash can recommend strategies specifically for nighttime habits.
-
-For paediatric dental care in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

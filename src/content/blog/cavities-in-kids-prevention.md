@@ -4,13 +4,14 @@ excerpt: "Cavities in children are common but preventable. Learn the causes, war
 category: "Paediatric Dentistry"
 date: 2025-11-09
 readTime: "8 min read"
+lastUpdated: 2026-12-15
 ---
 
 Tooth decay is one of the most common childhood diseases, affecting nearly 50% of children in India. Children are at higher risk because their enamel is thinner and they often consume more sugary foods and drinks. The good news is that cavities in kids are largely preventable with the right habits, diet, and regular dental care. According to the WHO, dental caries is the most common non-communicable disease worldwide, and children are disproportionately affected.
 
 In Bhubaneswar, many parents are unaware that cavities can start as early as the first tooth. The rising availability of packaged snacks, soft drinks, and sweetened juices has made tooth decay increasingly common among young children. Traditional Odia sweets and festival foods also contribute to high sugar exposure. Early prevention is key to avoiding pain, infections, and costly treatments later.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps parents protect their children's teeth with preventive care, education, and child-friendly treatment. She focuses on making dental visits positive experiences while teaching families practical strategies to keep cavities at bay.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps parents protect their children's teeth with preventive care, education, and child-friendly treatment. She focuses on making dental visits positive experiences while teaching families practical strategies to keep cavities at bay.
 
 ## Why do children get cavities?
 
@@ -148,19 +149,9 @@ Early detection at regular checkups allows treatment at the earliest, least inva
 
 Consistent prevention at each age stage dramatically reduces the risk of cavities and the need for extensive treatment.
 
-## Cost of paediatric cavity treatment in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Paediatric filling | ₹800 - ₹2,500 |
-| Pulpotomy | ₹4,000 - ₹5,000 |
-| Stainless steel crown | ₹3,000 - ₹4,000 |
-| Zirconia crown | ₹7,000 - ₹10,000 |
-| Extraction | ₹500 - ₹2,000 |
-
 ## Why choose YourDentist for paediatric cavity care
 
-- Child-friendly and painless treatment approach.
+- Child-friendly and more comfortable treatment approach.
 - Experienced paediatric dentist, Dr. Arpita Dash.
 - Preventive care and parent education.
 - Tooth-coloured fillings for children.
@@ -211,5 +202,3 @@ At YourDentist, we use tooth-coloured composite fillings for children, which are
 
 ### How can I make my child enjoy brushing?
 Use flavoured toothpaste, colourful brushes, brushing apps with timers, and brush together as a family. Make it a fun routine rather than a chore. Dr. Dash can recommend child-friendly oral care products during your visit.
-
-For paediatric cavity care in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

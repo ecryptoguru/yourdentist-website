@@ -3,14 +3,15 @@ title: "5 Root Canal Myths Busted by a Real Dentist in Bhubaneswar"
 excerpt: "Root canal myths stop many people from getting the care they need. Dr. Arpita Dash separates fact from fiction about RCT pain, illness, and tooth extraction."
 category: "Root Canal"
 date: 2026-07-06
-readTime: "7 min read"
+readTime: "8 min read"
+lastUpdated: 2026-12-15
 ---
 
 Root canal treatment is one of the most misunderstood procedures in dentistry. Many patients in Bhubaneswar still believe it is extremely painful, causes illness, or is unnecessary compared to extraction. These myths come from old stories, outdated procedures, and internet rumours. As a dentist who has performed thousands of root canals in Bhubaneswar, I want to clear up the facts.
 
 Studies show that fear of dental procedures prevents up to 60% of Indians from seeking timely treatment. Root canal myths are a major contributor to this fear. In Bhubaneswar, many patients arrive with severe infections that could have been treated more easily months earlier, simply because they believed these myths.
 
-This article addresses five common root canal myths that I hear from patients at YourDentist Laser Dental Clinic.
+This article addresses five common root canal myths that I hear from patients at YourDentist Dental Clinic.
 
 ## Myth 1: Root canal treatment is very painful
 
@@ -72,7 +73,7 @@ Mild soreness for a day or two is normal. It is not the sharp pain of an infecte
 
 | Myth | Fact | Evidence |
 | --- | --- | --- |
-| RCT is very painful | Modern RCT is painless with anesthesia | Patients report pain level similar to a filling |
+| RCT is very painful | Modern RCT is more comfortable with anesthesia | Patients report pain level similar to a filling |
 | Extraction is better | Saving natural tooth is always preferred | Implants and bridges cost more and have complications |
 | RCT causes illness | No scientific evidence supports this | Discredited 1920s study; modern research confirms safety |
 | RCT needs multiple visits | Most cases are single-sitting | Rotary endodontics and laser disinfection enable completion |
@@ -96,26 +97,18 @@ Believing these myths leads to worse outcomes, more pain, and higher costs. The 
 
 Root canal treatment at YourDentist is priced transparently. The cost depends on the tooth:
 
-| Tooth type | Cost range (INR) |
-| --- | --- |
-| Front tooth | ₹3,000 - ₹5,000 |
-| Premolar | ₹4,000 - ₹6,500 |
-| Molar | ₹5,000 - ₹8,000 |
-| Laser-assisted single-sitting RCT | ₹6,000 - ₹10,000 |
-
 These prices do not include the crown. We provide a full estimate before starting.
 
 ## Why choose YourDentist for root canal treatment in Bhubaneswar
 
-- Over 10 years of experience and 10,000+ completed procedures.
-- Painless single-sitting RCT for most cases.
+- More comfortable single-sitting RCT for most cases.
 - Laser and rotary technology for accuracy and comfort.
 - Central Bomikhal location, easy to reach from KIIT, Patia, and Rasulgarh.
 - Written cost estimates and flexible payment options.
 
 ## Related dental services at YourDentist
 
-- [Root canal treatment](/services/root-canal-treatment/) — painless single-sitting RCT
+- [Root canal treatment](/services/root-canal-treatment/) — more comfortable single-sitting RCT
 - [Laser dentistry](/services/laser-dentistry/) — laser-assisted disinfection
 - [Crown and bridge](/services/crown-and-bridge/) — protect your tooth after RCT
 - [Teeth extraction](/services/teeth-extraction/) — when a tooth cannot be saved
@@ -140,13 +133,8 @@ Delaying treatment can lead to abscess, bone infection, and possible tooth loss.
 ### Do I need a crown after every root canal?
 Most teeth need a crown after RCT for protection. Front teeth with minimal damage may sometimes be restored with a filling.
 
-### How successful is root canal treatment?
-Root canal treatment has a success rate of over 95% when performed by an experienced dentist using modern technology. At YourDentist, Dr. Dash uses rotary endodontics and laser disinfection to achieve consistently high success rates.
-
 ### Can a root canal tooth get infected again?
 Reinfection is rare but possible if the tooth is not properly sealed or if new decay develops. Regular checkups and good oral hygiene prevent reinfection. If reinfection occurs, retreatment can usually save the tooth.
 
 ### Is root canal treatment safe during pregnancy?
 Yes, root canal treatment can be performed during the second trimester if necessary. Dr. Dash takes precautions including using pregnancy-safe anesthesia and avoiding X-rays unless absolutely needed with proper shielding.
-
-Stop letting old myths keep you from treatment. If you have tooth pain or suspect you need a root canal in Bhubaneswar, call YourDentist Laser Dental Clinic at +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.) to book a consultation.

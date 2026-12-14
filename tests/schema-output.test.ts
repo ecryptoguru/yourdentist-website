@@ -100,9 +100,9 @@ describe('built dist schema output', () => {
   });
 
   describeIf('homepage', () => {
-    it('preloads the resized hero webp', () => {
+    it('preloads the dentist portrait', () => {
       const html = read('index.html');
-      expect(html).toContain('hero-welcome-1200.webp');
+      expect(html).toContain('/images/gallery/1.jpg');
       expect(html).not.toContain('src="/images/hero-welcome.jpeg"');
     });
   });

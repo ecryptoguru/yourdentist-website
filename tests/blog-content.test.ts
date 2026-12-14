@@ -30,8 +30,8 @@ function parseFrontmatter(text: string): { fm: Record<string, string>; body: str
 }
 
 describe('blog content integrity', () => {
-  it('should have 106 blog posts', () => {
-    expect(files.length).toBe(106);
+  it('should have 107 blog posts', () => {
+    expect(files.length).toBe(107);
   });
 
   it('should have valid frontmatter with required fields in every post', () => {

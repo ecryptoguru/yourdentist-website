@@ -1,7 +1,6 @@
 ---
 title: "Complete & Removable Dentures"
 slug: "complete-removable-dentures"
-priceRange: "₹10,000 – ₹40,000"
 shortDescription: "Full and partial denture solutions tailored to your needs."
 icon: "Smile"
 benefits:
@@ -25,12 +24,8 @@ Dentures are removable prosthetic devices that replace missing teeth and surroun
 
 ## Types of Dentures Available
 
-At YourDentist Laser Dental Clinic, we offer complete dentures, partial dentures, flexible dentures, and implant-supported overdentures. Each type is custom-fabricated to fit your mouth precisely. Flexible dentures offer superior comfort without metal clasps, while implant-supported dentures provide maximum stability.
+At YourDentist Dental Clinic, we offer complete dentures, partial dentures, flexible dentures, and implant-supported overdentures. Each type is custom-fabricated to fit your mouth precisely. Flexible dentures offer superior comfort without metal clasps, while implant-supported dentures provide maximum stability.
 
 ## Getting Used to Dentures
 
 It typically takes 2-4 weeks to adjust to new dentures. Initially, you may experience slight discomfort, increased salivation, and difficulty speaking. These effects are temporary. We provide detailed care instructions and schedule follow-up adjustments to ensure a perfect fit.
-
-## Cost of Dentures in Bhubaneswar
-
-Denture costs in Bhubaneswar range from ₹10,000 for basic complete dentures to ₹40,000 for premium flexible or implant-supported options. The price depends on the type, material, and number of teeth being replaced.

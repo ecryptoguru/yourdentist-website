@@ -1,0 +1,63 @@
+import { describe, it, expect, vi } from 'vitest';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { clinicDate, dateError } from '../src/lib/appointment';
+import { clinicInfo } from '../src/lib/data';
+
+describe('Appointment requests', () => {
+  it('uses the Indian calendar even when the browser is abroad', () => {
+    expect(clinicDate(new Date('2026-12-13T18:30:00Z'))).toBe('2026-12-14');
+    expect(dateError('2026-12-14', '2026-12-13')).toContain('Monday');
+    expect(dateError('2026-12-13', '2026-12-14')).toBeTruthy();
+    expect(dateError('2027-02-30', '2026-12-14')).toBeTruthy();
+    expect(dateError('', '2026-12-14')).toBe('');
+    expect(dateError('2026-12-20', '2026-12-14')).toBe('');
+  });
+
+  it('does not send private parameters or invalid submissions to the counter', async () => {
+    const fetch = vi.fn().mockResolvedValue({});
+    vi.stubGlobal('fetch', fetch);
+    await import('../src/lib/visit-events');
+    const a = document.createElement('a');
+    a.id = 'appointment-request';
+    a.href = clinicInfo.whatsapp + 'private';
+    document.body.append(a);
+    window.addEventListener('click', e => e.preventDefault(), { once: true });
+    a.click();
+    expect(fetch).toHaveBeenCalledWith('/visit-events', {
+      method: 'POST', body: 'appointment_request', headers: { 'X-Clinic-Event': '1' },
+      credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true,
+    });
+    a.addEventListener('click', e => e.preventDefault());
+    a.click();
+    expect(fetch).toHaveBeenCalledTimes(1);
+    a.remove();
+    const maps = document.createElement('a');
+    document.body.append(maps);
+    maps.href = clinicInfo.mapUrl;
+    window.addEventListener('click', e => e.preventDefault(), { once: true });
+    maps.click();
+    expect(fetch).toHaveBeenCalledTimes(1);
+    maps.href = clinicInfo.directionsUrl;
+    window.addEventListener('click', e => e.preventDefault(), { once: true });
+    maps.click();
+    expect(fetch).toHaveBeenLastCalledWith('/visit-events', expect.objectContaining({ body: 'directions_click' }));
+    maps.remove();
+    vi.unstubAllGlobals();
+  });
+});
+
+it.skipIf(!existsSync('dist/index.html'))('keeps contact and pricing data consistent in all generated pages', () => {
+  for (const file of readdirSync('dist', { recursive: true, encoding: 'utf8' }).filter(f => f.endsWith('.html'))) {
+    const html = readFileSync('dist/' + file, 'utf8');
+    expect(html, file).not.toMatch(/751019|within 2 hours|₹(?!200\b)|10,000\+|4\.9.star|\/images\/before-after\//i);
+    for (const [, prefix, suffix] of html.matchAll(/href="(tel:|https:\/\/wa.me\/|https:\/\/www.google.com\/maps)([^"]+)"/g)) {
+      expect([clinicInfo.phoneLink, clinicInfo.whatsapp, clinicInfo.mapUrl, clinicInfo.directionsUrl.replace("&", "&amp;"), clinicInfo.directionsUrl], file).toContain(prefix + suffix);
+    }
+    const data = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
+    const clinic = data.find(d => d['@type'] === 'Dentist');
+    expect(clinic, file).toMatchObject({
+      telephone: clinicInfo.phone, address: { postalCode: '751010' },
+      makesOffer: { price: 200 }, hasMap: clinicInfo.mapUrl,
+    });
+  }
+});

@@ -3,14 +3,15 @@ title: "Bone Grafting for Dental Implants — When Is It Needed?"
 excerpt: "Bone grafting rebuilds jawbone for dental implants. Learn when grafting is needed, types of grafts, cost, and recovery at YourDentist Bhubaneswar."
 category: "Dental Implants"
 date: 2025-10-29
-readTime: "8 min read"
+readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 Dental implants need a strong, healthy jawbone for support. When bone has been lost due to tooth extraction, gum disease, or injury, bone grafting may be needed before implant placement. Bone grafting rebuilds the jawbone so it can hold an implant securely. Studies show that up to 50% of bone width can be lost within the first year after tooth extraction if no grafting is performed.
 
 In Bhubaneswar, many patients who have delayed implant treatment after tooth extraction require bone grafting because the jawbone has shrunk significantly. Early intervention with socket preservation at the time of extraction can often prevent the need for extensive grafting later.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash evaluates bone density with CBCT scans and recommends grafting when necessary, using advanced grafting materials and techniques.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash evaluates bone density with CBCT scans and recommends grafting when necessary, using advanced grafting materials and techniques.
 
 ## Why bone grafting is needed for implants
 
@@ -72,13 +73,6 @@ The graft needs 3 to 6 months to integrate with your natural bone. During this t
 Once the graft has healed, the CBCT scan is repeated to confirm bone density. The implant is then placed normally.
 
 ## Bone grafting cost in Bhubaneswar
-
-| Procedure | Cost range (INR) |
-| --- | --- |
-| Minor bone grafting (single site) | ₹5,000 - ₹15,000 |
-| Major bone grafting | ₹15,000 - ₹30,000 |
-| Sinus lift (one side) | ₹15,000 - ₹25,000 |
-| Sinus lift (both sides) | ₹25,000 - ₹40,000 |
 
 These costs are in addition to the implant cost.
 
@@ -159,7 +153,7 @@ Socket preservation at the time of extraction is the best way to maintain bone f
 
 ## Related dental services at YourDentist
 
-- [Dental implants](/services/dental-implants/) — permanent tooth replacement
+- [Dental implants](/services/dental-implants/) — options for missing teeth
 - [Crown and bridge](/services/crown-and-bridge/) — implant crowns and bridges
 - [Teeth extraction](/services/teeth-extraction/) — extraction and socket preservation
 - [Complete dentures](/services/complete-removable-dentures/) — alternative to implants
@@ -175,9 +169,6 @@ Bone grafts take 3 to 6 months to integrate before an implant can be placed.
 ### Can I get an implant without bone grafting?
 Yes, if your jawbone is thick and dense enough. Dr. Dash will determine this from your CBCT scan.
 
-### How much does bone grafting cost in Bhubaneswar?
-Bone grafting costs ₹5,000 to ₹30,000 depending on the type and extent of grafting needed.
-
 ### What is a sinus lift?
 A sinus lift adds bone to the upper jaw near the sinus cavity to create enough height for dental implants.
 
@@ -192,5 +183,3 @@ Yes, bone grafting is a well-established procedure with a high success rate. The
 
 ### Can bone grafting and implant placement be done at the same time?
 In some cases, minor grafting can be done simultaneously with implant placement. This reduces the total treatment time. However, for larger grafts or sinus lifts, a separate healing period is needed before implant placement.
-
-For a bone grafting assessment in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

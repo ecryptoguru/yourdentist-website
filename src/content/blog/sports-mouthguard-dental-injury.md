@@ -4,13 +4,14 @@ excerpt: "A sports mouthguard protects teeth, gums, and jaws during contact spor
 category: "General Dental Health"
 date: 2026-08-08
 readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 Sports injuries are a common cause of broken, chipped, or knocked-out teeth. A mouthguard is one of the simplest and most effective ways to protect teeth and jaws during physical activity. Whether you play cricket, football, kabaddi, or any contact sport, a mouthguard should be part of your gear. The American Dental Association reports that over 200,000 oral injuries are prevented annually by mouthguards.
 
 Studies show that athletes who do not wear mouthguards are 60 times more likely to suffer dental injuries than those who do. Despite this, many players in Bhubaneswar and across India still do not use mouthguards. In Odisha, where cricket and football are hugely popular among school and college students, the lack of mouthguard awareness leads to preventable dental emergencies every sports season.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash provides custom sports mouthguards for athletes of all ages. Whether you are a school cricketer, a college footballer, or a weekend warrior, a properly fitted mouthguard is essential.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash provides custom sports mouthguards for athletes of all ages. Whether you are a school cricketer, a college footballer, or a weekend warrior, a properly fitted mouthguard is essential.
 
 ## What is a sports mouthguard?
 
@@ -25,14 +26,6 @@ Mouthguards are recommended for:
 - Children and adults who play competitive sports
 - People with braces who play sports
 - Anyone participating in high-impact activities
-
-## Types of mouthguards
-
-| Type | Description | Cost range (INR) | Protection |
-| --- | --- | --- | --- |
-| Stock mouthguard | Pre-formed, ready to wear | ₹200 - ₹1,000 | Low |
-| Boil-and-bite | Softened in hot water, then bitten into | ₹500 - ₹2,000 | Moderate |
-| Custom mouthguard | Made from a dental impression | ₹2,000 - ₹8,000 | High |
 
 ## Why custom mouthguards are best
 
@@ -123,14 +116,6 @@ For athletes with braces, Dr. Dash recommends specially designed orthodontic mou
 
 ## Cost of dental sports injuries vs mouthguard cost
 
-| Injury type | Treatment cost (INR) | Mouthguard cost (INR) | Prevention value |
-| --- | --- | --- | --- |
-| Chipped tooth | ₹1,000 - ₹5,000 (bonding) | ₹2,000 - ₹8,000 | Saves pain and cost |
-| Knocked-out tooth | ₹15,000 - ₹50,000 (implant) | ₹2,000 - ₹8,000 | Saves ₹23,000+ |
-| Broken bracket (braces patient) | ₹500 - ₹2,000 (repair) | ₹2,000 - ₹8,000 | Prevents lacerations |
-| Jaw fracture | ₹50,000+ (surgery) | ₹2,000 - ₹8,000 | Prevents hospitalisation |
-| Multiple tooth injury | ₹50,000 - ₹2,00,000 | ₹2,000 - ₹8,000 | Saves massive cost |
-
 A custom mouthguard is one of the most cost-effective investments an athlete can make. The cost of treating a single knocked-out tooth is 10 to 25 times the cost of a mouthguard.
 
 ## Mouthguard maintenance and replacement guide
@@ -145,14 +130,6 @@ A custom mouthguard is one of the most cost-effective investments an athlete can
 | After an injury | Even if no visible damage | Have it inspected by Dr. Dash |
 
 Regular inspection ensures your mouthguard continues to provide optimal protection.
-
-## Cost of custom mouthguard in Bhubaneswar
-
-| Type | Cost range (INR) |
-| --- | --- |
-| Stock mouthguard | ₹200 - ₹1,000 |
-| Boil-and-bite | ₹500 - ₹2,000 |
-| Custom mouthguard | ₹2,000 - ₹8,000 |
 
 ## Why choose YourDentist for custom mouthguards
 
@@ -177,9 +154,6 @@ Yes, mouthguards protect your teeth, gums, and jaw during contact and high-impac
 
 ### What type of mouthguard is best?
 Custom mouthguards made by a dentist provide the best fit and protection.
-
-### How much does a custom mouthguard cost?
-Custom mouthguards cost ₹2,000 to ₹8,000 at YourDentist.
 
 ### Can I wear a mouthguard with braces?
 Yes, custom mouthguards can be made to fit over braces.
@@ -207,5 +181,3 @@ Custom mouthguards are designed to allow normal breathing and speaking. Stock mo
 
 ### Are mouthguards mandatory in any sports in Bhubaneswar?
 While not legally mandated, many school and college sports associations in Bhubaneswar recommend mouthguards for contact sports. Dr. Dash can provide a letter recommending a mouthguard if your school requires one.
-
-For a custom sports mouthguard in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

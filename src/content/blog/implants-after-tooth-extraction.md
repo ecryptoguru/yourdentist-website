@@ -3,14 +3,15 @@ title: "Dental Implants After Tooth Extraction — Timing and Options"
 excerpt: "Should you get an implant immediately after tooth extraction or wait? Learn about immediate, early, and delayed implant placement at YourDentist."
 category: "Dental Implants"
 date: 2026-04-16
-readTime: "8 min read"
+readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 After a tooth extraction, one of the first questions patients ask is, "When can I get an implant?" The timing depends on the condition of the tooth, the bone, and the gums. There are three main options: immediate implant placement, early implant placement, and delayed implant placement. Research shows that up to 50% of jawbone width can be lost within the first year after extraction if no socket preservation is performed.
 
 In Bhubaneswar, many patients delay implant planning after extraction, not realising that the jawbone shrinks rapidly once a tooth is removed. Early planning with Dr. Dash can preserve bone and reduce the need for extensive grafting later.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash evaluates each case with CBCT imaging and recommends the best timing for implant placement.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash evaluates each case with CBCT imaging and recommends the best timing for implant placement.
 
 ## Three timing options for implants after extraction
 
@@ -104,12 +105,6 @@ When a tooth is extracted and implant placement is delayed, the jawbone in that 
 - Improves implant success rate
 - Better aesthetic outcome
 
-### Cost of socket preservation
-
-| Procedure | Cost range (INR) |
-| --- | --- |
-| Socket preservation graft | ₹5,000 - ₹15,000 |
-
 ## What happens during healing after extraction
 
 | Time | What happens |
@@ -122,12 +117,6 @@ When a tooth is extracted and implant placement is delayed, the jawbone in that 
 ## Temporary tooth options during healing
 
 While waiting for an implant, you may want a temporary tooth for appearance:
-
-| Option | Description | Cost |
-| --- | --- | --- |
-| Flipper (temporary denture) | Removable acrylic tooth | ₹1,500 - ₹5,000 |
-| Essix retainer | Clear retainer with a tooth | ₹2,000 - ₹6,000 |
-| Temporary bridge | Fixed to adjacent teeth | ₹5,000 - ₹10,000 |
 
 ## How Dr. Arpita Dash decides the timing
 
@@ -170,16 +159,6 @@ Dr. Dash will discuss which option is best for your specific situation after a t
 
 Proper care during the healing period ensures the best conditions for successful implant placement.
 
-## Cost of implant after extraction in Bhubaneswar
-
-| Procedure | Cost range (INR) |
-| --- | --- |
-| Tooth extraction | ₹500 - ₹3,000 |
-| Socket preservation | ₹5,000 - ₹15,000 |
-| Implant placement | ₹15,000 - ₹50,000 |
-| Crown (zirconia) | ₹12,000 - ₹20,000 |
-| **Total (without grafting)** | **₹28,000 - ₹73,000** |
-
 ## Why choose YourDentist for implants after extraction
 
 - CBCT-guided planning for precise timing.
@@ -191,7 +170,7 @@ Proper care during the healing period ensures the best conditions for successful
 
 ## Related dental services at YourDentist
 
-- [Dental implants](/services/dental-implants/) — permanent tooth replacement
+- [Dental implants](/services/dental-implants/) — options for missing teeth
 - [Teeth extraction](/services/teeth-extraction/) — extraction with socket preservation
 - [Crown and bridge](/services/crown-and-bridge/) — implant crowns and bridges
 - [Bone grafting](/services/dental-implants/) — socket preservation and sinus lift
@@ -210,9 +189,6 @@ Socket preservation is placing bone graft material into the extraction socket to
 ### Will I have a gap in my smile while waiting for an implant?
 We provide temporary tooth options like flippers or retainers to fill the gap during healing.
 
-### How much does an implant cost after extraction in Bhubaneswar?
-The total cost including extraction, implant, and crown ranges from ₹28,000 to ₹73,000.
-
 ### Can smokers get implants after extraction?
 Smoking increases the risk of implant failure. Dr. Dash recommends quitting smoking before implant placement. If you cannot quit, delayed placement with careful monitoring may be the safest option.
 
@@ -224,5 +200,3 @@ You can get an implant years after extraction, but you may need bone grafting if
 
 ### Can I get an immediate implant for a molar?
 Immediate implants for molars are possible but more challenging due to the larger socket and multiple roots. Dr. Dash will assess your CBCT scan to determine if immediate placement is safe for your molar.
-
-For an implant consultation after tooth extraction in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

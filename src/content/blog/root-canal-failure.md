@@ -4,13 +4,14 @@ excerpt: "Root canal failure is rare but possible. Learn the signs, causes, and 
 category: "Root Canal"
 date: 2026-06-28
 readTime: "8 min read"
+lastUpdated: 2026-12-15
 ---
 
 Root canal treatment has a high success rate, but in some cases the treatment does not fully resolve the infection. When a root canal fails, the tooth may become painful again, the infection may return, or a new problem may develop. The good news is that a failed root canal can often be treated with retreatment or minor surgery. Studies show that root canal success rates are 86 to 98% for primary treatment, meaning failure is relatively rare.
 
 In Bhubaneswar, many patients delay seeking help when they suspect root canal failure, hoping the pain will go away. Unfortunately, delayed treatment of a failed root canal can lead to more serious infections, bone loss, and eventual tooth loss. Recognising the signs early and seeking prompt treatment gives the best chance of saving the tooth.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash handles root canal failures with careful diagnosis and appropriate treatment options.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash handles root canal failures with careful diagnosis and appropriate treatment options.
 
 ## What is root canal failure?
 
@@ -112,14 +113,6 @@ Root canal retreatment has a success rate of 65% to 85%, depending on the cause 
 
 ## Cost of root canal retreatment in Bhubaneswar
 
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Root canal retreatment | ₹4,000 - ₹7,000 |
-| Apicoectomy | ₹8,000 - ₹10,000 |
-| New crown | ₹4,000 - ₹20,000 |
-| Extraction | ₹1500 - ₹3,000 |
-| Dental implant | ₹15,000 - ₹50,000 |
-
 The exact cost depends on the complexity and whether additional procedures are needed.
 
 ## How to prevent root canal failure
@@ -147,14 +140,6 @@ The exact cost depends on the complexity and whether additional procedures are n
 Understanding these risk factors helps patients take preventive steps to protect their root canal investment.
 
 ## Treatment option comparison for failed root canals
-
-| Option | Success rate | Cost (INR) | Time required | Best for |
-| --- | --- | --- | --- | --- |
-| Retreatment | 65 to 85% | ₹6,000 - ₹12,000 | 1 to 2 visits | Most common failure causes |
-| Apicoectomy | 70 to 90% | ₹8,000 - ₹15,000 | 1 visit | Persistent root tip infection |
-| Extraction + implant | 95%+ | ₹15,500 - ₹53,000 | 3 to 6 months | Unrestorable teeth |
-| Extraction + bridge | 90%+ | ₹12,000 - ₹54,000 | 2 to 3 weeks | Adjacent teeth healthy enough |
-| Monitoring only | Varies | ₹500 - ₹2,000 | Ongoing | Asymptomatic, stable cases |
 
 Dr. Dash discusses all options and helps you choose the most appropriate treatment based on your specific situation, budget, and long-term dental health goals.
 
@@ -213,5 +198,3 @@ Apicoectomy is done under local anaesthesia and is not painful during the proced
 
 ### Can I prevent root canal failure after treatment?
 Yes. Get the permanent crown placed promptly, maintain excellent oral hygiene, avoid biting hard foods on the treated tooth, attend 6-month checkups, and address any new dental issues immediately. These steps significantly reduce failure risk.
-
-If you suspect your root canal has failed, contact YourDentist Laser Dental Clinic in Bhubaneswar at +91 7064719630 or [WhatsApp us](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.) for an evaluation.

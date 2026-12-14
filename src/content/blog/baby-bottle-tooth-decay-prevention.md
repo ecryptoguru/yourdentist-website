@@ -4,13 +4,14 @@ excerpt: "Baby bottle tooth decay can damage baby teeth. Learn the causes, preve
 category: "Paediatric Dentistry"
 date: 2025-09-08
 readTime: "7 min read"
+lastUpdated: 2026-12-15
 ---
 
 Baby bottle tooth decay, also called early childhood caries, is a serious form of tooth decay that affects infants and toddlers. It happens when baby teeth are frequently exposed to sugary liquids for long periods, especially during sleep. This condition is alarmingly common in India, affecting up to 50% of preschool children in some regions. The WHO identifies early childhood caries as a significant public health problem worldwide.
 
 In Bhubaneswar, many parents are unaware that putting a baby to sleep with a bottle of milk or juice can cause severe tooth decay. The sugar pools around the teeth overnight, feeding bacteria that produce acids which destroy tooth enamel. Traditional practices of giving sweetened water or honey to infants also contribute. By the time parents notice the problem, significant damage may have already occurred.
 
-At YourDentist Laser Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps parents prevent and treat baby bottle tooth decay through early education, preventive care, and gentle treatment options designed for young children.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash helps parents prevent and treat baby bottle tooth decay through early education, preventive care, and gentle treatment options designed for young children.
 
 ## What causes baby bottle tooth decay?
 
@@ -105,13 +106,6 @@ Consistent prevention from birth dramatically reduces the risk of baby bottle to
 
 ## Cost of prevention vs treatment
 
-| Approach | Cost (INR) | Long-term benefit |
-| --- | --- | --- |
-| Prevention (fluoride, cleaning, diet) | ₹500 - ₹3,000 per year | Prevents all decay |
-| Early treatment (fluoride, fillings) | ₹1,000 - ₹4,000 per tooth | Stops decay progression |
-| Advanced treatment (crowns, pulpotomy) | ₹4,000 - ₹9,000 per tooth | Saves tooth but costly |
-| Severe treatment (extraction, space maintainer) | ₹1,000 - ₹6,000+ | Tooth lost, future orthodontic risk |
-
 Prevention costs a fraction of treatment and avoids pain and trauma for your child.
 
 ## Treating baby bottle tooth decay
@@ -133,14 +127,6 @@ If decay reaches the pulp, a pulpotomy or extraction may be necessary. Crowns ma
 If infection spreads, antibiotics and dental treatment are needed urgently.
 
 ## Cost of treatment in Bhubaneswar
-
-| Treatment | Cost range (INR) |
-| --- | --- |
-| Fluoride treatment | ₹500 - ₹1,500 |
-| Paediatric filling | ₹1000 - ₹2,000 |
-| Pulpotomy | ₹4,000 - ₹5,000 |
-| Stainless steel crown | ₹2,000 - ₹4,000 |
-| Extraction | ₹500 - ₹2,000 |
 
 Prevention is much cheaper and easier than treatment.
 
@@ -196,5 +182,3 @@ Gradually replace milk with water in the night bottle. Over 1 to 2 weeks, transi
 
 ### Does breastfeeding cause tooth decay?
 Breast milk alone is less likely to cause decay than formula or juice. However, frequent night feeding without cleaning can contribute. Wipe your baby's gums or brush their teeth after the last feed at night.
-
-For paediatric dental care in Bhubaneswar, visit YourDentist Laser Dental Clinic. Call +91 7064719630 or [message us on WhatsApp](https://wa.me/917064719630?text=Hi,%20I%20would%20like%20to%20book%20an%20appointment.).

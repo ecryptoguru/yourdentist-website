@@ -12,12 +12,12 @@ describe('BaseLayout.astro schema', () => {
   const content = readFile('layouts/BaseLayout.astro');
 
   it('should use correct email yourdentist27@gmail.com in JSON-LD', () => {
-    expect(content).toMatch(/yourdentist27@gmail\.com/);
+    expect(content).toMatch(/email: clinicInfo\.email/);
     expect(content).not.toMatch(/yourdentist\.clinic@gmail\.com/);
   });
 
   it('should have correct phone in schema', () => {
-    expect(content).toMatch(/\+91 7064719630/);
+    expect(content).toMatch(/telephone: clinicInfo\.phone/);
   });
 
   it('should have Dentist type in schema', () => {
@@ -25,7 +25,7 @@ describe('BaseLayout.astro schema', () => {
   });
 
   it('should have correct clinic name in schema', () => {
-    expect(content).toMatch(/YourDentist Laser Dental Clinic/);
+    expect(content).toMatch(/name: clinicInfo\.name/);
   });
 });
 
@@ -184,9 +184,9 @@ describe('Build output integrity', () => {
     expect(html).toMatch(/VideoObject/);
   });
 
-  it('achievements page should have category labels in built HTML', () => {
+  it('holds case photos until approved', () => {
     const html = readDistFile('achievements/index.html');
-    expect(html).toMatch(/Crowns and Bridges/);
+    expect(html).not.toContain("/images/before-after/");
   });
 
   it('certificates page should have certificate titles in built HTML', () => {
@@ -194,15 +194,15 @@ describe('Build output integrity', () => {
     expect(html).toMatch(/Indian Dental Conference/);
   });
 
-  it('homepage should have aboutUsContent in built HTML', () => {
+  it('homepage shows the fee and appointment handoff', () => {
     const html = readDistFile('index.html');
-    expect(html).toMatch(/Redefining Your/);
-    expect(html).toMatch(/Painless Treatments/);
+    expect(html).toContain("₹200 general dental check-up");
+    expect(html).toContain("appointment-request");
   });
 
   it('homepage should have correct email in built HTML', () => {
     const html = readDistFile('index.html');
-    expect(html).toMatch(/yourdentist27@gmail\.com/);
+    expect(html).toContain("yourdentist27@gmail.com");
     expect(html).not.toMatch(/yourdentist\.clinic@gmail\.com/);
   });
 

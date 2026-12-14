@@ -1,12 +1,12 @@
 ---
 title: "Teeth Extraction"
 slug: "teeth-extraction"
-shortDescription: "Safe and painless tooth removal when necessary."
+shortDescription: "Tooth removal when a tooth cannot be saved."
 icon: "Scissors"
 benefits:
   - "Removes problematic teeth safely"
   - "Prevents infection spread"
-  - "Painless procedure"
+  - "Local anaesthetic for comfort"
   - "Quick healing with proper care"
 process:
   - "Examination and X-ray"
@@ -16,7 +16,7 @@ process:
   - "Post-care instructions"
 ---
 
-When a tooth cannot be saved, we perform extractions at YourDentist Laser Dental Clinic in Bhubaneswar with the utmost care and precision. Using modern anesthesia and gentle techniques, we ensure the procedure is as comfortable as possible with minimal recovery time.
+When a tooth cannot be saved, we perform extractions at YourDentist Dental Clinic in Bhubaneswar with the utmost care and precision. Using modern anesthesia and gentle techniques, we ensure the procedure is as comfortable as possible with minimal recovery time.
 
 ## When is Tooth Extraction Necessary?
 
@@ -28,7 +28,7 @@ Wisdom teeth often cause problems when they don't have enough space to erupt pro
 
 ## What to Expect
 
-The extraction procedure is performed under local anesthesia, ensuring you feel no pain during the process. Most extractions take 20-40 minutes. After the procedure, we provide detailed aftercare instructions to promote quick healing and prevent complications.
+The extraction procedure is performed under local anesthesia, to help manage discomfort. Most extractions take 20-40 minutes. After the procedure, we provide detailed aftercare instructions to promote quick healing and prevent complications.
 
 ## Recovery After Extraction
 

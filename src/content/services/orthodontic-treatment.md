@@ -1,14 +1,12 @@
 ---
-title: "Orthodontic Treatment"
+title: "Braces and Clear Aligners"
 slug: "orthodontic-treatment"
-priceRange: "₹25,000 – ₹1,50,000"
-shortDescription: "Braces & clear aligners for all ages to achieve perfect alignment."
+shortDescription: "Compare fixed braces and removable aligners for your teeth and bite."
 icon: "AlignCenterHorizontal"
 benefits:
-  - "Corrects misaligned teeth and jaws"
-  - "Improves oral function"
-  - "Enhances smile aesthetics"
-  - "Prevents long-term dental issues"
+  - "Can improve tooth alignment"
+  - "May help correct a bite problem"
+  - "A retention plan helps maintain the result"
 process:
   - "Initial consultation and assessment"
   - "Digital scan and treatment planning"
@@ -18,20 +16,12 @@ process:
   - "Retainer fitting after completion"
 ---
 
-We offer comprehensive orthodontic solutions in Bhubaneswar including traditional braces and modern clear aligners. Our treatments are suitable for children, teenagers, and adults. We create personalised treatment plans to achieve optimal teeth alignment and a beautiful smile.
+## Braces or clear aligners?
 
-## What is Orthodontic Treatment?
+At a first visit, explain what you would like to change and ask how your bite affects the options. Bring previous dental records if you have them. Assessment may involve further records before a plan can be confirmed.
 
-Orthodontic treatment corrects misaligned teeth and jaws using braces or clear aligners. It improves both the function and appearance of your smile, making it easier to clean your teeth and reducing the risk of dental problems in the future.
+## What should I compare?
 
-## Braces vs Clear Aligners
+Ask about fitting, follow-up appointments, repairs and retainers. Check which items are included in the written estimate and how frequently you will need to travel to Bomikhal.
 
-Traditional braces use metal brackets and wires to gradually move teeth into position. They are effective for all types of alignment issues, including complex cases. Clear aligners are transparent, removable trays that offer a discreet alternative for mild to moderate cases. During your consultation at our Bhubaneswar clinic, Dr. Arpita Dash will recommend the best option for your needs.
-
-## Treatment Duration
-
-Orthodontic treatment typically takes 12-24 months depending on the complexity of your case. Regular adjustment appointments every 4-6 weeks ensure steady progress. After treatment, retainers are worn to maintain the results.
-
-## Cost of Braces in Bhubaneswar
-
-The cost of orthodontic treatment in Bhubaneswar ranges from ₹25,000 for basic metal braces to ₹1,50,000 for premium clear aligners. We offer flexible payment options and will provide a detailed treatment plan with costs during your consultation.
+Read the [NHS guide to braces](https://www.nhs.uk/tests-and-treatments/braces/).

@@ -11,12 +11,9 @@ function readFile(relativePath: string): string {
 describe('Achievements page (achievements.astro)', () => {
   const content = readFile('pages/achievements.astro');
 
-  it('should import achievementPhotos and achievementNarrative from data', () => {
-    expect(content).toMatch(/import\s+\{[^}]*achievementPhotos[^}]*achievementNarrative[^}]*\}\s+from\s+['"]@\/lib\/data['"]/);
-  });
-
-  it('should display achievement narrative paragraph', () => {
-    expect(content).toMatch(/achievementNarrative/);
+  it('only displays cases approved for publication', () => {
+    expect(content).toContain('approvedCases: number[] = []');
+    expect(content).toContain('approvedCases.includes(photo.id)');
   });
 
   it('should render category labels below each photo', () => {

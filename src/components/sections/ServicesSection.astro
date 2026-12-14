@@ -1,9 +1,10 @@
 ---
-import { serviceVideos } from '@/lib/data';
 import { getServiceIcon } from '@/lib/icons';
 import { getCollection } from 'astro:content';
 
-const services = await getCollection('services');
+const priority = ["root-canal-treatment", "orthodontic-treatment", "dental-implants"];
+const services = (await getCollection("services")).filter(s => priority.includes(s.data.slug))
+  .sort((a, b) => priority.indexOf(a.data.slug) - priority.indexOf(b.data.slug));
 ---
 
 <section class="section-padding bg-cream dark:bg-warm-900 relative" id="services">
@@ -13,10 +14,10 @@ const services = await getCollection('services');
     <div class="text-center mb-16 lg:mb-20 reveal">
       <span class="text-teal-700 dark:text-teal-400 font-medium text-sm tracking-[0.15em] uppercase">Our Services</span>
       <h2 class="font-heading text-4xl sm:text-[42px] font-semibold text-slate-900 dark:text-warm-100 mt-4 mb-5 tracking-tight leading-[1.1]">
-        Comprehensive Dental <span class="text-gradient-teal">Care Solutions</span>
+        What would you like help with?
       </h2>
       <p class="text-slate-500 dark:text-warm-400 max-w-2xl mx-auto text-[15px] leading-relaxed">
-        From preventive care to advanced restorative treatments, we offer a full spectrum of dental services using the latest technology.
+        <a href="/services/" class="underline">Explore all dental services</a>
       </p>
     </div>
 
@@ -24,7 +25,6 @@ const services = await getCollection('services');
       {
         services.map((service, i) => {
           const data = service.data;
-          const videoSrc = serviceVideos[data.slug];
           return (
             <div class="stagger-item" style={`transition-delay: ${i * 0.08}s`}>
               <a href={`/services/${data.slug}/`} class="h-full flex">
@@ -42,24 +42,6 @@ const services = await getCollection('services');
                       <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
                     </svg>
                   </span>
-                  {videoSrc && (
-                    <div class="relative mt-4 rounded-lg overflow-hidden bg-teal-50 dark:bg-teal-900/40 border border-teal-100/60 dark:border-teal-800/60">
-                      <video
-                        src={videoSrc}
-                        class="w-full h-32 object-cover"
-                        muted
-                        loop
-                        playsinline
-                        preload="none"
-                        data-hover-play
-                        aria-hidden="true"
-                      />
-                      <div class="absolute inset-0 flex flex-col items-center justify-center gap-1.5 bg-teal-50/85 dark:bg-warm-800/85 group-hover:opacity-0 transition-opacity duration-300 pointer-events-none">
-                        <svg class="w-5 h-5 text-teal-700 dark:text-teal-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3" /></svg>
-                        <span class="text-[11px] font-medium text-teal-700 dark:text-teal-400 tracking-wide">Hover to preview</span>
-                      </div>
-                    </div>
-                  )}
                 </div>
               </a>
             </div>
@@ -69,14 +51,3 @@ const services = await getCollection('services');
     </div>
   </div>
 </section>
-
-<script>
-  document.querySelectorAll('[data-hover-play]').forEach((video) => {
-    const el = video as HTMLVideoElement;
-    el.addEventListener('mouseenter', () => el.play().catch(() => {}));
-    el.addEventListener('mouseleave', () => {
-      el.pause();
-      el.currentTime = 0;
-    });
-  });
-</script>

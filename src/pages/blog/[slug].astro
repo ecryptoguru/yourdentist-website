@@ -32,6 +32,12 @@ const faqs = parseFaq(post.body ?? '');
 const wordCount = countWords(post.body ?? '');
 const toc = extractToc(post.body ?? '');
 const categorySlug = slugifyCategory(data.category);
+const serviceLinks: Record<string, [string, string]> = {
+  'root-canal': ['root-canal-treatment', 'Root canal treatment'],
+  'orthodontics': ['orthodontic-treatment', 'Braces and aligners'],
+  'dental-implants': ['dental-implants', 'Dental implants'],
+};
+const treatment = serviceLinks[categorySlug];
 
 const relatedPosts = [
   ...posts
@@ -52,6 +58,7 @@ const prevPost = postIndex < chronological.length - 1 ? chronological[postIndex 
 
 const published = data.date.toISOString().slice(0, 10);
 const modified = (data.lastUpdated ?? data.date).toISOString().slice(0, 10);
+const reviewed = data.reviewedOn?.toISOString().slice(0, 10);
 const ogImage = `${SITE_URL}/images/og/${categorySlug}.jpg`;
 
 const articleLd = {
@@ -67,7 +74,7 @@ const articleLd = {
   wordCount,
   articleSection: data.category,
   keywords: [data.category, 'dentist Bhubaneswar', 'dental clinic Bhubaneswar', 'Dr. Arpita Dash', 'YourDentist'],
-  author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: doctor.name, jobTitle: 'Dental Surgeon & Smile Specialist', url: `${SITE_URL}/about/` },
+  author: { '@id': `${SITE_URL}/#organization` },
   publisher: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: clinicInfo.name, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/clinic.jpg` } },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/blog/${slug}/` },
   isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/blog/#blog`, name: 'YourDentist Dental Health Blog' },
@@ -85,7 +92,7 @@ const faqLd = {
 };
 ---
 
-<BaseLayout title={`${data.title} | YourDentist Bhubaneswar`} description={data.excerpt} type="article" ogImage={ogImage} lastReviewed={modified}>
+<BaseLayout title={`${data.title} | YourDentist Bhubaneswar`} description={data.excerpt} type="article" ogImage={ogImage} lastReviewed={reviewed}>
   <Fragment slot="head">
     <script type="application/ld+json" set:html={jsonLd(articleLd)} />
     {faqs.length > 0 && <script type="application/ld+json" set:html={jsonLd(faqLd)} />}
@@ -99,7 +106,7 @@ const faqLd = {
           <div class="aspect-video rounded-xl overflow-hidden mb-8 border border-slate-200/40 dark:border-warm-600 shadow-premium">
             <img
               src={`/images/blog/${categorySlug}.svg`}
-              alt={`${data.category} — YourDentist Laser Dental Clinic`}
+              alt={`${data.category} — YourDentist Dental Clinic`}
               width="1200"
               height="675"
               fetchpriority="high"
@@ -117,11 +124,12 @@ const faqLd = {
           <div class="flex flex-wrap items-center gap-4 mb-8">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 bg-teal-50 dark:bg-teal-900/40 border border-teal-100 dark:border-teal-800 rounded-full flex items-center justify-center">
-                <span class="bg-teal-50 dark:bg-teal-900/40 text-teal-700 dark:text-teal-400 text-sm font-bold">AD</span>
+                <span class="bg-teal-50 dark:bg-teal-900/40 text-teal-700 dark:text-teal-400 text-sm font-bold">YD</span>
               </div>
               <div>
-                <p class="font-medium text-slate-900 dark:text-warm-100 text-sm">{doctor.name}</p>
-                <p class="text-slate-500 dark:text-warm-400 text-xs">Dental Surgeon & Smile Specialist</p>
+                <p class="font-medium text-slate-900 dark:text-warm-100 text-sm">{clinicInfo.name}</p>
+                <p class="text-slate-500 dark:text-warm-400 text-xs">Patient guide</p>
+                {reviewed && <p class="text-slate-500 dark:text-warm-400 text-xs">Reviewed by {doctor.name} on <time datetime={reviewed}>{formatDate(data.reviewedOn!)}</time></p>}
               </div>
             </div>
             <div class="w-px h-8 bg-slate-200 dark:bg-warm-600 hidden sm:block"></div>
@@ -170,6 +178,13 @@ const faqLd = {
         <div class="reveal" style="transition-delay: 0.2s">
           <div class="prose prose-slate dark:prose-invert max-w-none mb-12">
             <Content />
+            <aside class="mt-8 border-t pt-5">
+              {treatment && <p><a href={`/services/${treatment[0]}/`}>{treatment[1]} in Bomikhal</a></p>}
+              <strong>Visiting Bomikhal?</strong>
+              A general dental check-up costs ₹{clinicInfo.fee}.
+              <a href={clinicInfo.phoneLink}>Call {clinicInfo.phone}</a> or
+              <a href="/#appointment">request a date</a>.
+            </aside>
           </div>
         </div>
 
@@ -205,7 +220,7 @@ const faqLd = {
               <div>
                 <h3 class="font-heading text-base font-semibold text-slate-900 dark:text-warm-100 mb-1">About {doctor.name}</h3>
                 <p class="text-slate-600 dark:text-warm-300 text-sm leading-relaxed mb-3">
-                  Dr. Arpita Dash is a Dental Surgeon & Smile Specialist with {doctor.experience} years of experience in Bhubaneswar, specializing in root canal treatment, orthodontics, dental implants, and aesthetic dentistry. She has treated over {doctor.patients} patients with a 4.9-star rating.
+                  {doctor.bio[0]}
                 </p>
                 <p class="text-slate-500 dark:text-warm-400 text-xs leading-relaxed mb-3">
                   {clinicInfo.name} — {clinicInfo.address} ·
@@ -225,7 +240,7 @@ const faqLd = {
             <h3 class="font-heading text-lg font-semibold text-slate-900 dark:text-warm-100 mb-2">Need Professional Advice?</h3>
             <p class="text-slate-600 dark:text-warm-300 text-[15px] mb-5 leading-relaxed">Schedule a consultation with Dr. Arpita Dash to discuss your dental concerns.</p>
             <a href="/contact/" class="inline-flex items-center gap-2 text-teal-700 dark:text-teal-400 font-medium text-sm hover:gap-3 transition-all duration-300 group">
-              Book a Consultation
+              Request a visit
               <svg class="w-4 h-4 rotate-180 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg>
             </a>
           </div>

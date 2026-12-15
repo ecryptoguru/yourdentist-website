@@ -4,7 +4,7 @@ excerpt: "Full mouth dental implants restore all teeth with permanent, natural-l
 category: "Dental Implants"
 date: 2026-03-07
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 Losing all your teeth does not mean you have to wear dentures for the rest of your life. Full mouth dental implants provide a permanent, fixed solution that looks, feels, and functions like natural teeth. You can eat, speak, and smile with confidence. Full mouth implant solutions have success rates above 95% over 10 years, making them one of the most reliable dental treatments available.
@@ -81,10 +81,7 @@ Full mouth implants are recommended for patients who:
 
 We understand full mouth implants are a significant investment. YourDentist offers:
 
-- Stage-wise payment plans
-- Initial deposit followed by monthly instalments
-- UPI, card, and bank transfer options
-- Customised plans based on treatment phases
+We accept cash and online payments, including UPI. Ask which costs are due at each visit before starting treatment.
 
 ## Benefits of full mouth implants
 
@@ -138,7 +135,7 @@ Full mouth implants provide the best combination of function, comfort, and longe
 - Multiple full mouth options to suit different budgets.
 - Same-day temporary teeth in most cases.
 - Transparent pricing with written estimates.
-- Flexible payment plans.
+- Cash and online payments, including UPI.
 - Central Bomikhal location.
 
 ## Related dental services at YourDentist

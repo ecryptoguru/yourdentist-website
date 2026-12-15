@@ -4,7 +4,7 @@ excerpt: "Plan a visit to Dr. Arpita Dash in Bomikhal and find out what to ask b
 category: "Local Guide"
 date: 2025-10-22
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 Root canal treatment is one of the most common dental procedures in Bhubaneswar, and also one of the most feared. Many patients delay treatment because they worry about pain. The reality at YourDentist Dental Clinic is different. Most root canals are completed in one sitting, with modern anesthesia and laser-assisted cleaning. Studies show that about 15% of Indians have untreated pulp infections that could benefit from root canal treatment, but fear and lack of awareness prevent many from seeking timely care.
@@ -76,7 +76,7 @@ A crown is usually needed after a root canal and is priced separately.
 - More comfortable anesthesia techniques
 - High success rate and positive patient reviews
 - Experienced dental surgeon, Dr. Arpita Dash
-- Transparent pricing and flexible payments
+- Cash and online payments, including UPI.
 *
 
 ## Aftercare for root canal treatment

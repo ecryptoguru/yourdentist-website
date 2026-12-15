@@ -4,7 +4,7 @@ excerpt: "Wondering what happens during dental implant surgery? Get a step-by-st
 category: "Dental Implants"
 date: 2026-01-03
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 A dental implant procedure replaces a missing tooth with a permanent, natural-looking artificial tooth. The process involves surgery, healing, and crown placement. Understanding each step helps patients feel prepared and confident. Dental implants have a success rate of 95% to 98% over 10 years, making them one of the most reliable dental procedures available.
@@ -168,7 +168,7 @@ Being prepared helps you get the most out of your consultation and make informed
 - Experienced implant surgeon, Dr. Arpita Dash.
 - More comfortable surgery with modern anesthesia.
 - High-quality implant systems.
-- Transparent pricing and payment plans.
+- Cash and online payments, including UPI.
 - Comprehensive aftercare and follow-up.
 
 ## Related dental services at YourDentist

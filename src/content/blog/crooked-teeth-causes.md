@@ -4,7 +4,7 @@ excerpt: "Crooked teeth can be caused by genetics, childhood habits, or tooth lo
 category: "Orthodontics"
 date: 2025-11-28
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 Crooked teeth are one of the most common reasons people visit an orthodontist. Some people have minor crowding, while others have teeth that overlap, twist, or stick out. Understanding why teeth become crooked can help you choose the right treatment and prevent the same issues in your children. Studies show that about 30% to 40% of the population has some degree of malocclusion, with genetic factors being the most common cause.
@@ -147,7 +147,7 @@ The cost depends on the severity of crowding and the treatment chosen.
 - Comprehensive orthodontic evaluation.
 - Metal, ceramic, self-ligating, and aligner options.
 - Digital treatment planning.
-- Flexible payment plans.
+- Cash and online payments, including UPI.
 - Experienced care from Dr. Arpita Dash.
 
 ## Related dental services at YourDentist

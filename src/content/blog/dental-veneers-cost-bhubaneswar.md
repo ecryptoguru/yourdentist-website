@@ -4,7 +4,7 @@ excerpt: "Compare what is included in an estimate for dental veneers and what to
 category: "Cosmetic Dentistry"
 date: 2026-01-29
 readTime: "5 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 In Bhubaneswar, the demand for veneers has grown significantly, especially among young professionals, brides, and grooms preparing for weddings. Many patients are unaware of the different veneer options available and how to choose the right one for their needs and budget.
@@ -84,10 +84,7 @@ For patients with discoloured, chipped, or uneven front teeth, veneers are often
 
 ## Payment options at YourDentist
 
-- Full payment option
-- Stage-wise payment plans
-- UPI, card, and cash payments
-- Package pricing for multiple veneers
+We accept cash and online payments, including UPI. Ask which costs are due at each visit before starting treatment.
 
 ## Caring for veneers
 

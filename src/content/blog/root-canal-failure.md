@@ -4,7 +4,7 @@ excerpt: "Root canal failure is rare but possible. Learn the signs, causes, and 
 category: "Root Canal"
 date: 2026-06-28
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 Root canal treatment has a high success rate, but in some cases the treatment does not fully resolve the infection. When a root canal fails, the tooth may become painful again, the infection may return, or a new problem may develop. The good news is that a failed root canal can often be treated with retreatment or minor surgery. Studies show that root canal success rates are 86 to 98% for primary treatment, meaning failure is relatively rare.
@@ -149,7 +149,7 @@ Dr. Dash discusses all options and helps you choose the most appropriate treatme
 - Digital X-rays and CBCT imaging for accurate diagnosis.
 - Laser-assisted disinfection for retreatment.
 - Clear explanation of all options including extraction and implants.
-- Transparent pricing with payment plans.
+- Cash and online payments, including UPI.
 
 ## When to seek help for suspected root canal failure
 

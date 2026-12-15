@@ -4,7 +4,7 @@ excerpt: "All-on-4 dental implants replace a full arch of teeth with just 4 impl
 category: "Dental Implants"
 date: 2025-09-04
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 All-on-4 dental implants are a revolutionary solution for patients who have lost most or all teeth in one arch. Instead of replacing each tooth individually, four implants support a full set of fixed teeth. This reduces cost, surgery time, and healing period while providing a permanent, natural-looking smile. The All-on-4 technique has transformed full-arch rehabilitation, with success rates above 95% over 10 years.
@@ -140,7 +140,7 @@ Following the diet progression carefully ensures proper healing and implant inte
 - Experienced implant surgeon.
 - Same-day temporary teeth in most cases.
 - Transparent pricing with written estimates.
-- Flexible payment plans for full arch cases.
+- Cash and online payments, including UPI.
 - Central Bomikhal location.
 
 ## Related dental services at YourDentist

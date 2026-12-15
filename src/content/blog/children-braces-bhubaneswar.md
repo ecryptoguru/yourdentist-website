@@ -4,7 +4,7 @@ excerpt: "Braces help children achieve straight teeth and a healthy bite. Learn 
 category: "Paediatric Dentistry"
 date: 2025-11-13
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 Braces are a common orthodontic treatment for children. They correct crooked teeth, gaps, bite problems, and jaw alignment issues. Starting orthodontic evaluation at the right age can make treatment easier and more effective. Studies show that early orthodontic intervention can reduce the need for complex treatment by up to 50%.
@@ -126,7 +126,7 @@ Understanding the full timeline helps parents and children prepare for the commi
 - Child-friendly approach.
 - Metal, ceramic, and aligner options.
 - Digital treatment planning.
-- Flexible payment plans.
+- Cash and online payments, including UPI.
 - Retainers and follow-up included.
 
 ## Related dental services at YourDentist

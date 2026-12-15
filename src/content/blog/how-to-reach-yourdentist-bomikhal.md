@@ -3,7 +3,7 @@ title: "How to reach Yourdentist on E Canal Road"
 excerpt: "Find the Bomikhal clinic beside Shibani Enclave in Bhubaneswar. Select the correct map pin and check both opening sessions before leaving."
 category: "Local Guide"
 date: 2026-04-12
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 readTime: "1 min read"
 ---
 
@@ -12,6 +12,8 @@ readTime: "1 min read"
 Enter Plot 190/2972, E Canal Road, Bomikhal in your navigation app. Check the landmark before you leave. If an older listing takes you to Saheed Nagar, use the map link below instead.
 
 [Open the clinic pin on Google Maps](https://www.google.com/maps?cid=9814548482837352794) and select Directions to see the current route from your starting point.
+
+[See the entrance photo](/contact/#entrance) before you travel. Look for the red sign with a white tooth beside Shibani Enclave. Parking is available. The steps to the glass door do not have wheelchair access.
 
 ## Before you leave
 

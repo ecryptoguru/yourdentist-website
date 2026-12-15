@@ -76,3 +76,12 @@ it.skipIf(!existsSync('dist/index.html'))('publishes the walk-in policy in visib
     expect(JSON.stringify(faq.mainEntity)).toContain(clinicInfo.visitPolicy);
   }
 });
+
+it.skipIf(!existsSync('dist/index.html'))('shows the entrance and current visit details alongside the older sign', () => {
+  const doc = new DOMParser().parseFromString(readFileSync('dist/contact/index.html', 'utf8'), 'text/html');
+  const entrance = doc.querySelector('#entrance');
+  expect(entrance?.querySelector('img')?.alt).toContain('Bomikhal');
+  for (const detail of ['8:30 PM', 'no wheelchair-accessible entrance', 'Parking is available', 'UPI', 'do not offer home visits']) {
+    expect(entrance?.textContent).toContain(detail);
+  }
+});

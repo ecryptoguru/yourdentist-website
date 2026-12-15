@@ -4,7 +4,7 @@ excerpt: "Root canal myths stop many people from getting the care they need. Dr.
 category: "Root Canal"
 date: 2026-07-06
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 Root canal treatment is one of the most misunderstood procedures in dentistry. Many patients in Bhubaneswar still believe it is extremely painful, causes illness, or is unnecessary compared to extraction. These myths come from old stories, outdated procedures, and internet rumours. As a dentist who has performed thousands of root canals in Bhubaneswar, I want to clear up the facts.
@@ -104,7 +104,7 @@ These prices do not include the crown. We provide a full estimate before startin
 - More comfortable single-sitting RCT for most cases.
 - Laser and rotary technology for accuracy and comfort.
 - Central Bomikhal location, easy to reach from KIIT, Patia, and Rasulgarh.
-- Written cost estimates and flexible payment options.
+- Cash and online payments, including UPI.
 
 ## Related dental services at YourDentist
 

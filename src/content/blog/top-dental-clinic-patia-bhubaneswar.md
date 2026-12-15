@@ -4,7 +4,7 @@ excerpt: "Plan a visit to Dr. Arpita Dash in Bomikhal and find out what to ask b
 category: "Local Guide"
 date: 2026-09-06
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 ---
 
 Patia is one of Bhubaneswar's fastest-growing residential and commercial areas. With IT parks, educational institutions, and modern housing complexes, the area has a young, educated population that values quality healthcare. If you live or work in Patia and need dental care, YourDentist Dental Clinic in Bomikhal is a nearby option with advanced technology and specialist care.
@@ -68,7 +68,7 @@ Patia is close to KIIT University, and many students live here. Students commonl
 - Braces or aligners
 - Emergency care for toothache
 
-We keep student pricing competitive and offer flexible payment plans for braces and aligners.
+For braces or aligners, ask about the cost of review visits and retainers before starting treatment.
 
 ## Cost of dental treatments for Patia patients
 
@@ -82,8 +82,7 @@ Ask for an estimate and confirm payment options before treatment.
 - Transparent pricing
 - Evening and Sunday appointments
 - Full range of services under one roof
-- UPI and card payments accepted
-- Instalment plans for expensive treatments
+- Cash and online payments, including UPI
 - Emergency dental care during clinic hours
 
 ## What makes YourDentist different from other clinics
@@ -96,7 +95,6 @@ Ask for an estimate and confirm payment options before treatment.
 | Sunday appointments | Yes | Usually closed |
 | Female dentist | Yes | Not always |
 | Transparent pricing | Yes | Variable |
-| Payment options | UPI, card, cash, instalments | Cash or card only |
 
 This comparison shows why many Patia residents prefer travelling to YourDentist for their dental care.
 
@@ -144,7 +142,7 @@ Yes, we are open every evening from 5:00 PM to 8:30 PM, Tuesday to Sunday.
 Yes, we are open Sunday morning and evening.
 
 ### Can students from Patia get braces at YourDentist?
-Yes, we offer metal, ceramic, and clear aligner options with flexible payment plans.
+Yes, we offer metal, ceramic, and clear aligner options.
 
 ### Do you provide emergency dental care for Patia residents?
 Yes, we handle dental emergencies during clinic hours. Call [the clinic](/contact/) before visiting.
@@ -162,7 +160,7 @@ Yes, Dr. Arpita Dash is experienced in paediatric dentistry. We provide a child-
 Some procedures like single-sitting root canal, fillings, and scaling can be completed in one visit. More complex treatments like implants and braces require multiple visits. Dr. Dash will plan your treatment to minimise visits.
 
 ### Do you offer student discounts at YourDentist?
-We offer competitive pricing for students and flexible payment plans for treatments like braces and aligners. KIIT students can contact us for special student packages on routine checkups and cleanings.
+[Ask reception](/contact/) whether a student discount applies before you book.
 
 ### Can I get a same-day appointment from Patia?
 We try to accommodate same-day appointments for dental emergencies like severe toothache, broken teeth, or swelling. Call [the clinic](/contact/) before visiting to check availability. Non-emergency appointments are usually scheduled within 1 to 2 days.

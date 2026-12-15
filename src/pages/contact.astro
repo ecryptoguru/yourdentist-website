@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import entrance from '@/assets/yourdentist-bomikhal-entrance.jpeg';
 import { clinicInfo, doctor } from '@/lib/data';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
@@ -22,11 +24,25 @@ import ContactSection from '@/components/sections/ContactSection.astro';
         </h1>
         <p class="speakable-summary text-slate-600 dark:text-warm-400 max-w-2xl mx-auto text-[15px] leading-relaxed">
           {clinicInfo.name} is beside Shibani Enclave on E Canal Road. {clinicInfo.visitPolicy}
-          Call or send a WhatsApp request for a confirmed time.
+          Call or send a WhatsApp request. Staff will confirm your time.
+          <a class="block py-3 underline underline-offset-4" href="#entrance">See the entrance, parking and access details</a>
         </p>
       </div>
     </div>
     <ContactSection hideHeader />
+    <section id="entrance" aria-labelledby="entrance-title" class="scroll-mt-32 max-w-4xl mx-auto px-5 py-12 grid md:grid-cols-[17rem_1fr] gap-7 md:gap-12 items-center">
+      <div class="md:order-last space-y-4 text-slate-700 dark:text-warm-200 leading-relaxed">
+        <h2 id="entrance-title" class="font-heading text-3xl font-semibold text-slate-900 dark:text-warm-100">Finding the entrance</h2>
+        <p>Look for the red Yourdentist sign beside Shibani Enclave on E Canal Road. Follow the steps up to the glass door.</p>
+        <p>{clinicInfo.access} We see patients at the clinic only and do not offer home visits.</p>
+        <p>{clinicInfo.payments}</p>
+        <p><strong>Current hours</strong><br />{clinicInfo.days}<br />{clinicInfo.hours}<br />{clinicInfo.closed}. The lower sign shows an earlier closing time.</p>
+        <a class="inline-block py-3 font-semibold underline underline-offset-4 text-teal-800 dark:text-teal-300" href={clinicInfo.phoneLink}>Call {clinicInfo.phone} before travelling</a>
+      </div>
+      <Image src={entrance} width={816} widths={[408, 816]} sizes="(min-width: 768px) 272px, min(100vw, 384px)" loading="lazy"
+        alt="The red Yourdentist sign above the glass entrance and steps in Bomikhal"
+        class="w-full max-w-sm mx-auto h-auto rounded-2xl" />
+    </section>
   </main>
   <Footer />
 </BaseLayout>

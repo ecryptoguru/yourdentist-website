@@ -1,15 +1,15 @@
 ---
-title: "Planning payment for a dental visit in Bomikhal"
-excerpt: "What to confirm with reception before leaving for a visit."
+title: "Can I pay by UPI at Yourdentist in Bomikhal?"
+excerpt: "Yourdentist accepts cash and online payments, including UPI. A general dental check-up costs ₹200."
 category: "Local Guide"
 date: 2026-02-09
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 readTime: "2 min read"
 ---
 
 ## Before travelling
 
-[Ask reception](/contact/) which payment methods are currently accepted. If you plan to use UPI, check that it is available for your visit. Confirm the recipient and amount with staff at the clinic.
+Yes. [Yourdentist in Bomikhal](/contact/#entrance) accepts UPI, other online payments and cash. A general dental check-up costs ₹200. Ask about any additional costs before treatment. Confirm the recipient and amount with staff at the clinic.
 
 ## For multiple appointments
 

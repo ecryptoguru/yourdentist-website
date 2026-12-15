@@ -48,7 +48,7 @@ const serviceSchema = {
 
 ---
 
-<BaseLayout title={`${data.title} in Bhubaneswar | YourDentist Dental Clinic`} description={`${data.shortDescription} Available at YourDentist Dental Clinic in Bhubaneswar by Dr. Arpita Dash. Request an appointment.`} includeGlobalFaq>
+<BaseLayout title={`${data.title} in Bomikhal, Bhubaneswar | Yourdentist`} description={`${data.shortDescription} Visit ${clinicInfo.name} in Bomikhal. Call ${clinicInfo.phone}.`} includeGlobalFaq>
   <Fragment slot="head">
     <script type="application/ld+json" set:html={jsonLd(serviceSchema)} />
   </Fragment>
@@ -74,7 +74,7 @@ const serviceSchema = {
         <p class="speakable-summary mb-3">{data.shortDescription}</p>
         <p class="font-semibold mb-4">₹{clinicInfo.fee} general check-up · Bomikhal · {clinicInfo.days}</p>
         <VisitActions />
-        <p class="text-sm mt-3">The clinic confirms your visit. Ask for an estimate before treatment.</p>
+        <p class="text-sm mt-3">{clinicInfo.visitPolicy} <a class="underline" href="/contact/">Check hours and directions</a>.</p>
       </div>
       <div class="reveal" style="transition-delay: 0.1s">
         <div class="text-slate-600 dark:text-warm-300 leading-[1.75] mb-12 text-[15px] prose prose-slate dark:prose-invert max-w-none">

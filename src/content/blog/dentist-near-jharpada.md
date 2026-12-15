@@ -1,6 +1,6 @@
 ---
-title: "Getting to YourDentist from Jharpada"
-excerpt: "Plan your trip from Jharpada to Dr. Arpita Dash’s clinic beside Shibani Enclave, Bhubaneswar."
+title: "From Jharpada to Yourdentist in Bomikhal"
+excerpt: "The clinic is in Bomikhal beside Shibani Enclave. Use the E Canal Road pin for directions from Jharpada."
 category: "Local Guide"
 date: 2026-12-15
 lastUpdated: 2026-12-15
@@ -15,7 +15,7 @@ When travelling from Jharpada towards Bomikhal, select East Canal Road in your n
 
 ## Before you leave
 
-Check the [opening hours and phone number](/contact/). The clinic has separate morning and evening sessions. If you are travelling for [braces and aligners](/services/orthodontic-treatment/), ask how often you might need to return for adjustments.
+Coming from Jharpada for a [root canal consultation](/services/root-canal-treatment/)? Bring any previous dental reports. You can [call the clinic](/contact/) before leaving to check availability for the morning or evening session.
 
 ## Frequently asked questions
 
@@ -23,7 +23,7 @@ Check the [opening hours and phone number](/contact/). The clinic has separate m
 No. Please travel to the Bomikhal clinic on East Canal Road.
 
 ### Can I visit on a Sunday?
-Yes. Call to confirm a morning or evening appointment before travelling.
+Yes. Sunday hours are 10 AM to 1:30 PM and 5 PM to 8:30 PM. Walk-ins are welcome.
 
 ### How do I confirm my visit?
 Call the clinic or [request an appointment](/#appointment). Wait for the team to confirm a time.

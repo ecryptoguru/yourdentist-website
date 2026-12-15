@@ -1,6 +1,6 @@
 ---
-title: "Getting to YourDentist from Saheed Nagar"
-excerpt: "Plan your trip from Saheed Nagar to Dr. Arpita Dash’s clinic beside Shibani Enclave, Bhubaneswar."
+title: "Yourdentist has moved from Saheed Nagar to Bomikhal"
+excerpt: "The old Plot A/54 address is no longer in use. Visit Dr. Arpita Dash at Plot 190/2972 on E Canal Road, beside Shibani Enclave, Bomikhal."
 category: "Local Guide"
 date: 2025-12-16
 lastUpdated: 2026-12-15
@@ -15,7 +15,9 @@ If you have an old appointment card for Plot A/54, NH5, please update your saved
 
 ## Before you leave
 
-Check the [opening hours and phone number](/contact/). The clinic has separate morning and evening sessions. If you are travelling for [braces and aligners](/services/orthodontic-treatment/), ask how often you might need to return for adjustments.
+Replace the old address in your saved places with the Bomikhal pin. If someone else is arranging your transport, share the [current address and hours](/contact/) with them.
+
+Returning for a follow-up after [dental implant treatment](/services/dental-implants/)? Use the Bomikhal pin even if your original appointment card lists Saheed Nagar.
 
 ## Frequently asked questions
 
@@ -23,7 +25,7 @@ Check the [opening hours and phone number](/contact/). The clinic has separate m
 No. Please travel to the Bomikhal clinic on East Canal Road.
 
 ### Can I visit on a Sunday?
-Yes. Call to confirm a morning or evening appointment before travelling.
+Yes. Sunday hours are 10 AM to 1:30 PM and 5 PM to 8:30 PM. Walk-ins are welcome.
 
 ### How do I confirm my visit?
 Call the clinic or [request an appointment](/#appointment). Wait for the team to confirm a time.

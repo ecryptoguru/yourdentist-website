@@ -11,13 +11,14 @@ import VisitActions from '../VisitActions.astro';
       <h1 class="font-heading font-semibold text-[clamp(2.25rem,5vw,4.6rem)] leading-[1.06] tracking-tight text-slate-900 dark:text-warm-100 mt-5">
         Dental care with<br/><span class="text-teal-700 dark:text-teal-400">{doctor.name}</span>
       </h1>
-      <p class="mt-4 text-slate-700 dark:text-warm-200 text-base sm:text-lg">Root canal treatment, braces and dental implants beside Shibani Enclave on E Canal Road.</p>
+      <p class="speakable-summary mt-4 text-slate-700 dark:text-warm-200 text-base sm:text-lg">Root canal treatment, braces and dental implants beside Shibani Enclave on E Canal Road.</p>
       <div class="my-6 border-l-4 border-teal-600 pl-4">
         <p class="font-semibold text-xl text-slate-900 dark:text-warm-100">₹{clinicInfo.fee} general dental check-up</p>
         <p class="mt-1 text-slate-700 dark:text-warm-200">{clinicInfo.days} · {clinicInfo.closed}</p>
         <p class="text-sm text-slate-700 dark:text-warm-200">{clinicInfo.hours}</p>
       </div>
       <VisitActions />
+      <p class="mt-3 text-sm text-slate-700 dark:text-warm-200">{clinicInfo.visitPolicy}</p>
       <div class="flex flex-wrap gap-x-5 gap-y-3 mt-5 text-sm text-teal-800 dark:text-teal-300 underline underline-offset-4">
         <a href="#appointment">Request a date</a>
         <a href={clinicInfo.mapUrl}>Read Google reviews ↗</a>

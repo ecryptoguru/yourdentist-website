@@ -33,6 +33,10 @@ const wordCount = countWords(post.body ?? '');
 const toc = extractToc(post.body ?? '');
 const categorySlug = slugifyCategory(data.category);
 const serviceLinks: Record<string, [string, string]> = {
+  'paediatric-dentistry': ['paediatric-dentistry', 'Children’s dental care'],
+  'cosmetic-dentistry': ['aesthetic-dentistry', 'Cosmetic dentistry'],
+  'laser-dentistry': ['laser-dentistry', 'Laser dentistry'],
+  'oral-hygiene': ['oral-prophylaxis', 'Professional dental cleaning'],
   'root-canal': ['root-canal-treatment', 'Root canal treatment'],
   'orthodontics': ['orthodontic-treatment', 'Braces and aligners'],
   'dental-implants': ['dental-implants', 'Dental implants'],
@@ -73,11 +77,11 @@ const articleLd = {
   inLanguage: 'en-IN',
   wordCount,
   articleSection: data.category,
-  keywords: [data.category, 'dentist Bhubaneswar', 'dental clinic Bhubaneswar', 'Dr. Arpita Dash', 'YourDentist'],
+  keywords: [data.category, 'dentist Bhubaneswar', 'dental clinic Bhubaneswar', 'Dr. Arpita Dash', 'Yourdentist'],
   author: { '@id': `${SITE_URL}/#organization` },
-  publisher: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: clinicInfo.name, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/clinic.jpg` } },
+  publisher: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: clinicInfo.name, logo: { '@type': 'ImageObject', url: SITE_URL + clinicInfo.logo } },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/blog/${slug}/` },
-  isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/blog/#blog`, name: 'YourDentist Dental Health Blog' },
+  isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/blog/#blog`, name: 'Yourdentist Dental Health Blog' },
   speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.speakable-summary'] },
 };
 
@@ -92,7 +96,7 @@ const faqLd = {
 };
 ---
 
-<BaseLayout title={`${data.title} | YourDentist Bhubaneswar`} description={data.excerpt} type="article" ogImage={ogImage} lastReviewed={reviewed}>
+<BaseLayout title={`${data.title} | Yourdentist Bhubaneswar`} description={data.excerpt} type="article" ogImage={ogImage} lastReviewed={reviewed}>
   <Fragment slot="head">
     <script type="application/ld+json" set:html={jsonLd(articleLd)} />
     {faqs.length > 0 && <script type="application/ld+json" set:html={jsonLd(faqLd)} />}
@@ -106,7 +110,7 @@ const faqLd = {
           <div class="aspect-video rounded-xl overflow-hidden mb-8 border border-slate-200/40 dark:border-warm-600 shadow-premium">
             <img
               src={`/images/blog/${categorySlug}.svg`}
-              alt={`${data.category} — YourDentist Dental Clinic`}
+              alt={`${data.category} — Yourdentist Dental Clinic`}
               width="1200"
               height="675"
               fetchpriority="high"
@@ -180,6 +184,9 @@ const faqLd = {
             <Content />
             <aside class="mt-8 border-t pt-5">
               {treatment && <p><a href={`/services/${treatment[0]}/`}>{treatment[1]} in Bomikhal</a></p>}
+              {categorySlug === 'local-guide' && (
+                <p>{clinicInfo.visitPolicy} <a href="/contact/">See clinic hours and directions to Bomikhal</a>.</p>
+              )}
               <strong>Visiting Bomikhal?</strong>
               A general dental check-up costs ₹{clinicInfo.fee}.
               <a href={clinicInfo.phoneLink}>Call {clinicInfo.phone}</a> or

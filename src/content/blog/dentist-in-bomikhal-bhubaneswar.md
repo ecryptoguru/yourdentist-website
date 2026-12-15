@@ -1,6 +1,6 @@
 ---
-title: "Visiting YourDentist in Bomikhal"
-excerpt: "Plan your trip from Bomikhal to Dr. Arpita Dash’s clinic beside Shibani Enclave, Bhubaneswar."
+title: "Dentist in Bomikhal on E Canal Road"
+excerpt: "Dr. Arpita Dash sees patients beside Shibani Enclave at Plot 190/2972, E Canal Road. Walk-ins are welcome Tuesday through Sunday."
 category: "Local Guide"
 date: 2026-02-02
 lastUpdated: 2026-12-15
@@ -15,7 +15,7 @@ Use East Canal Road and look for Shibani Enclave. The clinic is beside the encla
 
 ## Before you leave
 
-Check the [opening hours and phone number](/contact/). The clinic has separate morning and evening sessions. If you are travelling for [braces and aligners](/services/orthodontic-treatment/), ask how often you might need to return for adjustments.
+A general dental check-up costs ₹200. If you need [root canal treatment](/services/root-canal-treatment/), [braces](/services/orthodontic-treatment/) or [dental implants](/services/dental-implants/), ask for a separate estimate after the examination.
 
 ## Frequently asked questions
 
@@ -23,7 +23,7 @@ Check the [opening hours and phone number](/contact/). The clinic has separate m
 Use East Canal Road beside Shibani Enclave.
 
 ### Can I visit on a Sunday?
-Yes. Call to confirm a morning or evening appointment before travelling.
+Yes. Sunday hours are 10 AM to 1:30 PM and 5 PM to 8:30 PM. Walk-ins are welcome.
 
 ### How do I confirm my visit?
 Call the clinic or [request an appointment](/#appointment). Wait for the team to confirm a time.

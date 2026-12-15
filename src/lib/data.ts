@@ -14,7 +14,9 @@ function time(value: string) {
 }
 
 export const clinicInfo = {
-  name: "YourDentist Dental Clinic",
+  name: "Yourdentist Dental Clinic",
+  logo: "/images/yourdentist-logo.jpeg",
+  visitPolicy: "Walk-ins are welcome during clinic hours. Appointments are recommended.",
   street, postalCode,
   address: `${street}, Bhubaneswar, Odisha ${postalCode}`,
   mapUrl: "https://www.google.com/maps?cid=9814548482837352794",
@@ -36,7 +38,7 @@ export const doctor = {
   title: "Dentist",
   image: "/images/gallery/1.jpg",
   bio: [
-    "Dr. Arpita Dash sees patients at YourDentist Dental Clinic in Bomikhal, Bhubaneswar.",
+    "Dr. Arpita Dash sees patients at Yourdentist Dental Clinic in Bomikhal, Bhubaneswar.",
     "Bring any previous dental reports and your questions. Ask about your options, the likely number of visits and the cost before deciding on treatment.",
   ],
   specializations: ["Root canal treatment", "Braces and aligners", "Dental implants", "Crowns and bridges", "Preventive dental care"],
@@ -168,7 +170,8 @@ export const talkVideos = [
 
 export const faqItems = [
   { question: "How much is a general dental check-up?", answer: `A general check-up with ${doctor.name} costs ₹${clinicInfo.fee}. Ask about any additional charges for investigations or treatment before proceeding.` },
-  { question: "Where is the clinic?", answer: `Our clinic is at ${clinicInfo.address}. Please use the Bomikhal address when planning your visit.` },
+  { question: "Where does Dr. Arpita Dash see patients?", answer: `${doctor.name} sees patients at ${clinicInfo.name}, ${clinicInfo.address}. The former Saheed Nagar clinic has moved to Bomikhal.` },
+  { question: "Can I visit without an appointment?", answer: `${clinicInfo.visitPolicy} Call ${clinicInfo.phone} to check the wait before travelling.` },
   { question: "Is the clinic open on Sundays?", answer: `Yes. We see patients ${clinicInfo.days}, ${clinicInfo.hours}. ${clinicInfo.closed}.` },
   { question: "How do I request a visit?", answer: `Call ${clinicInfo.phone} during clinic hours or send a WhatsApp request. Your appointment is booked once the team confirms a time.` },
   { question: "Can I ask for a visit today?", answer: "Please call during clinic hours to check availability before travelling. WhatsApp messages may not be read immediately." },

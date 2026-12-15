@@ -14,8 +14,8 @@ export interface CategoryMeta {
 export const categoryMeta: Record<string, CategoryMeta> = {
   'Local Guide': {
     intro:
-      'Looking for a dental clinic in Bhubaneswar? These local guides help you choose the right dentist near Bomikhal, Saheed Nagar, KIIT, Patia, and Rasulgarh — with directions, timings, reviews, and transparent pricing from YourDentist Dental Clinic.',
-    meta: 'Local guides to choosing a dental clinic in Bhubaneswar — directions, timings, reviews, and pricing from YourDentist Dental Clinic, Bomikhal.',
+      'Yourdentist Dental Clinic is beside Shibani Enclave on E Canal Road in Bomikhal. Find directions from Rasulgarh, Jharpada and Saheed Nagar, and check the morning and evening hours before you travel.',
+    meta: 'Local guides to choosing a dental clinic in Bhubaneswar — directions, timings, reviews, and pricing from Yourdentist Dental Clinic, Bomikhal.',
   },
   'Root Canal': {
     intro:
@@ -29,18 +29,18 @@ export const categoryMeta: Record<string, CategoryMeta> = {
   },
   'Dental Implants': {
     intro:
-      'Dental implants in Bhubaneswar — cost factors, procedure steps, recovery timelines, and long-term care. Replace missing teeth with a consultation about implants at YourDentist Dental Clinic.',
-    meta: 'Dental implants in Bhubaneswar — price guide, procedure steps, recovery, and long-term care from YourDentist Dental Clinic.',
+      'Dental implants in Bhubaneswar — cost factors, procedure steps, recovery timelines, and long-term care. Replace missing teeth with a consultation about implants at Yourdentist Dental Clinic.',
+    meta: 'Dental implants in Bhubaneswar — price guide, procedure steps, recovery, and long-term care from Yourdentist Dental Clinic.',
   },
   'Cosmetic Dentistry': {
     intro:
-      'Smile designing, veneers, teeth whitening, and aesthetic dentistry in Bhubaneswar. Explore treatment options from YourDentist Dental Clinic.',
-    meta: 'Cosmetic dentistry in Bhubaneswar — smile designing, veneers, whitening costs, procedures, and results from YourDentist.',
+      'Smile designing, veneers, teeth whitening, and aesthetic dentistry in Bhubaneswar. Explore treatment options from Yourdentist Dental Clinic.',
+    meta: 'Cosmetic dentistry in Bhubaneswar — smile designing, veneers, whitening costs, procedures, and results from Yourdentist.',
   },
   'Laser Dentistry': {
     intro:
       'Advanced laser dentistry in Bhubaneswar — root canals, gum treatment, frenectomy, and teeth whitening.',
-    meta: 'Laser dentistry in Bhubaneswar — root canals, gum treatment, and whitening at YourDentist.',
+    meta: 'Laser dentistry in Bhubaneswar — root canals, gum treatment, and whitening at Yourdentist.',
   },
   'Oral Hygiene': {
     intro:

@@ -1,6 +1,7 @@
 import { describe, it, expect, vi } from 'vitest';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { clinicDate, dateError } from '../src/lib/appointment';
+import { SITE_URL } from '../src/lib/site';
 import { clinicInfo } from '../src/lib/data';
 
 describe('Appointment requests', () => {
@@ -56,8 +57,22 @@ it.skipIf(!existsSync('dist/index.html'))('keeps contact and pricing data consis
     const data = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
     const clinic = data.find(d => d['@type'] === 'Dentist');
     expect(clinic, file).toMatchObject({
+      name: 'Yourdentist Dental Clinic', logo: SITE_URL + clinicInfo.logo,
+      sameAs: [clinicInfo.mapUrl],
       telephone: clinicInfo.phone, address: { postalCode: '751010' },
       makesOffer: { price: 200 }, hasMap: clinicInfo.mapUrl,
     });
+  }
+});
+
+it.skipIf(!existsSync('dist/index.html'))('publishes the walk-in policy in visible answers and clinic FAQs', () => {
+  expect(existsSync('dist' + clinicInfo.logo)).toBe(true);
+  for (const page of ['', 'services/root-canal-treatment/', 'services/orthodontic-treatment/', 'services/dental-implants/']) {
+    const html = readFileSync('dist/' + page + 'index.html', 'utf8');
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    const faq = [...doc.querySelectorAll('script[type="application/ld+json"]')]
+      .map(script => JSON.parse(script.textContent!)).find(schema => schema['@type'] === 'FAQPage');
+    expect(doc.querySelector('#faq')?.textContent).toContain(clinicInfo.visitPolicy);
+    expect(JSON.stringify(faq.mainEntity)).toContain(clinicInfo.visitPolicy);
   }
 });

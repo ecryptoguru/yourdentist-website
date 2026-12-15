@@ -22,7 +22,7 @@ interface Props {
 }
 
 const {
-  title = 'Dentist in Bomikhal, Bhubaneswar | YourDentist',
+  title = 'Dentist in Bomikhal, Bhubaneswar | Yourdentist',
   description = `Dental care with ${doctor.name} in Bomikhal. General check-up ₹${clinicInfo.fee}. Call ${clinicInfo.phone} to request a visit.`,
   ogImage = `${SITE_URL}/images/og/default.jpg`,
   canonical,
@@ -44,7 +44,10 @@ const dentistSchema = {
   telephone: clinicInfo.phone,
   email: clinicInfo.email,
   image: `${SITE_URL}/images/gallery/Image-2.jpeg`,
+  logo: SITE_URL + clinicInfo.logo,
   hasMap: clinicInfo.mapUrl,
+  sameAs: [clinicInfo.mapUrl],
+  areaServed: 'Bhubaneswar',
   address: {
     '@type': 'PostalAddress', streetAddress: clinicInfo.street,
     addressLocality: 'Bhubaneswar', addressRegion: 'Odisha',
@@ -86,10 +89,12 @@ const faqSchema = {
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
+  '@id': canonicalUrl,
+  publisher: { '@id': dentistSchema['@id'] },
   name: title,
   description: description,
   url: canonicalUrl,
-  isPartOf: { '@type': 'WebSite', name: 'YourDentist Dental Clinic', url: SITE_URL },
+  isPartOf: { '@type': 'WebSite', name: clinicInfo.name, url: SITE_URL },
   ...(lastReviewed && { lastReviewed }),
   speakable: {
     '@type': 'SpeakableSpecification',
@@ -122,13 +127,13 @@ const webPageSchema = {
     <meta property="og:type" content={type} />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:site_name" content="YourDentist Dental Clinic" />
+    <meta property="og:site_name" content={clinicInfo.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="YourDentist Dental Clinic - Dr. Arpita Dash" />
+    <meta property="og:image:alt" content={`${clinicInfo.name} - ${doctor.name}`} />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />

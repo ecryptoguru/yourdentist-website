@@ -4,10 +4,10 @@ excerpt: "Root canal failure is rare but possible. Learn the signs, causes, and 
 category: "Root Canal"
 date: 2026-06-28
 readTime: "8 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
-Root canal treatment has a high success rate, but in some cases the treatment does not fully resolve the infection. When a root canal fails, the tooth may become painful again, the infection may return, or a new problem may develop. The good news is that a failed root canal can often be treated with retreatment or minor surgery. Studies show that root canal success rates are 86 to 98% for primary treatment, meaning failure is relatively rare.
+If pain returns after root canal treatment, contact your dentist for an assessment. Bring earlier reports and X-rays if available.
 
 In Bhubaneswar, many patients delay seeking help when they suspect root canal failure, hoping the pain will go away. Unfortunately, delayed treatment of a failed root canal can lead to more serious infections, bone loss, and eventual tooth loss. Recognising the signs early and seeking prompt treatment gives the best chance of saving the tooth.
 
@@ -107,9 +107,9 @@ The clean canals are filled and sealed again. A new temporary or permanent filli
 
 If the existing crown is damaged, it may need to be replaced to protect the tooth.
 
-## Success rate of retreatment
+## Questions about retreatment
 
-Root canal retreatment has a success rate of 65% to 85%, depending on the cause of failure and the tooth condition. Apicoectomy has a similar success rate. Extraction and implant placement has a success rate of over 95% but involves more time and cost.
+Ask what may have caused the problem, whether the tooth can be restored and how the dentist will check the result at follow-up.
 
 ## Cost of root canal retreatment in Bhubaneswar
 

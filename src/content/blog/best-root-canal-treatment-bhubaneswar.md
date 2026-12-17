@@ -1,162 +1,33 @@
 ---
-title: "Root Canal Treatment in Bhubaneswar"
-excerpt: "Plan a visit to Dr. Arpita Dash in Bomikhal and find out what to ask before choosing a treatment."
+title: "Planning a root canal consultation in Bhubaneswar"
+excerpt: "What to bring to Bomikhal, how to plan repeat visits and which costs to ask about before treatment."
 category: "Local Guide"
 date: 2025-10-22
-readTime: "6 min read"
-lastUpdated: 2026-12-16
+readTime: "2 min read"
+lastUpdated: 2026-12-18
 ---
 
-Root canal treatment is one of the most common dental procedures in Bhubaneswar, and also one of the most feared. Many patients delay treatment because they worry about pain. The reality at YourDentist Dental Clinic is different. Most root canals are completed in one sitting, with modern anesthesia and laser-assisted cleaning. Studies show that about 15% of Indians have untreated pulp infections that could benefit from root canal treatment, but fear and lack of awareness prevent many from seeking timely care.
+## What happens at the first visit?
 
-In Bhubaneswar, many patients tolerate severe toothache for weeks or months before seeking treatment, often resorting to painkillers and home remedies. Delaying root canal treatment allows the infection to spread, potentially leading to abscesses, bone loss, and the need for extraction. Modern root canal treatment at YourDentist is more comfortable and can save teeth that would otherwise be lost.
+Tell Dr. Arpita Dash which tooth is bothering you, when the problem started and whether you have had treatment on it before. Bring existing X-rays and reports if you have them. The first step is an assessment to decide whether [root canal treatment](/services/root-canal-treatment/) is appropriate.
 
-This article shares what makes YourDentist a trusted choice for root canal treatment in Bhubaneswar and includes real patient experiences.
+## Planning around work or travel
 
-## What makes a root canal treatment the "best"?
+The [NHS guide to root canal treatment](https://www.nhs.uk/tests-and-treatments/root-canal-treatment/) explains why treatment often takes more than one appointment. Ask how long to allow for the first visit, when to return and whether the final filling or crown will need a separate appointment.
 
-The best root canal treatment is not just about removing infection. It is about:
+If you are travelling from [Rasulgarh](/blog/best-dentist-near-rasulgarh/) or [Jharpada](/blog/dentist-near-jharpada/), check the entrance photo before leaving. The clinic is beside Shibani Enclave on E Canal Road.
 
-- Accurate diagnosis
-- Thorough cleaning of all canals
-- Effective disinfection
-- Proper filling and sealing
-- A crown that protects the tooth
-- Minimal discomfort during and after the procedure
-- Long-term success without re-infection
+## What should a written estimate cover?
 
-If any step is done poorly, the tooth can fail and need re-treatment or extraction.
-
-## How YourDentist performs root canal treatment
-
-Dr. Arpita Dash follows a precise protocol to give every root canal the best chance of success.
-
-### Step 1: Digital X-rays and diagnosis
-
-We start with digital X-rays to understand the tooth's root structure. Some teeth have extra canals or curved roots that need special attention.
-
-### Step 2: Local anesthesia
-
-Modern anesthetic techniques numb the tooth completely. Most patients feel only mild pressure during the procedure.
-
-### Step 3: Rubber dam isolation
-
-A rubber dam keeps the tooth dry and free from saliva. It also protects the patient's tongue and soft tissues.
-
-### Step 4: Pulp removal with rotary files
-
-Rotary nickel-titanium files clean and shape the canals more efficiently than hand files. They are flexible and cause less pressure inside the tooth.
-
-### Step 5: Laser-assisted disinfection
-
-We use laser energy to disinfect the canals after cleaning. This reaches areas that mechanical files may miss and reduces the risk of re-infection.
-
-### Step 6: Filling and sealing
-
-The clean canals are filled with gutta-percha and sealed. This prevents bacteria from re-entering.
-
-### Step 7: Crown placement
-
-A crown protects the weakened tooth and restores normal function. We offer ceramic, zirconia, and porcelain-fused-to-metal crowns.
-
-## Single-sitting root canal at YourDentist
-
-Most root canals at our clinic are completed in a single sitting. This is convenient for patients and reduces the risk of contamination between visits. Single-sitting RCT is possible when the infection is localised and the canals can be cleaned thoroughly in one session.
-
-## Cost of root canal treatment in Bhubaneswar
-
-A crown is usually needed after a root canal and is priced separately.
-
-## Questions to discuss at the clinic
-
-- Single-sitting RCT for most cases
-- Laser-assisted disinfection
-- Rotary endodontics for accurate cleaning
-- Digital X-rays for better diagnosis
-- More comfortable anesthesia techniques
-- High success rate and positive patient reviews
-- Experienced dental surgeon, Dr. Arpita Dash
-- Cash and online payments, including UPI.
-*
-
-## Aftercare for root canal treatment
-
-After your root canal:
-
-- Avoid chewing on the treated side until the permanent crown is placed.
-- Eat soft foods for the first day.
-- Take pain medication if needed for mild soreness.
-- Brush gently around the area.
-- Attend your follow-up appointment for crown placement.
-*
-
-## How to prevent needing another root canal
-
-- Brush twice daily and floss.
-- Visit the dentist every six months.
-- Treat cavities before they reach the pulp.
-- Avoid chewing hard objects that can crack teeth.
-- Wear a mouthguard during sports.
-
-## Root canal vs extraction: which is better?
-
-| Factor | Root canal | Extraction |
-| --- | --- | --- |
-| Tooth saved | Yes | No |
-| Cost | Lower long-term | Lower initially, but implant costs more |
-| Chewing function | Normal | Reduced without replacement |
-| Bone preservation | Yes | No, bone shrinks over time |
-| Adjacent teeth | Unaffected | May shift into the gap |
-| Treatment time | 1 to 2 visits | 1 visit + healing |
-| Long-term outcome | Tooth lasts years to decades | Need implant or bridge later |
-
-Saving a tooth with root canal treatment is almost always better than extracting it. Dr. Dash will always try to save your natural tooth whenever possible.
-
-## Root canal treatment myths vs facts
-
-| Myth | Fact |
-| --- | --- |
-| Root canal is very painful | Modern anesthesia makes it more comfortable |
-| It is better to extract the tooth | Saving the natural tooth is always preferable |
-| Root canal takes many visits | Most are completed in one or two sitting at YourDentist |
-| Root canal causes illness | No scientific evidence supports this claim |
-| The tooth will turn black | A crown restores the tooth's natural appearance |
-| Root canal does not last | With proper care, treated teeth last decades |
-
-Understanding the facts helps patients make informed decisions about their dental health.
-
-## Related dental services at YourDentist
-
-- [Root canal treatment](/services/root-canal-treatment/) — more comfortable single-sitting RCT
-- [Laser dentistry](/services/laser-dentistry/) — laser-assisted disinfection
-- [Crown and bridge](/services/crown-and-bridge/) — permanent crown after RCT
-- [Dental restoration](/services/dental-restoration/) — fillings and temporary restorations
+Ask for separate amounts for the examination, any new X-rays, treatment of the tooth and the final restoration. If a crown is recommended, check whether the quoted total includes it. For a previously treated tooth, ask how the plan differs.
 
 ## Frequently asked questions
 
-### Is root canal treatment painful at YourDentist?
-No. With modern anesthesia and laser-assisted techniques, the procedure is more comfortable.
+### Does the ₹200 check-up include root canal treatment?
+No. ₹200 is the general dental check-up fee. Ask for a treatment estimate after the examination.
 
-### How long does a root canal take at YourDentist?
-Most root canals are completed in 45 to 90 minutes in a single sitting.
+### Can the clinic promise a single sitting?
+The number of visits depends on the assessment. Call ahead if you have travel constraints and ask which steps can be completed at the first appointment.
 
-### Do I need a crown after a root canal?
-Yes, in most cases a crown protects the tooth and restores function.
-
-### What is the success rate of root canal treatment at YourDentist?
-Root canal treatment has a high success rate when done properly, and our laser-assisted approach improves outcomes further.
-
-### Can a root canal fail?
-Root canals can fail if not cleaned thoroughly or if the tooth is not protected with a crown. Our protocol and follow-up care reduce this risk.
-
-### Can I eat normally after a root canal?
-You should avoid chewing on the treated side until the permanent crown is placed. Eat soft foods for the first day. Once the crown is fitted, you can eat normally.
-
-### How long does a root canal treated tooth last?
-With proper care and a crown, a root canal treated tooth can last 10 to 20 years or more. Regular checkups help ensure the tooth stays healthy.
-
-### Is laser-assisted root canal better than regular RCT?
-Laser-assisted RCT provides better disinfection of the root canals, reaching areas that mechanical files may miss. This reduces the risk of re-infection and improves long-term success.
-
-### Can I get a root canal during pregnancy?
-Root canal treatment can be safely performed during the second trimester. Dr. Dash will consult with your obstetrician if needed and use pregnancy-safe medications and techniques.
+### How do I arrange a Sunday visit?
+Call during opening hours or [request a date](/#appointment). Staff will confirm a time. Walk-ins are also welcome during clinic hours.

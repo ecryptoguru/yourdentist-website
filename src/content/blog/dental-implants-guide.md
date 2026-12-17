@@ -4,7 +4,7 @@ excerpt: "Dental implants are one option for replacing missing teeth. Learn the 
 category: "Dental Implants"
 date: 2026-01-14
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-18
 ---
 
 Missing teeth affect more than your smile. They change how you chew, how you speak, and how your jawbone holds its shape over time. Dental implants are the closest thing to getting your natural tooth back. They do not slip like dentures, and they do not grind down neighbouring teeth like bridges.
@@ -83,7 +83,7 @@ The cost depends on the implant brand, the need for bone grafting, the type of c
 
 ## Are dental implants safe?
 
-Yes. Dental implants are one of the safest and most predictable procedures in dentistry. The success rate is over 95% for healthy patients. Implants are made from biocompatible titanium, which is well tolerated by the body. Complications are rare when the procedure is planned and performed by an experienced dental surgeon.
+Implants involve surgery. Discuss possible complications and alternatives with your dentist. The [FDA patient guide to dental implants](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know) lists questions to ask before treatment.
 
 ## Dental implants vs dentures and bridges
 
@@ -125,7 +125,7 @@ The surgery is done under anesthesia. Most patients feel mild discomfort for two
 The implant fuses with the bone over two to six months. The total time including crown placement is usually three to six months.
 
 ### What is the success rate of dental implants?
-Dental implants have a success rate of over 95% in healthy patients.
+Risk varies with health, smoking and healing. Ask your dentist about your own risk and follow-up plan.
 
 ### Can everyone get dental implants?
 Most adults can. Heavy smokers, uncontrolled diabetics, and patients with severe bone loss may need additional treatment first.

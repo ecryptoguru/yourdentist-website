@@ -4,10 +4,10 @@ excerpt: "Root canal vs extraction: which is better for your tooth? Learn the pr
 category: "Root Canal"
 date: 2026-07-13
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-18
 ---
 
-When a tooth is infected or severely damaged, patients often face a choice: save it with root canal treatment or remove it with extraction. Both options have a place, but one is usually better for your long-term oral health. Studies show that root canal treatment has a success rate of over 90%, and treated teeth can last a lifetime with proper care.
+If a tooth is badly damaged, ask whether it can be restored. Compare root canal treatment and the final restoration with removal and any plans for replacing the tooth.
 
 In Bhubaneswar, many patients choose extraction thinking it is the simpler and cheaper option. However, the long-term costs of losing a tooth — including bone loss, shifting teeth, and the need for implants or bridges — often make extraction more expensive over time. Dr. Dash helps patients understand the full picture before deciding.
 
@@ -70,9 +70,9 @@ Many patients extract a tooth and plan to deal with the gap later. This is a mis
 
 No. Some teeth are too damaged or have too little bone support. Dr. Arpita Dash examines each case carefully and recommends the best option. If a tooth cannot be saved, she discusses replacement options like implants or bridges.
 
-## Root canal success rate
+## What affects the decision?
 
-Root canal treatment has a success rate of over 90% when performed correctly. The tooth can last a lifetime with good oral hygiene and a well-fitted crown. Failures are usually due to missed canals, reinfection, or not placing a crown.
+Ask how much healthy tooth remains, what the dentist sees on the X-ray and how the tooth could be restored after treatment.
 
 ## Extraction recovery vs root canal recovery
 

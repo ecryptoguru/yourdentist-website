@@ -4,10 +4,10 @@ excerpt: "Same-day dental implants place an implant and temporary tooth in one v
 category: "Dental Implants"
 date: 2026-07-17
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-18
 ---
 
-Same-day dental implants, also called immediate implants, place the implant and a temporary tooth in a single visit. This means you walk out of the clinic with a replacement tooth the same day your natural tooth is removed, or the same day your implant is placed. Immediate implants have a success rate of approximately 90 to 95% when case selection is done properly.
+If you are considering a same-day implant, ask two questions. Can the implant be placed at the first visit? Can a temporary tooth also be fitted that day? The answers depend on the assessment.
 
 In Bhubaneswar, many patients are drawn to same-day implants because they want to avoid having a visible gap in their smile. This is especially important for front teeth and for professionals who interact with people regularly. However, same-day implants are not suitable for everyone and require careful evaluation.
 

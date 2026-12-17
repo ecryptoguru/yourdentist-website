@@ -4,10 +4,10 @@ excerpt: "Wondering what happens during dental implant surgery? Get a step-by-st
 category: "Dental Implants"
 date: 2026-01-03
 readTime: "8 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
-A dental implant procedure replaces a missing tooth with a permanent, natural-looking artificial tooth. The process involves surgery, healing, and crown placement. Understanding each step helps patients feel prepared and confident. Dental implants have a success rate of 95% to 98% over 10 years, making them one of the most reliable dental procedures available.
+Replacing a single missing tooth with an implant involves planning, surgery, healing and fitting the replacement tooth. Ask your dentist when each stage is likely to happen.
 
 In Bhubaneswar, many patients are unfamiliar with the implant process and feel anxious about surgery. Knowing what to expect at each step reduces anxiety and helps patients make informed decisions. Dr. Dash takes time to explain the entire procedure before starting.
 
@@ -126,7 +126,7 @@ Most patients manage discomfort with normal pain medication. Ice packs help redu
 
 ## Risks and complications
 
-Dental implant surgery has a high success rate of 95% to 98%. Possible but rare complications include:
+The [FDA patient guide to dental implants](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know) explains the risks. Possible complications include:
 
 - Infection at the implant site
 - Implant not fusing with bone

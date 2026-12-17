@@ -1,17 +1,13 @@
 ---
 title: "Dental Implant Failure — Signs, Causes, and What to Do"
-excerpt: "Dental implant failure is rare but possible. Learn the signs of implant failure, common causes, and treatment options at YourDentist Bhubaneswar."
+excerpt: "What to discuss with your dentist if an implant feels loose or painful, and why follow-up matters."
 category: "Dental Implants"
 date: 2025-12-31
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-18
 ---
 
-Dental implants have a success rate of 95% to 98%, but failures can happen. Implant failure means the implant does not fuse with the bone, becomes loose, or develops an infection. Recognising the signs early improves the chances of saving the implant. Research shows that early implant failure occurs in about 1% to 5% of cases, while late failure affects about 5% to 10% of implants over 10 years.
-
-In Bhubaneswar, many implant failures are preventable and result from poor oral hygiene, smoking, or skipping follow-up visits. Understanding the signs of implant failure and seeking prompt treatment can often save the implant or allow successful replacement.
-
-At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash monitors every implant patient closely and addresses problems quickly to maximise long-term success.
+If an implant feels loose or painful, contact your dental provider promptly. A dentist can check whether the problem involves the implant, the connector or the crown.
 
 ## Types of dental implant failure
 
@@ -106,14 +102,9 @@ If the implant cannot be saved, it is removed. After healing, a new implant can 
 7. **Control medical conditions** like diabetes before and after implant treatment.
 8. **Avoid chewing hard objects** like ice, pens, or bones.
 
-## Imant success rates over time
+## Understanding individual risk
 
-| Time period | Success rate |
-| --- | --- |
-| 5 years | 95% to 98% |
-| 10 years | 90% to 95% |
-| 15 years | 85% to 90% |
-| 20+ years | 80% to 90% |
+The [FDA patient guide to dental implants](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know) explains how smoking, general health and healing can affect the outcome. Bring your implant records to your visit if available.
 
 ## What to do if you think your implant is failing
 
@@ -165,7 +156,7 @@ Early diagnosis and treatment are always less expensive than implant removal and
 Yes, in most cases. After removing the failed implant and allowing healing, a new implant can be placed, sometimes with bone grafting.
 
 ### How common is dental implant failure?
-Implant failure is rare. The success rate is 95% to 98% over 10 years.
+Risk varies with health, smoking and healing. Ask your dentist about your own risk and follow-up plan.
 
 ### What are the first signs of implant failure?
 Pain, looseness, swelling, bleeding, or pus around the implant are early signs. Contact your dentist immediately.

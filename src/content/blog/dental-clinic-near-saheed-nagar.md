@@ -3,15 +3,13 @@ title: "Yourdentist has moved from Saheed Nagar to Bomikhal"
 excerpt: "The old Plot A/54 address is no longer in use. Visit Dr. Arpita Dash at Plot 190/2972 on E Canal Road, beside Shibani Enclave, Bomikhal."
 category: "Local Guide"
 date: 2025-12-16
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-18
 readTime: "1 min read"
 ---
 
 ## Finding the clinic
 
 If you have an old appointment card for Plot A/54, NH5, please update your saved destination. Dr. Dash now sees patients beside Shibani Enclave in Bomikhal. From Saheed Nagar, set the destination before leaving for the Bomikhal side of the railway line.
-
-[Open the clinic pin on Google Maps](https://www.google.com/maps?cid=9814548482837352794) and select Directions to see the current route from your starting point.
 
 ## Before you leave
 

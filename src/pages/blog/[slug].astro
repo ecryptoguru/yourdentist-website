@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import VisitActions from '@/components/VisitActions.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
@@ -106,22 +107,35 @@ const faqLd = {
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Blog', href: '/blog/' }, { name: data.title, href: `/blog/${slug}/` }]} />
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
       <article>
-        <div class="reveal">
-          <div class="aspect-video rounded-xl overflow-hidden mb-8 border border-slate-200/40 dark:border-warm-600 shadow-premium">
-            <img
-              src={`/images/blog/${categorySlug}.svg`}
-              alt={`${data.category} — Yourdentist Dental Clinic`}
-              width="1200"
-              height="675"
-              fetchpriority="high"
-              class="w-full h-full object-cover"
-            />
+        {categorySlug !== 'local-guide' && (
+          <div class="reveal">
+            <div class="aspect-video rounded-xl overflow-hidden mb-8 border border-slate-200/40 dark:border-warm-600 shadow-premium">
+              <img
+                src={`/images/blog/${categorySlug}.svg`}
+                alt={`${data.category} — Yourdentist Dental Clinic`}
+                width="1200"
+                height="675"
+                fetchpriority="high"
+                class="w-full h-full object-cover"
+              />
+            </div>
           </div>
-        </div>
+        )}
 
         <div class="reveal" style="transition-delay: 0.1s">
           <a href={`/blog/category/${categorySlug}/`} class="inline-block bg-teal-50 dark:bg-teal-900/40 text-teal-700 dark:text-teal-400 border border-teal-100 dark:border-teal-800 mb-4 font-medium text-xs px-3 py-1 rounded-full hover:bg-teal-700 hover:text-white dark:hover:bg-teal-600 dark:hover:text-white hover:border-teal-700 dark:hover:border-teal-600 transition-colors duration-300">{data.category}</a>
           <h1 class="font-heading text-3xl sm:text-4xl font-semibold text-slate-900 dark:text-warm-100 mb-5 tracking-tight leading-[1.15]">{data.title}</h1>
+          {categorySlug === 'local-guide' && (
+            <section aria-label="Visit the Bomikhal clinic" class="mb-7 space-y-3 text-sm text-slate-700 dark:text-warm-200">
+              <p class="font-semibold">₹{clinicInfo.fee} general check-up · {clinicInfo.days}</p>
+              <p>{clinicInfo.hours} · {clinicInfo.closed}</p>
+              <VisitActions />
+              <div class="flex flex-wrap gap-x-5 text-teal-800 dark:text-teal-300 font-semibold underline-offset-4">
+                <a href={clinicInfo.directionsUrl} class="py-3 underline">Get directions to Bomikhal</a>
+                <a href="/contact/#entrance" class="py-3 underline">See the entrance and parking details</a>
+              </div>
+            </section>
+          )}
         </div>
 
         <div class="reveal" style="transition-delay: 0.15s">

@@ -85,3 +85,16 @@ it.skipIf(!existsSync('dist/index.html'))('shows the entrance and current visit 
     expect(entrance?.textContent).toContain(detail);
   }
 });
+
+it.skipIf(!existsSync('dist/index.html'))('puts contact and direct routes before the local guide text', () => {
+  for (const slug of ['best-dentist-near-rasulgarh', 'dentist-near-jharpada', 'dental-clinic-near-saheed-nagar', 'dentist-in-bomikhal-bhubaneswar', 'how-to-reach-yourdentist-bomikhal']) {
+    const html = readFileSync('dist/blog/' + slug + '/index.html', 'utf8');
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    const actions = doc.querySelector('article h1 + section');
+    expect(actions?.textContent).toContain(clinicInfo.hours);
+    expect([...actions!.querySelectorAll('a')].map(a => a.getAttribute('href'))).toEqual([
+      clinicInfo.phoneLink, clinicInfo.whatsapp, clinicInfo.directionsUrl, '/contact/#entrance',
+    ]);
+    expect(doc.querySelector('article img[src="/images/blog/local-guide.svg"]')).toBeNull();
+  }
+});

@@ -3,19 +3,17 @@ title: "From Jharpada to Yourdentist in Bomikhal"
 excerpt: "The clinic is in Bomikhal beside Shibani Enclave. Use the E Canal Road pin for directions from Jharpada."
 category: "Local Guide"
 date: 2026-12-15
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-18
 readTime: "1 min read"
 ---
 
 ## Finding the clinic
 
-When travelling from Jharpada towards Bomikhal, select East Canal Road in your navigation app. Check that your destination is beside Shibani Enclave before you cross the canal. Ask the driver to stop at Plot 190/2972.
-
-[Open the clinic pin on Google Maps](https://www.google.com/maps?cid=9814548482837352794) and select Directions to see the current route from your starting point.
+When travelling from Jharpada towards Bomikhal, ask for Plot 190/2972 on East Canal Road beside Shibani Enclave. Look for the red Yourdentist sign above the glass door. Steps lead up to the entrance.
 
 ## Before you leave
 
-Coming from Jharpada for a [root canal consultation](/services/root-canal-treatment/)? Bring any previous dental reports. You can [call the clinic](/contact/) before leaving to check availability for the morning or evening session.
+Coming from Jharpada for a [root canal consultation](/services/root-canal-treatment/)? Bring any previous dental reports. You can call the clinic before leaving to check availability for the morning or evening session.
 
 ## Frequently asked questions
 

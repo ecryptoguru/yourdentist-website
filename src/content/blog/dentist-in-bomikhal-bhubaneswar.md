@@ -3,15 +3,13 @@ title: "Dentist in Bomikhal on E Canal Road"
 excerpt: "Dr. Arpita Dash sees patients beside Shibani Enclave at Plot 190/2972, E Canal Road. Walk-ins are welcome Tuesday through Sunday."
 category: "Local Guide"
 date: 2026-02-02
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-18
 readTime: "1 min read"
 ---
 
 ## Finding the clinic
 
 Use East Canal Road and look for Shibani Enclave. The clinic is beside the enclave at Plot 190/2972. If your driver only recognises Canal Road, show the map pin rather than the neighbourhood name alone.
-
-[Open the clinic pin on Google Maps](https://www.google.com/maps?cid=9814548482837352794) and select Directions to see the current route from your starting point.
 
 ## Before you leave
 

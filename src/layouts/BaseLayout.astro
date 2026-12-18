@@ -49,7 +49,7 @@ const dentistSchema = {
   image: `${SITE_URL}/images/gallery/Image-2.jpeg`,
   logo: SITE_URL + clinicInfo.logo,
   hasMap: clinicInfo.mapUrl,
-  sameAs: [clinicInfo.mapUrl],
+  sameAs: [clinicInfo.mapUrl, ...Object.values(clinicInfo.socialProfiles)],
   areaServed: 'Bhubaneswar',
   address: {
     '@type': 'PostalAddress', streetAddress: clinicInfo.street,

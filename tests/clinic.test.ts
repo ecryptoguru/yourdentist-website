@@ -58,7 +58,7 @@ it.skipIf(!existsSync('dist/index.html'))('keeps contact and pricing data consis
     const clinic = data.find(d => d['@type'] === 'Dentist');
     expect(clinic, file).toMatchObject({
       name: 'Yourdentist Dental Clinic', logo: SITE_URL + clinicInfo.logo,
-      sameAs: [clinicInfo.mapUrl],
+      sameAs: [clinicInfo.mapUrl, ...Object.values(clinicInfo.socialProfiles)],
       telephone: clinicInfo.phone, address: { postalCode: '751010' },
       makesOffer: { price: 200 }, hasMap: clinicInfo.mapUrl,
     });
@@ -117,7 +117,6 @@ it.skipIf(!existsSync('dist/index.html'))('publishes reciprocal Odia visit infor
   expect(main?.textContent).toContain(clinicInfo.hours);
   expect(main?.textContent).toContain('₹' + clinicInfo.fee);
   for (const href of [clinicInfo.phoneLink, clinicInfo.whatsapp, clinicInfo.directionsUrl]) {
-    expect(main?.querySelectorAll('a')).toBeTruthy();
     expect([...main!.querySelectorAll('a')].map(a => a.getAttribute('href'))).toContain(href);
   }
   const about = new DOMParser().parseFromString(readFileSync('dist/about/index.html', 'utf8'), 'text/html');

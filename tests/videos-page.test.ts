@@ -15,8 +15,8 @@ describe('Videos page (videos.astro)', () => {
     expect(content).toMatch(/import\s+\{[^}]*youtubeVideos[^}]*\}\s+from\s+['"]@\/lib\/data['"]/);
   });
 
-  it('should not import clinicInfo (unused import removed)', () => {
-    expect(content).not.toMatch(/clinicInfo/);
+  it('uses the shared, verified YouTube channel link', () => {
+    expect(content).toContain('href={clinicInfo.socialProfiles.youtube}');
   });
 
   it('should use YouTube thumbnail facade pattern (img tags, not iframes)', () => {
@@ -68,7 +68,7 @@ describe('Videos page (videos.astro)', () => {
 
   it('should have Subscribe on YouTube CTA', () => {
     expect(content).toMatch(/Subscribe on YouTube/);
-    expect(content).toMatch(/youtube\.com\/@yourdentistclinic/);
+    expect(content).toContain('href={clinicInfo.socialProfiles.youtube}');
   });
 
   it('should have lazy loading on thumbnail images', () => {

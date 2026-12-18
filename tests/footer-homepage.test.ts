@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import { clinicInfo } from '../src/lib/data';
 
 const srcDir = join(process.cwd(), 'src');
 
@@ -17,15 +18,18 @@ describe('Footer component (Footer.astro)', () => {
   });
 
   it('should have Facebook link pointing to yourdentistpro', () => {
-    expect(content).toMatch(/facebook\.com\/yourdentistpro/);
+    expect(content).toContain('href={clinicInfo.socialProfiles.facebook}');
+    expect(clinicInfo.socialProfiles.facebook).toBe('https://www.facebook.com/yourdentistpro');
   });
 
   it('should have Instagram link pointing to yourdentistpro', () => {
-    expect(content).toMatch(/instagram\.com\/yourdentistpro/);
+    expect(content).toContain('href={clinicInfo.socialProfiles.instagram}');
+    expect(clinicInfo.socialProfiles.instagram).toBe('https://www.instagram.com/yourdentistpro/');
   });
 
   it('should have YouTube link pointing to @yourdentistclinic', () => {
-    expect(content).toMatch(/youtube\.com\/@yourdentistclinic/);
+    expect(content).toContain('href={clinicInfo.socialProfiles.youtube}');
+    expect(clinicInfo.socialProfiles.youtube).toBe('https://www.youtube.com/@yourdentistclinic');
   });
 
   it('should have Twitter/X link pointing to yourdentistpro', () => {

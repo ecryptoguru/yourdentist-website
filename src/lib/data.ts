@@ -22,6 +22,11 @@ export const clinicInfo = {
   street, postalCode,
   address: `${street}, Bhubaneswar, Odisha ${postalCode}`,
   mapUrl: "https://www.google.com/maps?cid=9814548482837352794",
+  socialProfiles: {
+    facebook: "https://www.facebook.com/yourdentistpro",
+    instagram: "https://www.instagram.com/yourdentistpro/",
+    youtube: "https://www.youtube.com/@yourdentistclinic",
+  },
   directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=20.2858073%2C85.8612643",
   fee: 200,
   phone,

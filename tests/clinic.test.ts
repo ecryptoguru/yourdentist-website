@@ -65,6 +65,17 @@ it.skipIf(!existsSync('dist/index.html'))('keeps contact and pricing data consis
   }
 });
 
+it.skipIf(!existsSync('dist/index.html'))('publishes unique descriptions for canonical pages', () => {
+  const descriptions = new Map<string, string>();
+  for (const file of readdirSync('dist', { recursive: true, encoding: 'utf8' }).filter(f => f.endsWith('index.html'))) {
+    const html = readFileSync('dist/' + file, 'utf8');
+    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+    expect(description, file).toBeTruthy();
+    expect(descriptions.get(description!), `Duplicate description on ${file}`).toBeUndefined();
+    descriptions.set(description!, file);
+  }
+});
+
 it.skipIf(!existsSync('dist/index.html'))('publishes the walk-in policy in visible answers and clinic FAQs', () => {
   expect(existsSync('dist' + clinicInfo.logo)).toBe(true);
   for (const page of ['', 'services/root-canal-treatment/', 'services/orthodontic-treatment/', 'services/dental-implants/']) {

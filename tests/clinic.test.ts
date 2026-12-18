@@ -107,10 +107,40 @@ it.skipIf(!existsSync('dist/index.html'))('puts contact and direct routes before
     const doc = new DOMParser().parseFromString(html, 'text/html');
     const actions = doc.querySelector('article h1 + section');
     expect(actions?.textContent).toContain(clinicInfo.hours);
+    expect(actions?.textContent).toContain(clinicInfo.address);
     expect([...actions!.querySelectorAll('a')].map(a => a.getAttribute('href'))).toEqual([
       clinicInfo.phoneLink, clinicInfo.whatsapp, clinicInfo.directionsUrl, '/contact/#entrance',
     ]);
     expect(doc.querySelector('article img[src="/images/blog/local-guide.svg"]')).toBeNull();
+    const storefront = doc.querySelector('article figure img');
+    expect(storefront?.getAttribute('alt')).toContain('Bomikhal');
+    expect(storefront?.getAttribute('loading')).toBe('lazy');
+    expect(existsSync('dist' + storefront?.getAttribute('src'))).toBe(true);
+  }
+});
+
+it.skipIf(!existsSync('dist/index.html'))('connects Rasulgarh and Jharpada guides to the single clinic and priority services', () => {
+  const areas = [
+    { slug: 'best-dentist-near-rasulgarh', name: 'Rasulgarh', landmark: 'Nexus Esplanade' },
+    { slug: 'dentist-near-jharpada', name: 'Jharpada', landmark: 'Ganesh Mandap Chowk' },
+  ];
+  const services = ['root-canal-treatment', 'orthodontic-treatment', 'dental-implants'];
+  for (const { slug, name, landmark } of areas) {
+    const doc = new DOMParser().parseFromString(readFileSync(`dist/blog/${slug}/index.html`, 'utf8'), 'text/html');
+    expect(doc.querySelector('h1')?.textContent).toBe(`Dentist near ${name}, Bhubaneswar`);
+    expect(doc.querySelector('article')?.textContent).toContain(landmark);
+    for (const service of services) {
+      expect(doc.querySelector(`article .prose a[href="/services/${service}/"]`)).not.toBeNull();
+    }
+    const data = [...doc.querySelectorAll('script[type="application/ld+json"]')].map(script => JSON.parse(script.textContent!));
+    expect(data.filter(schema => schema['@type'] === 'Dentist')).toHaveLength(1);
+    expect(data.find(schema => schema['@type'] === 'BlogPosting').about).toEqual({ '@id': `${SITE_URL}/#organization` });
+    expect(data.find(schema => schema['@type'] === 'FAQPage').mainEntity.length).toBeGreaterThanOrEqual(6);
+  }
+  for (const service of services) {
+    const doc = new DOMParser().parseFromString(readFileSync(`dist/services/${service}/index.html`, 'utf8'), 'text/html');
+    const links = [...doc.querySelectorAll('nav[aria-label="Directions to the Bomikhal clinic"] a')].map(a => a.getAttribute('href'));
+    expect(links).toEqual(areas.map(({ slug }) => `/blog/${slug}/`));
   }
 });
 

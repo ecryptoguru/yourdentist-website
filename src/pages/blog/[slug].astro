@@ -11,6 +11,8 @@ import { parseFaq, countWords, extractToc } from '@/lib/blog-faq';
 import { slugifyCategory } from '@/lib/blog-categories';
 import { SITE_URL } from '@/lib/site';
 import { jsonLd } from '@/lib/json-ld';
+import { Image } from 'astro:assets';
+import entrance from '@/assets/yourdentist-bomikhal-entrance.jpeg';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -79,6 +81,7 @@ const articleLd = {
   wordCount,
   articleSection: data.category,
   keywords: [data.category, 'dentist Bhubaneswar', 'dental clinic Bhubaneswar', 'Dr. Arpita Dash', 'Yourdentist'],
+  ...(categorySlug === 'local-guide' && { about: { '@id': `${SITE_URL}/#organization` } }),
   author: { '@id': `${SITE_URL}/#organization` },
   publisher: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: clinicInfo.name, logo: { '@type': 'ImageObject', url: SITE_URL + clinicInfo.logo } },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/blog/${slug}/` },
@@ -130,6 +133,7 @@ const faqLd = {
               <p class="font-semibold">₹{clinicInfo.fee} general check-up · {clinicInfo.days}</p>
               <p>{clinicInfo.hours} · {clinicInfo.closed}</p>
               <VisitActions />
+              <p>{doctor.name} · {clinicInfo.address}</p>
               <div class="flex flex-wrap gap-x-5 text-teal-800 dark:text-teal-300 font-semibold underline-offset-4">
                 <a href={clinicInfo.directionsUrl} class="py-3 underline">Get directions to Bomikhal</a>
                 <a href="/contact/#entrance" class="py-3 underline">See the entrance and parking details</a>
@@ -175,6 +179,18 @@ const faqLd = {
             <p class="text-slate-600 dark:text-warm-300 text-[15px] leading-relaxed">{data.excerpt}</p>
           </div>
         </div>
+
+        {categorySlug === 'local-guide' && (
+          <figure class="flex flex-wrap sm:flex-nowrap items-center gap-4 mb-8 rounded-xl bg-cream dark:bg-warm-700/40 p-4 border border-slate-200 dark:border-warm-600">
+            <Image src={entrance} width={408} loading="lazy"
+              alt="Red Yourdentist sign above the glass entrance and steps in Bomikhal"
+              class="w-36 sm:w-40 h-auto rounded-lg shrink-0" />
+            <figcaption class="text-sm text-slate-700 dark:text-warm-200">
+              Look for this entrance beside Shibani Enclave on E Canal Road. The lower sign displays older hours. Follow the current times above.
+              <a href="/contact/#entrance" class="block py-2 font-semibold underline underline-offset-4 text-teal-800 dark:text-teal-300">View the full photo and parking details</a>
+            </figcaption>
+          </figure>
+        )}
 
         {toc.length >= 3 && (
           <div class="reveal" style="transition-delay: 0.19s">

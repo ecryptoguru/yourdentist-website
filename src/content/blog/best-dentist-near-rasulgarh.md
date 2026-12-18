@@ -1,27 +1,50 @@
 ---
-title: "From Rasulgarh Square to the Bomikhal clinic"
-excerpt: "Travelling from Rasulgarh Square? Use the Shibani Enclave landmark on E Canal Road in Bomikhal for your visit to Dr. Arpita Dash."
+title: "Dentist near Rasulgarh, Bhubaneswar"
+excerpt: "Visit Dr. Arpita Dash in Bomikhal from Rasulgarh Square or Nexus Esplanade. Find directions, the general dental check-up fee and appointment options."
 category: "Local Guide"
 date: 2025-10-11
-lastUpdated: 2026-12-18
-readTime: "1 min read"
+lastUpdated: 2026-12-19
+readTime: "2 min read"
 ---
 
-## Finding the clinic
+Yourdentist Dental Clinic is beside Shibani Enclave on E Canal Road in Bomikhal. Dr. Arpita Dash sees patients who are looking for a dental clinic near Rasulgarh for check-ups, root canal treatment, braces and dental implants. A general dental check-up costs ₹200.
 
-If you are starting at Rasulgarh Square, set the clinic pin as your destination before heading towards Bomikhal. Ask your driver for Shibani Enclave on East Canal Road. Look for the white tooth on the red sign above the steps.
+## Directions from Rasulgarh Square and Nexus Esplanade
 
-## Before you leave
+- From Rasulgarh Square, open **Get directions to Bomikhal** above. Check your route towards East Canal Road before leaving.
+- If you are at Nexus Esplanade (Esplanade One) in Rasulgarh Industrial Estate, select the Yourdentist clinic location as your next destination. The clinic is outside the mall, beside Shibani Enclave in Bomikhal.
+- Tell your auto-rickshaw or cab driver: Plot 190/2972, E Canal Road, beside Shibani Enclave, Bomikhal.
 
-If you are coming from Rasulgarh for [braces or clear aligners](/services/orthodontic-treatment/), ask about the interval between visits. Check the [two daily sessions](/contact/) before planning your return trip.
+Look for the red Yourdentist sign with the white tooth above the steps. [See the entrance photo and access details](/contact/#entrance) before you travel. Free on-site and street parking are available. The entrance has steps and is not wheelchair-accessible.
+
+## Planning treatment when you live or work in Rasulgarh
+
+If you need to arrange visits around work, school or travel through Rasulgarh, call the clinic to check which opening session is available. Discuss the number of expected visits before committing to a treatment schedule.
+
+- [Root canal treatment](/services/root-canal-treatment/) — ask about the assessment, the number of visits and the final restoration.
+- [Braces and clear aligners](/services/orthodontic-treatment/) — ask how often reviews are needed and whether retainers are included in the estimate.
+- [Dental implants](/services/dental-implants/) — discuss replacement options, the individual estimate, treatment stages and follow-up care.
+
+Morning and evening sessions are available Tuesday through Sunday. The clinic is closed on Monday. Bring any previous dental records and ask about the charges for investigations or treatment separately from the general check-up. Cash and UPI are accepted.
+
+For clinic information in Odia, see the [Odia visit guide](/or/contact/).
 
 ## Frequently asked questions
 
-### Is the clinic inside a shopping mall?
-No. Please travel to the Bomikhal clinic on East Canal Road.
+### Where is Yourdentist near Rasulgarh?
+Visit the Bomikhal clinic on E Canal Road beside Shibani Enclave. Use the directions link above rather than a mall listing or the former Saheed Nagar address.
+
+### How long does it take to reach the clinic from Rasulgarh?
+Travel time depends on your starting point and traffic. Check the route from Rasulgarh Square or Nexus Esplanade using the map directions before travelling.
+
+### How much is a general dental check-up?
+The general dental check-up fee at Yourdentist is ₹200. Ask about separate charges for investigations or treatment.
 
 ### Can I visit on a Sunday?
-Yes. Sunday hours are 10 AM to 1:30 PM and 5 PM to 8:30 PM. Walk-ins are welcome.
+Yes. Sunday hours are 10 AM to 1:30 PM and 5 PM to 8:30 PM. Walk-ins are welcome and appointments are recommended.
 
-### How do I confirm my visit?
-Call the clinic or [request an appointment](/#appointment). Wait for the team to confirm a time.
+### Can I discuss root canal treatment, braces or implants near Rasulgarh?
+Yes. Dr. Arpita Dash sees patients for these consultations at the Bomikhal clinic. Ask for a treatment plan and individual estimate after assessment.
+
+### How do I confirm an appointment?
+Call the clinic or send a WhatsApp request using the buttons above. Staff confirm your requested time. For a visit today, call before leaving Rasulgarh.

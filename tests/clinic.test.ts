@@ -102,3 +102,28 @@ it.skipIf(!existsSync('dist/index.html'))('puts contact and direct routes before
     expect(doc.querySelector('article img[src="/images/blog/local-guide.svg"]')).toBeNull();
   }
 });
+
+it.skipIf(!existsSync('dist/index.html'))('publishes reciprocal Odia visit information and a verified media profile', () => {
+  const en = new DOMParser().parseFromString(readFileSync('dist/contact/index.html', 'utf8'), 'text/html');
+  const od = new DOMParser().parseFromString(readFileSync('dist/or/contact/index.html', 'utf8'), 'text/html');
+  expect(od.documentElement.lang).toBe('or-IN');
+  expect(od.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(SITE_URL + '/or/contact/');
+  for (const doc of [en, od]) {
+    expect(doc.querySelector('link[hreflang="or-IN"]')?.getAttribute('href')).toBe(SITE_URL + '/or/contact/');
+    expect(doc.querySelector('link[hreflang="en-IN"]')?.getAttribute('href')).toBe(SITE_URL + '/contact/');
+  }
+  const main = od.querySelector('main');
+  expect(main?.textContent).toContain(clinicInfo.address);
+  expect(main?.textContent).toContain(clinicInfo.hours);
+  expect(main?.textContent).toContain('₹' + clinicInfo.fee);
+  for (const href of [clinicInfo.phoneLink, clinicInfo.whatsapp, clinicInfo.directionsUrl]) {
+    expect(main?.querySelectorAll('a')).toBeTruthy();
+    expect([...main!.querySelectorAll('a')].map(a => a.getAttribute('href'))).toContain(href);
+  }
+  const about = new DOMParser().parseFromString(readFileSync('dist/about/index.html', 'utf8'), 'text/html');
+  const expert = 'https://www.swasthya.plus/experts/dr-arpita-dash';
+  const person = [...about.querySelectorAll('script[type="application/ld+json"]')]
+    .map(script => JSON.parse(script.textContent!)).find(schema => schema['@type'] === 'Person');
+  expect(person.sameAs).toContain(expert);
+  expect(about.querySelector('a[href="' + expert + '"]')).not.toBeNull();
+});

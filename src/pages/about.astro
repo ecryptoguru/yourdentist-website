@@ -3,7 +3,8 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import { doctor } from '@/lib/data';
+import { doctor, clinicInfo } from '@/lib/data';
+import VisitActions from '@/components/VisitActions.astro';
 ---
 
 <BaseLayout
@@ -13,16 +14,16 @@ import { doctor } from '@/lib/data';
   <Header />
   <main class="flex-1 pt-36">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'About', href: '/about/' }]} />
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
-      <div class="text-center mb-16 lg:mb-20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-16">
+      <div class="text-center mb-8 lg:mb-14 reveal">
         <span class="text-teal-700 dark:text-teal-400 font-medium text-sm tracking-[0.15em] uppercase">About Us</span>
         <h1 class="font-heading text-4xl sm:text-5xl lg:text-[56px] font-semibold text-slate-900 dark:text-warm-100 mt-4 mb-5 tracking-tight leading-[1.1]">
           Meet Dr. <span class="text-gradient-teal">Arpita Dash</span>
         </h1>
       </div>
 
-      <div class="grid lg:grid-cols-12 gap-16 lg:gap-20 items-center mb-24">
-        <div class="lg:col-span-5 reveal reveal-left">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center mb-14">
+        <div class="order-last lg:order-first lg:col-span-5 reveal reveal-left">
           <div class="relative aspect-4/5 max-w-md mx-auto lg:max-w-none">
             <div class="absolute inset-0 bg-teal-50 dark:bg-teal-900/30 rounded-2xl translate-x-5 translate-y-5 border border-teal-100 dark:border-teal-800 hidden sm:block"></div>
             <div class="absolute inset-0 bg-teal-50/40 dark:bg-teal-900/20 rounded-2xl overflow-hidden border border-slate-200/60 dark:border-warm-600 shadow-premium">
@@ -31,21 +32,32 @@ import { doctor } from '@/lib/data';
           </div>
         </div>
 
-        <div class="lg:col-span-7">
+        <div class="order-first lg:order-last lg:col-span-7">
           <div class="reveal">
-            <h2 class="font-heading text-3xl font-semibold text-slate-900 dark:text-warm-100 mb-6 tracking-tight leading-[1.15]">Dedicated to Your Smile</h2>
+            <h2 class="font-heading text-3xl font-semibold text-slate-900 dark:text-warm-100 mb-6 tracking-tight leading-[1.15]">Dental visits in Bomikhal</h2>
           </div>
           <div class="reveal" style="transition-delay: 0.1s">
             <div class="space-y-5 text-slate-600 dark:text-warm-300 leading-[1.75] text-[15px] mb-8">
               {doctor.bio.map((paragraph) => <p>{paragraph}</p>)}
             </div>
           </div>
-          <div class="flex flex-wrap gap-4 text-teal-700 dark:text-teal-400 underline">
-            <a href="/contact/">Request a visit</a>
-            <a href="https://www.youtube.com/watch?v=rit9keG8vV0">Watch Dr. Dash’s Kanak News interview</a>
+          <div class="space-y-3">
+            <p class="text-sm text-slate-700 dark:text-warm-200">₹{clinicInfo.fee} general dental check-up · {clinicInfo.days} · Bomikhal</p>
+            <VisitActions />
+            <a class="inline-block py-3 text-teal-700 dark:text-teal-400 underline" href="/contact/">Clinic hours, directions and entrance</a>
           </div>
         </div>
       </div>
+
+      <section aria-labelledby="media-interviews" class="max-w-3xl mx-auto mb-16 border border-slate-200 dark:border-warm-600 rounded-2xl p-6 sm:p-8">
+        <h2 id="media-interviews" class="font-heading font-semibold text-2xl text-slate-900 dark:text-warm-100">Dr. Arpita Dash in the media</h2>
+        <p class="mt-3 text-slate-600 dark:text-warm-300">Dr. Dash has appeared in Odia dental health interviews. You can find her talks on tooth pain, children's dental care and daily oral hygiene on Swasthya Plus. Kanak News also interviewed her about her journey in dentistry.</p>
+        <ul class="mt-4 space-y-3 text-teal-700 dark:text-teal-300 underline underline-offset-4">
+          <li><a href={doctor.expertProfile}>Dr. Arpita Dash’s expert profile on Swasthya Plus</a></li>
+          <li><a href={doctor.interviewUrl}>Watch the Kanak News interview</a></li>
+          <li><a href="/videos/">Browse dental health videos</a></li>
+        </ul>
+      </section>
 
       <div class="text-center mb-14 reveal">
         <h2 class="font-heading text-3xl sm:text-[36px] font-semibold text-slate-900 dark:text-warm-100 mb-4 tracking-tight leading-[1.1]">Care at the clinic</h2>

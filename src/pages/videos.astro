@@ -3,23 +3,29 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import { youtubeVideos } from '@/lib/data';
+import { youtubeVideos, doctor } from '@/lib/data';
 import { SITE_URL } from '@/lib/site';
 import { jsonLd } from '@/lib/json-ld';
 
-const videoSchema = youtubeVideos.map((v) => ({
+const videoSchema = youtubeVideos.filter((v) => v.uploadDate).map((v) => ({
   '@type': 'VideoObject',
   name: v.title,
   description: v.description,
   thumbnailUrl: `https://img.youtube.com/vi/${v.id}/hqdefault.jpg`,
   embedUrl: `https://www.youtube.com/embed/${v.id}`,
-  ...(v.id === 'rit9keG8vV0' && { uploadDate: '2022-11-01' }),
+  url: `https://www.youtube.com/watch?v=${v.id}`,
+  uploadDate: v.uploadDate,
+  duration: v.duration,
+  inLanguage: 'or',
+  publisher: { '@type': 'Organization', name: v.channel },
+  about: { '@id': `${SITE_URL}/#person` },
+  sameAs: v.sourceUrl,
 }));
 ---
 
 <BaseLayout
   title="Video Gallery | Dr. Arpita Dash | Yourdentist Dental Clinic"
-  description="Watch Dr. Arpita Dash's expert dental health talks and TV appearances on Swasthya Plus Odia, Swasthya Sambad, and Kanak News. 20+ educational videos on tooth pain, root canal, oral hygiene, and more."
+  description="Watch Dr. Arpita Dash's expert dental health talks and TV appearances on Swasthya Plus Odia, Swasthya Sambad, and Kanak News. 20 educational videos on tooth pain, root canal, oral hygiene, and more."
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={jsonLd({
@@ -83,12 +89,17 @@ const videoSchema = youtubeVideos.map((v) => ({
                 </div>
                 <h3 class="font-heading font-semibold text-slate-900 dark:text-warm-100 text-[15px] leading-snug mb-2 line-clamp-2">{video.title}</h3>
                 <p class="text-slate-500 dark:text-warm-400 text-[13px] leading-relaxed line-clamp-3">{video.description}</p>
+                <a href={`https://www.youtube.com/watch?v=${video.id}`} aria-label={`Watch ${video.title} on YouTube`} class="inline-block mt-2 py-2 text-sm font-medium text-teal-700 dark:text-teal-300 underline underline-offset-4">Watch on YouTube</a>
+                {video.sourceUrl && <a href={video.sourceUrl} class="block py-2 text-sm text-teal-700 dark:text-teal-300 underline underline-offset-4">Original publisher page</a>}
               </div>
             </div>
           </div>
         ))}
       </div>
 
+      <div class="mt-10 text-center text-teal-700 dark:text-teal-300 underline underline-offset-4">
+        <a href={doctor.expertProfile}>View Dr. Arpita Dash’s Swasthya Plus profile</a>
+      </div>
       <div class="mt-16 text-center reveal">
         <div class="inline-flex flex-col sm:flex-row items-center gap-4 bg-teal-50/40 dark:bg-teal-900/20 rounded-2xl p-6 sm:p-8 border border-teal-100/60 dark:border-teal-800/60">
           <div class="text-left">

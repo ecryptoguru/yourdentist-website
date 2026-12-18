@@ -1,0 +1,73 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import { Image } from 'astro:assets';
+import entrance from '@/assets/yourdentist-bomikhal-entrance.jpeg';
+import { clinicInfo, doctor } from '@/lib/data';
+---
+
+<BaseLayout
+  title="ବମିଖାଲ, ଭୁବନେଶ୍ୱରରେ ଦାନ୍ତ ଡାକ୍ତର – Yourdentist"
+  description={`ବମିଖାଲରେ ଡା. ଅର୍ପିତା ଦାଶଙ୍କ କ୍ଲିନିକ୍। ସାଧାରଣ ଦାନ୍ତ ପରୀକ୍ଷା ₹${clinicInfo.fee}। ଠିକଣା, ଖୋଲିବା ସମୟ ଓ ଯୋଗାଯୋଗ।`}
+>
+  <Header />
+  <main lang="or" class="flex-1 pt-36 text-slate-700 dark:text-warm-200">
+    <section class="max-w-4xl mx-auto px-5 py-10">
+      <a href="/contact/" lang="en-IN" class="inline-block py-3 text-teal-700 dark:text-teal-300 underline">Read in English</a>
+      <h1 class="mt-3 text-3xl sm:text-4xl leading-relaxed font-semibold text-slate-900 dark:text-warm-100">
+        ବମିଖାଲରେ ଦାନ୍ତ ଚିକିତ୍ସା
+      </h1>
+      <p class="speakable-summary mt-4 text-lg leading-relaxed">
+        <span lang="en-IN">{clinicInfo.name}</span> ରେ ଡା. ଅର୍ପିତା ଦାଶ ରୋଗୀମାନଙ୍କୁ ଦେଖନ୍ତି।
+        କ୍ଲିନିକ୍ ବମିଖାଲ, ଇଷ୍ଟ କେନାଲ ରୋଡରେ ଶିବାନୀ ଏନକ୍ଲେଭ୍ ପାଖରେ ଅଛି।
+      </p>
+      <p class="mt-4 font-semibold text-xl">ସାଧାରଣ ଦାନ୍ତ ପରୀକ୍ଷା ଶୁଳ୍କ ₹{clinicInfo.fee}</p>
+      <p class="mt-2">ଅନ୍ୟ ପରୀକ୍ଷା ଓ ଚିକିତ୍ସାର ଖର୍ଚ୍ଚ ଆଗରୁ ପଚାରି ବୁଝନ୍ତୁ।</p>
+      <div class="mt-5 flex flex-wrap gap-3">
+        <a href={clinicInfo.phoneLink} class="rounded-xl bg-teal-700 hover:bg-teal-800 px-4 py-3 text-white font-semibold">ଫୋନ୍ କରନ୍ତୁ <bdi>{clinicInfo.phone}</bdi></a>
+        <a href={clinicInfo.whatsapp} class="rounded-xl border border-teal-700 dark:border-teal-400 text-teal-800 dark:text-teal-300 px-4 py-3 font-semibold">WhatsApp</a>
+        <a href={clinicInfo.directionsUrl} class="rounded-xl border border-teal-700 dark:border-teal-400 text-teal-800 dark:text-teal-300 px-4 py-3 font-semibold">ରାସ୍ତା ଦେଖନ୍ତୁ</a>
+      </div>
+      <p class="mt-3 leading-relaxed">ଖୋଲା ସମୟରେ ସିଧାସଳଖ ଆସିପାରିବେ। ଆଗରୁ ଫୋନ୍ କରିବା ଭଲ। WhatsApp ରେ ଅନୁରୋଧ ପଠାଇଲେ କ୍ଲିନିକ୍ ପକ୍ଷରୁ ସମୟ ନିଶ୍ଚିତ କରାଯିବ।</p>
+
+      <div class="mt-9 grid gap-7 md:grid-cols-[1fr_16rem] items-start">
+        <div class="space-y-5">
+          <section aria-labelledby="opening-odia">
+            <h2 id="opening-odia" class="font-semibold text-2xl text-slate-900 dark:text-warm-100">କ୍ଲିନିକ୍ ଖୋଲିବା ସମୟ</h2>
+            <p class="mt-3">ମଙ୍ଗଳବାରରୁ ରବିବାର</p>
+            <p lang="en-IN">{clinicInfo.hours}</p>
+            <p class="mt-1 font-semibold">ସୋମବାର ବନ୍ଦ।</p>
+          </section>
+          <section aria-labelledby="location-odia">
+            <h2 id="location-odia" class="font-semibold text-2xl text-slate-900 dark:text-warm-100">ଠିକଣା ଓ ଯାତାୟାତ</h2>
+            <p class="mt-3" lang="en-IN">{clinicInfo.address}</p>
+            <p class="mt-3">ଶିବାନୀ ଏନକ୍ଲେଭ୍ ପାଖରେ ଲାଲ୍ Yourdentist ବୋର୍ଡ ଅଛି। ସିଢ଼ି ଦେଇ କ୍ଲିନିକ୍‌କୁ ଯିବାକୁ ହେବ। ହ୍ୱିଲ୍‌ଚେୟାର ପାଇଁ ପ୍ରବେଶ ସୁବିଧା ନାହିଁ।</p>
+            <p class="mt-3">କ୍ଲିନିକ୍ ପାଖରେ ଓ ରାସ୍ତା କଡ଼ରେ ମାଗଣା ପାର୍କିଂ ସୁବିଧା ଅଛି। ନଗଦ ଓ UPI ମାଧ୍ୟମରେ ଦେୟ ଦେଇପାରିବେ।</p>
+            <p class="mt-3">ପୁରୁଣା ସହିଦନଗର ଠିକଣା ବଦଳିଛି। ବମିଖାଲ କ୍ଲିନିକ୍‌କୁ ଆସନ୍ତୁ।</p>
+          </section>
+        </div>
+        <Image src={entrance} width={408} alt="ବମିଖାଲରେ Yourdentist କ୍ଲିନିକ୍‌ର ପ୍ରବେଶ ଦ୍ୱାର" loading="lazy" class="w-full max-w-xs mx-auto rounded-xl" />
+      </div>
+
+      <section aria-labelledby="services-odia" class="mt-10 border-t border-slate-200 dark:border-warm-600 pt-7">
+        <h2 id="services-odia" class="font-semibold text-2xl text-slate-900 dark:text-warm-100">ଚିକିତ୍ସା ବିଷୟରେ ଜାଣନ୍ତୁ</h2>
+        <ul class="mt-3 space-y-3 text-teal-800 dark:text-teal-300 underline underline-offset-4">
+          <li><a href="/services/root-canal-treatment/">ରୁଟ୍ କେନାଲ ଚିକିତ୍ସା <span lang="en-IN">(Root canal)</span></a></li>
+          <li><a href="/services/orthodontic-treatment/">ଦାନ୍ତ ସିଧା କରିବା ପାଇଁ ବ୍ରେସ୍ <span lang="en-IN">(Braces and aligners)</span></a></li>
+          <li><a href="/services/dental-implants/">ଡେଣ୍ଟାଲ ଇମ୍ପ୍ଲାଣ୍ଟ <span lang="en-IN">(Dental implants)</span></a></li>
+        </ul>
+        <p class="mt-4">ଚିକିତ୍ସା ପଦ୍ଧତି ଓ ଖର୍ଚ୍ଚ ଦାନ୍ତ ପରୀକ୍ଷା ପରେ ଜାଣିପାରିବେ।</p>
+      </section>
+      <section aria-labelledby="videos-odia" class="mt-9">
+        <h2 id="videos-odia" class="font-semibold text-2xl text-slate-900 dark:text-warm-100">ଡା. ଅର୍ପିତା ଦାଶଙ୍କ ଓଡ଼ିଆ ଭିଡିଓ</h2>
+        <ul class="mt-3 space-y-3 text-teal-800 dark:text-teal-300 underline underline-offset-4">
+          <li><a href="https://www.swasthya.plus/video/hbt4cvvot6g">ଦାନ୍ତ ବିନ୍ଧା ବିଷୟରେ</a></li>
+          <li><a href="https://www.swasthya.plus/video/3xkxwey0rya">ଛୋଟ ପିଲାଙ୍କ ଦାନ୍ତର ଯତ୍ନ</a></li>
+          <li><a href={doctor.expertProfile}>ସ୍ୱାସ୍ଥ୍ୟ ପ୍ଲସ୍‌ରେ ଡା. ଦାଶଙ୍କ ଭିଡିଓଗୁଡ଼ିକ</a></li>
+        </ul>
+      </section>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

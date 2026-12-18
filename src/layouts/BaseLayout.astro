@@ -34,6 +34,9 @@ const {
 } = Astro.props;
 
 const canonicalUrl = canonical || new URL(Astro.url.pathname, SITE_URL).href;
+const odiaContact = Astro.url.pathname === '/or/contact/';
+const language = odiaContact ? 'or-IN' : 'en-IN';
+const hasContactTranslation = odiaContact || Astro.url.pathname === '/contact/';
 
 const dentistSchema = {
   '@context': 'https://schema.org',
@@ -74,6 +77,13 @@ const personSchema = {
   '@id': `${SITE_URL}/#person`, name: doctor.name, jobTitle: doctor.title,
   worksFor: { '@id': dentistSchema['@id'] },
   image: SITE_URL + doctor.image, url: `${SITE_URL}/about/`,
+  sameAs: [doctor.expertProfile],
+  subjectOf: {
+    '@type': 'CreativeWork',
+    name: 'Journey Of A Dental Entrepreneur | Dr. Arpita Dash',
+    url: doctor.interviewUrl,
+    publisher: { '@type': 'Organization', name: 'Kanak News' },
+  },
 };
 
 const faqSchema = {
@@ -93,6 +103,7 @@ const webPageSchema = {
   publisher: { '@id': dentistSchema['@id'] },
   name: title,
   description: description,
+  inLanguage: language,
   url: canonicalUrl,
   isPartOf: { '@type': 'WebSite', name: clinicInfo.name, url: SITE_URL },
   ...(lastReviewed && { lastReviewed }),
@@ -104,7 +115,7 @@ const webPageSchema = {
 ---
 
 <!doctype html>
-<html lang="en-IN" class="no-js h-full antialiased">
+<html lang={language} class="no-js h-full antialiased">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -121,11 +132,17 @@ const webPageSchema = {
     <meta name="geo.position" content="20.2858073;85.8612643" />
     <meta name="ICBM" content="20.2858073, 85.8612643" />
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="alternate" hreflang="en-IN" href={canonicalUrl} />
+    {hasContactTranslation ? (
+      <>
+        <link rel="alternate" hreflang="en-IN" href={`${SITE_URL}/contact/`} />
+        <link rel="alternate" hreflang="or-IN" href={`${SITE_URL}/or/contact/`} />
+      </>
+    ) : <link rel="alternate" hreflang="en-IN" href={canonicalUrl} /> }
+    {Astro.url.pathname === '/' && <meta name="msvalidate.01" content="D72B32760A7784ACB81D4B3F1A5FE2E9" />}
 
     <!-- Open Graph -->
     <meta property="og:type" content={type} />
-    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale" content={odiaContact ? "or_IN" : "en_IN"} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:site_name" content={clinicInfo.name} />
     <meta property="og:title" content={title} />
@@ -176,6 +193,7 @@ const webPageSchema = {
   </head>
   <body class="min-h-full flex flex-col font-sans pb-24 md:pb-0">
     <a
+      lang="en-IN"
       href="#main-content"
       class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-60 focus:bg-teal-700 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium"
     >

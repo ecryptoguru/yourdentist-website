@@ -1086,3 +1086,17 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Odia text uses the local Noto font, including on devices without an Indic font. */
+@font-face {
+  font-family: "Noto Sans Oriya";
+  src: url("/fonts/NotoSansOriya-400-600.woff2") format("woff2");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0951-0952, U+0964-0965, U+0B01-0B77, U+1CDA, U+1CF2, U+200C-200D, U+20B9, U+25CC;
+}
+
+[lang="or"], [lang="or-IN"] {
+  font-family: "Noto Sans Oriya", var(--font-sans), sans-serif;
+}

@@ -74,6 +74,10 @@ it.skipIf(!existsSync('dist/index.html'))('publishes the walk-in policy in visib
       .map(script => JSON.parse(script.textContent!)).find(schema => schema['@type'] === 'FAQPage');
     expect(doc.querySelector('#faq')?.textContent).toContain(clinicInfo.visitPolicy);
     expect(JSON.stringify(faq.mainEntity)).toContain(clinicInfo.visitPolicy);
+    for (const answer of [clinicInfo.access, clinicInfo.payments]) {
+      expect(doc.querySelector('#faq')?.textContent).toContain(answer);
+      expect(JSON.stringify(faq.mainEntity)).toContain(answer);
+    }
   }
 });
 
@@ -81,7 +85,7 @@ it.skipIf(!existsSync('dist/index.html'))('shows the entrance and current visit 
   const doc = new DOMParser().parseFromString(readFileSync('dist/contact/index.html', 'utf8'), 'text/html');
   const entrance = doc.querySelector('#entrance');
   expect(entrance?.querySelector('img')?.alt).toContain('Bomikhal');
-  for (const detail of ['8:30 PM', 'no wheelchair-accessible entrance', 'Parking is available', 'UPI', 'do not offer home visits']) {
+  for (const detail of ['8:30 PM', 'no wheelchair-accessible entrance', 'Free on-site parking and free street parking are available', 'We accept cash and UPI.', 'do not offer home visits']) {
     expect(entrance?.textContent).toContain(detail);
   }
 });

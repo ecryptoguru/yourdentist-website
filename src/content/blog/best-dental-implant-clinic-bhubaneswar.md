@@ -4,7 +4,7 @@ excerpt: "Plan a visit to Dr. Arpita Dash in Bomikhal and find out what to ask b
 category: "Dental Implants"
 date: 2025-10-04
 readTime: "5 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Dental implants are one of the most significant investments you can make in your oral health. Choosing the right clinic for implant treatment is critical. A poorly placed implant can fail, cause infection, or require expensive correction. The best dental implant clinic in Bhubaneswar combines experience, technology, and transparent pricing.
@@ -55,7 +55,7 @@ YourDentist is equipped with:
 
 ### Paying for implants
 
-You can pay by cash or online, including UPI. Ask which visits and components the estimate covers.
+You can pay by cash or UPI. Ask which visits and components the estimate covers.
 
 ### Central location
 
@@ -109,7 +109,7 @@ An experienced dentist like Dr. Dash can handle complex cases, manage complicati
 | Sterilisation | Prevents infection | Autoclave and disposable protocols |
 | Aftercare | Long-term monitoring | 6-monthly checkups included |
 | Transparent pricing | No hidden costs | Written estimates before treatment |
-| Payment methods | Plan how to pay | Cash and online payments, including UPI |
+| Payment methods | Plan how to pay | Cash and UPI |
 
 Evaluating these factors helps you choose the right implant clinic with confidence.
 

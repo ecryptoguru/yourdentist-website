@@ -4,7 +4,7 @@ excerpt: "Plan a visit to Dr. Arpita Dash in Bomikhal and find out what to ask b
 category: "Local Guide"
 date: 2026-09-06
 readTime: "7 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Patia is one of Bhubaneswar's fastest-growing residential and commercial areas. With IT parks, educational institutions, and modern housing complexes, the area has a young, educated population that values quality healthcare. If you live or work in Patia and need dental care, YourDentist Dental Clinic in Bomikhal is a nearby option with advanced technology and specialist care.
@@ -82,7 +82,7 @@ Ask for an estimate and confirm payment options before treatment.
 - Transparent pricing
 - Evening and Sunday appointments
 - Full range of services under one roof
-- Cash and online payments, including UPI
+- Cash and UPI
 - Emergency dental care during clinic hours
 
 ## What makes YourDentist different from other clinics
@@ -148,7 +148,7 @@ Yes, we offer metal, ceramic, and clear aligner options.
 Yes, we handle dental emergencies during clinic hours. Call [the clinic](/contact/) before visiting.
 
 ### Is parking available at the clinic?
-Yes, parking is available on E Canal Road near the clinic.
+Yes. Free on-site parking and free street parking are available.
 
 ### Can I book an appointment online?
 Yes, you can book through WhatsApp or by calling [the clinic](/contact/). Wait for a confirmed time before travelling.

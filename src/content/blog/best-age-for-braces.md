@@ -4,7 +4,7 @@ excerpt: "What is the best age for braces? Learn when children should first see 
 category: "Orthodontics"
 date: 2025-09-23
 readTime: "7 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Parents often wonder when the right time is to start thinking about braces for their children. The answer depends on the child's dental development, bite problems, and habits. While braces are commonly associated with teenagers, early evaluation can make treatment easier and faster. The American Association of Orthodontists and the Indian Dental Association both recommend a first orthodontic evaluation by age 7.
@@ -112,7 +112,7 @@ The cost depends on case complexity and treatment duration.
 - Full range of braces and aligner options.
 - Experienced care from Dr. Arpita Dash.
 - Flexible evening and Sunday appointments.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 
 ## What to expect at the first orthodontic consultation
 

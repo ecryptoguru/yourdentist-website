@@ -81,7 +81,7 @@ Full mouth implants are recommended for patients who:
 
 We understand full mouth implants are a significant investment. YourDentist offers:
 
-We accept cash and online payments, including UPI. Ask which costs are due at each visit before starting treatment.
+We accept cash and UPI. Ask which costs are due at each visit before starting treatment.
 
 ## Benefits of full mouth implants
 
@@ -135,7 +135,7 @@ Full mouth implants provide the best combination of function, comfort, and longe
 - Multiple full mouth options to suit different budgets.
 - Same-day temporary teeth in most cases.
 - Transparent pricing with written estimates.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 - Central Bomikhal location.
 
 ## Related dental services at YourDentist

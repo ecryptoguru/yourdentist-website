@@ -11,7 +11,7 @@ readTime: "1 min read"
 
 Enter Plot 190/2972, E Canal Road, Bomikhal in your navigation app. Check the landmark before you leave. If an older listing takes you to Saheed Nagar, use Get directions to Bomikhal above instead.
 
-[See the entrance photo](/contact/#entrance) before you travel. Look for the red sign with a white tooth beside Shibani Enclave. Parking is available. The steps to the glass door do not have wheelchair access.
+[See the entrance photo](/contact/#entrance) before you travel. Look for the red sign with a white tooth beside Shibani Enclave. Free on-site parking and free street parking are available. The steps to the glass door do not have wheelchair access.
 
 ## Before you leave
 

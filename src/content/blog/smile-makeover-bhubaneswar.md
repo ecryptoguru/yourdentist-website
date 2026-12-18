@@ -4,7 +4,7 @@ excerpt: "A smile makeover combines veneers, whitening, crowns, and alignment to
 category: "Cosmetic Dentistry"
 date: 2026-08-04
 readTime: "6 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 A smile makeover is a comprehensive treatment that combines multiple cosmetic dental procedures to transform your smile. It is not a single treatment but a customised plan based on your facial features, tooth condition, and personal goals.
@@ -157,7 +157,7 @@ A smile makeover provides a coordinated, comprehensive approach that ensures all
 - Full range of cosmetic treatments under one roof.
 - Natural-looking results that match your face.
 - Transparent pricing with written estimates.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 - Before and after documentation.
 
 ## Related dental services at YourDentist

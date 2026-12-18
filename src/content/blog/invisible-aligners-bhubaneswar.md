@@ -4,7 +4,7 @@ excerpt: "Looking for invisible aligners in Bhubaneswar? YourDentist offers clea
 category: "Orthodontics"
 date: 2026-04-20
 readTime: "7 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Invisible aligners have changed orthodontic treatment. They offer a way to straighten teeth without the metal brackets and wires of traditional braces. For adults and image-conscious teenagers in Bhubaneswar, clear aligners are a popular choice. The global clear aligner market has grown rapidly, and India is seeing increasing adoption as patients seek discreet orthodontic options.
@@ -154,13 +154,13 @@ Clear aligners are the preferred orthodontic option for working professionals in
 - Digital scans and treatment planning.
 - Custom aligners for each patient.
 - Experienced orthodontic care.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 - Evening and Sunday appointments.
 - Convenient Bomikhal location.
 
 ## Cost and payment options
 
-We accept cash and online payments, including UPI. Ask which costs are due at each visit before starting treatment.
+We accept cash and UPI. Ask which costs are due at each visit before starting treatment.
 
 A detailed estimate is provided after the initial consultation.
 

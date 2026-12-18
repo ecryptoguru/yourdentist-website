@@ -149,7 +149,7 @@ Dr. Dash discusses all options and helps you choose the most appropriate treatme
 - Digital X-rays and CBCT imaging for accurate diagnosis.
 - Laser-assisted disinfection for retreatment.
 - Clear explanation of all options including extraction and implants.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 
 ## When to seek help for suspected root canal failure
 

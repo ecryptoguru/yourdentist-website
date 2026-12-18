@@ -140,7 +140,7 @@ Following the diet progression carefully ensures proper healing and implant inte
 - Experienced implant surgeon.
 - Same-day temporary teeth in most cases.
 - Transparent pricing with written estimates.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 - Central Bomikhal location.
 
 ## Related dental services at YourDentist

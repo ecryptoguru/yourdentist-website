@@ -168,7 +168,7 @@ Being prepared helps you get the most out of your consultation and make informed
 - Experienced implant surgeon, Dr. Arpita Dash.
 - More comfortable surgery with modern anesthesia.
 - High-quality implant systems.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 - Comprehensive aftercare and follow-up.
 
 ## Related dental services at YourDentist

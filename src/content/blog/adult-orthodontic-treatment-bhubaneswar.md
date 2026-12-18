@@ -4,7 +4,7 @@ excerpt: "Think braces are only for kids? Adults can get straighter teeth too. L
 category: "Orthodontics"
 date: 2025-09-01
 readTime: "8 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Many adults believe they are too old for braces. That is not true. Orthodontic treatment works at any age. Whether you are 25 or 55, you can improve your smile, bite, and oral health with braces or clear aligners. In fact, adult orthodontics is one of the fastest-growing segments in dentistry, with more adults than ever seeking treatment. The American Association of Orthodontists reports that one in five orthodontic patients is an adult.
@@ -141,7 +141,7 @@ Adult orthodontic treatment improves both oral health and appearance.
 - Discreet options like ceramic braces and clear aligners.
 - Evening and Sunday appointments for working professionals.
 - Experienced care from Dr. Arpita Dash.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 - Comprehensive oral health assessment before treatment.
 
 ## Related dental services at YourDentist

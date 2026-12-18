@@ -4,7 +4,7 @@ excerpt: "Compare what is included in an estimate for single tooth implant and w
 category: "Dental Implants"
 date: 2026-07-31
 readTime: "5 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 In Bhubaneswar, many patients delay replacing a single missing tooth, thinking it is not urgent. However, even one missing tooth can cause neighbouring teeth to shift, alter your bite, and lead to bone loss in the jaw. Replacing it promptly with an implant prevents these complications and preserves your oral health.
@@ -89,7 +89,7 @@ Proper care ensures your implant lasts for decades. Implants require the same or
 
 ## Payment options at YourDentist
 
-We accept cash and online payments, including UPI. Ask which costs are due at each visit before starting treatment.
+We accept cash and UPI. Ask which costs are due at each visit before starting treatment.
 
 ## Why choose YourDentist for single tooth implants in Bhubaneswar
 

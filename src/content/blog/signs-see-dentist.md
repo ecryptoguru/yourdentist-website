@@ -4,7 +4,7 @@ excerpt: "Severe tooth pain, sensitivity, and gum swelling may mean you need a r
 category: "Root Canal"
 date: 2026-07-28
 readTime: "6 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Root canal treatment is one of the most feared dental procedures, but the symptoms that lead to it are far worse than the treatment itself. If you recognise the warning signs early, you can save your tooth and avoid severe infection.
@@ -102,7 +102,7 @@ A root canal done early is usually simpler, more comfortable, and more successfu
 - Digital X-rays for accurate diagnosis.
 - More comfortable anesthesia techniques.
 - Central Bomikhal location for patients across Bhubaneswar.
-- Cash and online payments, including UPI.
+- Cash and UPI.
 
 ## Related dental services at YourDentist
 

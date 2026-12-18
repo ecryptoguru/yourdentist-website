@@ -4,7 +4,7 @@ excerpt: "Compare what is included in an estimate for laser dentistry and what t
 category: "Laser Dentistry"
 date: 2026-05-04
 readTime: "6 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Laser dentistry has made many dental procedures faster, less painful, and more precise. Patients in Bhubaneswar often ask about the cost of laser dental treatments. Prices vary based on the procedure, complexity, and number of teeth treated. The global laser dentistry market is growing at over 12% annually, reflecting increasing patient demand for more comfortable dental care.
@@ -88,7 +88,7 @@ For many patients, the reduced pain, faster healing, and fewer visits make laser
 
 ## Payment options at YourDentist
 
-We accept cash and online payments, including UPI. Ask which costs are due at each visit before starting treatment.
+We accept cash and UPI. Ask which costs are due at each visit before starting treatment.
 
 ## Laser dentistry cost-saving tips
 

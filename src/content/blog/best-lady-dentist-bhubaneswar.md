@@ -4,7 +4,7 @@ excerpt: "Plan a visit to Dr. Arpita Dash in Bomikhal and find out what to ask b
 category: "Local Guide"
 date: 2025-10-15
 readTime: "5 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Many patients, especially women and children, feel more comfortable with a female dentist. A lady dentist can create a relaxed environment for patients who may feel anxious or prefer a woman's perspective on their care. In Bhubaneswar, Dr. Arpita Dash at YourDentist Dental Clinic has become a trusted name for patients looking for an experienced female dentist.
@@ -136,4 +136,4 @@ Ask Dr. Dash whether a laser is appropriate for the procedure and what alternati
 Yes, YourDentist offers evening appointments from 5:00 PM to 8:30 PM, Tuesday to Sunday, for working professionals and students.
 
 ### What payment methods are accepted?
-Yourdentist accepts cash and online payments, including UPI.
+Yourdentist accepts cash and UPI.

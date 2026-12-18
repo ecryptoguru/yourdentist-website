@@ -4,7 +4,7 @@ excerpt: "Compare what is included in an estimate for cosmetic dentistry and wha
 category: "Cosmetic Dentistry"
 date: 2025-11-24
 readTime: "6 min read"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-18
 ---
 
 Cosmetic dentistry covers treatments that improve the appearance of your smile. Costs vary widely depending on the procedure, materials, and number of teeth treated. In Bhubaneswar, cosmetic dentistry is more affordable than in metro cities while maintaining high quality. The global cosmetic dentistry market is growing at 8% annually, and India is seeing increasing demand driven by social media awareness and rising disposable incomes.
@@ -59,7 +59,7 @@ For a full transformation, consider:
 
 ## Payment options at YourDentist
 
-We accept cash and online payments, including UPI. Ask which costs are due at each visit before starting treatment.
+We accept cash and UPI. Ask which costs are due at each visit before starting treatment.
 
 ## Why cosmetic dentistry is worth the cost
 

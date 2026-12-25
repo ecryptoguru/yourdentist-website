@@ -29,3 +29,5 @@ Our smile designing process uses digital technology to analyze your facial propo
 ## Veneers and Composite Bonding
 
 Dental veneers are ultra-thin shells bonded to the front of teeth to correct discoloration, chips, gaps, and minor misalignment. Composite bonding uses tooth-colored resin to repair chips and reshape teeth in a single visit. Both procedures deliver dramatic aesthetic improvements.
+
+[Questions about gum contouring and your smile](/blog/gum-contouring-gummy-smile/).

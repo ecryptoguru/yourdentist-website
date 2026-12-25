@@ -4,7 +4,7 @@ excerpt: "Looking for a modern dental clinic in Bhubaneswar? YourDentist uses la
 category: "Local Guide"
 date: 2025-12-09
 readTime: "7 min read"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 ---
 
 Dental technology has changed dramatically in the last 20 years. Treatments that once required multiple visits, long recovery times, and significant discomfort are now faster, safer, and more precise. Modern equipment is one of the main reasons patients in Bhubaneswar choose one clinic over another.
@@ -32,7 +32,7 @@ At YourDentist, we use digital X-rays for routine checkups, root canal diagnosis
 
 ## Rotary endodontics for root canals
 
-Rotary endodontic instruments are flexible, motor-driven files that clean root canals more efficiently than traditional hand files. They reduce the time needed for root canal treatment and cause less pressure on the tooth. This makes single-sitting root canals possible for most patients.
+Rotary instruments help clean and shape canals inside the tooth. Ask how many treatment visits you should plan for.
 
 ## Laser dentistry systems
 

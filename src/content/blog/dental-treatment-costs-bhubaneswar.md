@@ -1,21 +1,21 @@
 ---
 title: "Dental treatment costs in Bhubaneswar"
-excerpt: "What to ask about a dental check-up, treatment fees and follow-up costs."
+excerpt: "A general dental check-up at Yourdentist in Bomikhal costs ₹200. Compare separate charges for investigations, treatment and follow-up visits."
 category: "Local Guide"
 date: 2026-01-25
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-26
 readTime: "2 min read"
 ---
 
 ## Start with the consultation
 
-Check the [general check-up fee](/#hero) and ask which additional investigations may be needed. A general check-up is separate from the treatment estimate.
+At Yourdentist Dental Clinic in Bomikhal, ₹200 covers a general check-up. Ask Dr. Arpita Dash what further assessment is needed and confirm any separate charges before proceeding. [Check opening hours and directions](/contact/).
 
 ## Compare the same items
 
-- For a [root canal](/services/root-canal-treatment/), ask whether the filling or crown is separate.
-- For [braces](/services/orthodontic-treatment/), ask whether the plan includes reviews, repairs and retainers.
-- For [implants](/services/dental-implants/), check imaging, surgery, the connector and the final crown.
+- For a [root canal](/services/root-canal-treatment/), [check whether the estimate includes the final restoration](/blog/root-canal-cost-bhubaneswar/).
+- For [braces](/services/orthodontic-treatment/), [compare adjustment, repair and retainer charges](/blog/braces-cost-bhubaneswar/).
+- For [implants](/services/dental-implants/), [check the cost of placement, connector and crown](/blog/dental-implants-cost-bhubaneswar/).
 
 Ask which costs are expected now and which depend on a later assessment.
 

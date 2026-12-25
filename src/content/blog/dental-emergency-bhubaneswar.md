@@ -4,7 +4,7 @@ excerpt: "Know what qualifies as a dental emergency and where to get urgent care
 category: "General Dental Health"
 date: 2025-12-23
 readTime: "8 min read"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 ---
 
 **For heavy bleeding that will not stop or severe swelling affecting breathing, seek emergency hospital care immediately.** Do not wait for a clinic reply. [NHS emergency dental guidance](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/)
@@ -27,7 +27,7 @@ Intense, persistent pain that does not go away with painkillers is an emergency.
 
 ### Knocked-out tooth
 
-A tooth that has been completely knocked out due to trauma needs immediate treatment. The chances of saving the tooth are highest within 30 to 60 minutes.
+Seek emergency dental care immediately for a knocked-out tooth. A permanent tooth may be saved if treated promptly.
 
 ### Broken or chipped tooth
 
@@ -53,11 +53,12 @@ Loose or broken wires can poke the cheeks and gums, causing pain and injury.
 
 ### What to do for a knocked-out tooth
 
-1. Pick up the tooth by the crown, not the root.
+**Never put a baby tooth back in the socket.** For a permanent tooth, follow the [NHS knocked-out tooth guidance](https://www.nhs.uk/conditions/knocked-out-tooth/).
+
+1. Hold the tooth by the white part you normally see above the gum.
 2. Rinse gently with milk or saline if dirty. Do not scrub.
-3. Try to place the tooth back in the socket.
-4. If not possible, store it in milk, saliva, or a tooth preservation solution.
-5. Get to a dentist within 30 to 60 minutes.
+3. Only try to replace a permanent tooth if it slips back easily. If unsure, keep it in milk.
+4. Seek emergency dental care immediately.
 
 ### What to do for severe toothache
 
@@ -122,7 +123,7 @@ Call during opening hours to check availability for:
 
 | Emergency | Immediate action | Time sensitivity | What to avoid |
 | --- | --- | --- | --- |
-| Knocked-out tooth | Place in milk, see dentist | Within 30 to 60 minutes | Do not touch root |
+| Knocked-out tooth | Seek emergency dental care | Immediately | Never reinsert a baby tooth |
 | Severe toothache | Rinse, pain medication, cold compress | Same day | Do not apply aspirin to gum |
 | Broken tooth | Save pieces, rinse, cold compress | Same day | Do not delay if nerve exposed |
 | Lost crown | Keep crown, use temporary cement | Within 1 to 2 days | Do not use superglue |
@@ -179,13 +180,13 @@ Severe toothache, knocked-out tooth, broken tooth, dental abscess, and uncontrol
 Go to the hospital if you have difficulty breathing, severe swelling, high fever, or uncontrolled bleeding.
 
 ### How soon should I see a dentist for a knocked-out tooth?
-Within 30 to 60 minutes for the best chance of saving the tooth.
+Immediately. If the clinic is closed, seek an available emergency dentist without waiting for a reply.
 
 ### Does YourDentist offer same-day emergency appointments?
-Please call during opening hours to check availability.
+Call during opening hours to check availability. For directions and what to bring, read our guide to [urgent visits in Bomikhal](/blog/emergency-dental-care-bhubaneswar/).
 
 ### What should I do if my tooth is knocked out?
-Pick up the tooth by the crown (not the root), rinse gently with milk or saline, try to place it back in the socket, and get to a dentist within 30 to 60 minutes.
+Never reinsert a baby tooth. For a permanent tooth, hold the crown, keep the tooth moist in milk if you cannot replace it easily, and seek emergency dental care immediately.
 
 ### Can a broken tooth wait until tomorrow?
 If there is no severe pain or bleeding, a broken tooth may wait until the next day. However, sharp edges can cut your tongue and cheeks, so covering them with dental wax and seeing a dentist promptly is recommended.

@@ -1,6 +1,27 @@
 const events = ['call_click', 'whatsapp_click', 'appointment_request', 'directions_click'];
 const clinicDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Kolkata' });
 
+// The December 2024 site's numbered services used a different order.
+const legacyPages = new Map([
+  ['/service-1.html', '/services/root-canal-treatment/'],
+  ['/service-2.html', '/services/crown-and-bridge/'],
+  ['/service-3.html', '/services/dental-restoration/'],
+  ['/service-4.html', '/services/aesthetic-dentistry/'],
+  ['/service-5.html', '/blog/gum-disease-stages-treatment/'],
+  ['/service-6.html', '/services/teeth-whitening/'],
+  ['/service-7.html', '/services/dental-implants/'],
+  ['/service-8.html', '/services/laser-dentistry/'],
+  ['/service-9.html', '/services/teeth-extraction/'],
+  ['/service-10.html', '/blog/laser-gum-treatment-bhubaneswar/'],
+  ['/service-11.html', '/services/orthodontic-treatment/'],
+  ['/service-12.html', '/services/paediatric-dentistry/'],
+  ['/achievement_Section.html', '/achievements/'],
+  ['/certificate-gallery%20(1).html', '/certificates/'],
+  ['/video-gallery.html', '/videos/'],
+  ['/bookappointment.html', '/#appointment'],
+  ['/maps/dir/', '/contact/#entrance'],
+]);
+
 // One SQLite-backed Durable Object per deployment. Only daily counts persist.
 export class VisitCounts {
   constructor(state) {
@@ -24,6 +45,14 @@ export class VisitCounts {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (request.method === 'GET' || request.method === 'HEAD') {
+      const replacement = legacyPages.get(url.pathname);
+      if (replacement) {
+        const destination = new URL(replacement, 'https://www.yourdentistdentalclinic.com');
+        if (url.pathname !== '/maps/dir/') destination.search = url.search;
+        return Response.redirect(destination.href, 308);
+      }
+    }
     if (['yourdentistdentalclinic.com', 'www.yourdentistdentalclinic.com'].includes(url.hostname) &&
         url.origin !== 'https://www.yourdentistdentalclinic.com') {
       url.host = 'www.yourdentistdentalclinic.com';

@@ -29,3 +29,5 @@ Even with excellent brushing and flossing habits, plaque can harden into tartar 
 ## What to Expect During Your Visit
 
 At our Bhubaneswar dental clinic, a typical cleaning appointment takes 30-45 minutes. Dr. Arpita Dash performs a thorough oral examination, followed by ultrasonic scaling to remove tartar, polishing to remove surface stains, and fluoride application to strengthen enamel.
+
+[Mouth changes to mention at a dental visit](/blog/oral-cancer-screening-importance/).

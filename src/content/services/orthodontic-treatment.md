@@ -27,3 +27,5 @@ Ask about fitting, follow-up appointments, repairs and retainers. Check which it
 [Compare braces and aligner costs in Bhubaneswar](/blog/braces-cost-bhubaneswar/).
 
 Read the [NHS guide to braces](https://www.nhs.uk/tests-and-treatments/braces/).
+
+[Foods to avoid with braces](/blog/foods-to-avoid-with-braces/).

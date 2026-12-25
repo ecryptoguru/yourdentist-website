@@ -4,7 +4,7 @@ excerpt: "Root canal vs extraction: which is better for your tooth? Learn the pr
 category: "Root Canal"
 date: 2026-07-13
 readTime: "8 min read"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 ---
 
 If a tooth is badly damaged, ask whether it can be restored. Compare root canal treatment and the final restoration with removal and any plans for replacing the tooth.
@@ -117,7 +117,6 @@ We do not push unnecessary treatments. If the tooth can be saved, we explain why
 
 ## Why choose YourDentist for root canal treatment in Bhubaneswar
 
-- Single-sitting root canal treatment for most cases.
 - Laser-assisted disinfection for better outcomes.
 - Transparent cost estimates.
 - Consultation with Dr. Arpita Dash in Bomikhal.

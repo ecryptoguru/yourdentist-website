@@ -4,7 +4,7 @@ excerpt: "Worried about root canal pain? Modern root canal treatment is more com
 category: "Root Canal"
 date: 2026-04-23
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-26
 ---
 
 The most common question patients ask before a root canal is, "Will it hurt?" This fear keeps many people from getting the treatment they need. The truth is that modern root canal treatment is not painful. The pain comes from the infected tooth before the procedure. The treatment removes the source of that pain. Studies show that patients who undergo modern root canal treatment report pain levels of 2 to 3 out of 10, comparable to a routine filling.
@@ -111,7 +111,6 @@ Most patients are surprised at how comfortable the entire process is, especially
 
 ## Why choose YourDentist for more comfortable root canal
 
-- Single-sitting treatment for most cases.
 - Laser-assisted disinfection.
 - Rotary endodontics for smooth cleaning.
 - Modern anesthesia techniques.

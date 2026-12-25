@@ -39,3 +39,30 @@ it('only forwards allowed events, never raw request headers, queries or unknown 
   env.VISIT_LIMIT.limit.mockReturnValue({ success: false });
   expect((await post('call_click')).status).toBe(429);
 });
+
+it('restores archived service links and visit destinations on both hosts', async () => {
+  const services = [
+    'services/root-canal-treatment', 'services/crown-and-bridge', 'services/dental-restoration',
+    'services/aesthetic-dentistry', 'blog/gum-disease-stages-treatment', 'services/teeth-whitening',
+    'services/dental-implants', 'services/laser-dentistry', 'services/teeth-extraction',
+    'blog/laser-gum-treatment-bhubaneswar', 'services/orthodontic-treatment', 'services/paediatric-dentistry',
+  ];
+  const redirects = [
+    ...services.map((target, i) => [`service-${i + 1}.html`, target + '/']),
+    ['achievement_Section.html', 'achievements/'],
+    ['certificate-gallery%20(1).html', 'certificates/'],
+    ['video-gallery.html', 'videos/'],
+    ['bookappointment.html?source=old', '?source=old#appointment'],
+    ['maps/dir/?origin=private', 'contact/#entrance'],
+  ];
+  for (const [from, to] of redirects) {
+    for (const host of [root, 'https://yourdentistdentalclinic.com']) {
+      const res = await worker.fetch(new Request(host + '/' + from), {});
+      expect(res.status).toBe(308);
+      expect(res.headers.get('location')).toBe(root + '/' + to);
+    }
+  }
+  const fetch = vi.fn(() => new Response(null, { status: 404 }));
+  const res = await worker.fetch(new Request(root + '/service-13.html'), { ASSETS: { fetch } });
+  expect(res.status).toBe(404);
+});

@@ -4,7 +4,7 @@ excerpt: "YourDentist is a laser dental clinic in Bhubaneswar offering more comf
 category: "Local Guide"
 date: 2026-05-01
 readTime: "8 min read"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 ---
 
 YourDentist is one of the few dedicated laser dental clinics in Bhubaneswar. We use laser-assisted systems for root canals, gum treatment, and teeth whitening — procedures where lasers genuinely reduce pain and speed up healing. Many clinics in the city still rely only on traditional drills, hand files, and scalpels. This guide explains what laser dentistry changes about your care and when we recommend it over traditional treatment.
@@ -54,7 +54,7 @@ Here are the differences patients notice:
 
 ## more comfortable root canal treatment with laser
 
-Root canal treatment is one of the areas where laser dentistry makes the biggest difference. The laser helps disinfect the canal system after cleaning. This reduces the chance of infection returning and can reduce post-treatment soreness. Combined with rotary endodontics and modern anesthesia, most root canals at YourDentist are completed in a single sitting with minimal discomfort.
+Ask how a laser would be used during [root canal treatment](/services/root-canal-treatment/) and how many visits your dentist expects.
 
 ## Laser gum treatment for gum disease
 

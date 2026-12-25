@@ -1,17 +1,19 @@
 ---
-title: "Emergency Dental Care in Bhubaneswar — When to Call and What to Expect"
-excerpt: "Need emergency dental care in Bhubaneswar? YourDentist handles severe toothache, broken teeth, swelling, and injuries. Learn when to call and what to expect."
+title: "Urgent dental visits in Bomikhal, Bhubaneswar"
+excerpt: "Call +91 7064719630 to check same-day availability in Bomikhal. Tuesday–Sunday, 10 AM to 1:30 PM and 5 PM to 8:30 PM. Closed Mondays."
 category: "Local Guide"
 date: 2026-02-24
 readTime: "6 min read"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 ---
 
 **For heavy bleeding that will not stop or severe swelling affecting breathing, seek emergency hospital care immediately.** Do not wait for a clinic reply. [NHS emergency dental guidance](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/)
 
-Dental emergencies rarely happen at a convenient time. A severe toothache can start at night. A sports injury can break a tooth on Sunday. Swelling can spread quickly. When this happens in Bhubaneswar, you need to know where to go and what to do before you reach the clinic.
+## Before travelling to the clinic
 
-YourDentist Dental Clinic in Bomikhal provides emergency dental care during clinic hours. This guide explains what counts as a dental emergency, what to do immediately, and how we handle urgent cases.
+Call [+91 7064719630](tel:+917064719630) during clinic hours. Tell the team what happened and when it started. If available, bring your medication list and previous dental reports. [Check the entrance beside Shibani Enclave](/contact/#entrance).
+
+We cannot confirm a same-day appointment by an unanswered WhatsApp request. If you need urgent help when the clinic is closed, seek an available emergency dentist. See [which symptoms need urgent care](/blog/dental-emergency-bhubaneswar/).
 
 ## What is a dental emergency?
 
@@ -30,15 +32,15 @@ If you are unsure whether your problem is an emergency, call us. We can guide yo
 
 ## When to call emergency dental services
 
-Call YourDentist immediately if you have:
+For difficulty breathing or swallowing, or heavy bleeding that will not stop, seek hospital emergency care immediately. Do not wait for a callback.
+
+Seek urgent dental care for the following symptoms.
 
 - Pain that wakes you up at night
 - Swelling that is spreading
-- Difficulty swallowing or breathing
 - Fever with dental pain
 - A broken tooth with exposed nerve
 - A knocked-out permanent tooth
-- Bleeding after a dental procedure that will not stop
 
 These symptoms need quick treatment. Delaying care can lead to more serious infection, tooth loss, or hospitalisation.
 
@@ -50,7 +52,7 @@ Rinse your mouth with luke-water. Gently floss around the tooth to remove any tr
 
 ### Knocked-out tooth
 
-Handle the tooth by the crown, not the root. Rinse it gently with clean water if dirty, but do not scrub. Try to place it back in the socket and hold it with a clean cloth. If that is not possible, keep it in milk or saliva. Get to a dentist within 30 to 60 minutes for the best chance of saving it.
+Never put a baby tooth back in the socket. Hold a knocked-out permanent tooth by its crown. If it cannot be put back easily, keep it in milk and seek emergency dental care immediately. [NHS guidance on knocked-out teeth](https://www.nhs.uk/conditions/knocked-out-tooth/)
 
 ### Broken or chipped tooth
 
@@ -140,10 +142,10 @@ Not all emergencies can be prevented, but regular care reduces the risk:
 ## Frequently asked questions
 
 ### What should I do for a severe toothache at night?
-Rinse with warm salt water, floss gently, and take a pain reliever. Call us in the morning, or come to the clinic during emergency hours.
+Seek urgent dental care if severe pain prevents sleep. The Bomikhal clinic has no overnight session. For severe swelling affecting breathing or heavy bleeding that will not stop, seek hospital emergency care immediately.
 
 ### Can a knocked-out tooth be saved?
-Yes, if you reach a dentist within 30 to 60 minutes. Keep the tooth moist in milk or saliva and handle it only by the crown.
+A permanent tooth may be saved. Seek emergency dental care immediately and keep it in milk if it cannot be replaced easily. Never reinsert a baby tooth.
 
 ### Is swelling a dental emergency?
 Yes. Swelling often means infection and can spread. It needs prompt dental or medical attention.

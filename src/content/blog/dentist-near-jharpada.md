@@ -1,9 +1,9 @@
 ---
 title: "Dentist near Jharpada, Bhubaneswar"
-excerpt: "Coming from Jharpada (Jharapada)? Find Dr. Arpita Dash at Yourdentist in Bomikhal, with directions, check-up fees and Sunday opening hours."
+excerpt: "Travelling from Jharpada or Jharapada? Yourdentist in Bomikhal offers evening visits from 5 PM to 8:30 PM, Tuesday to Sunday. A general check-up costs ₹200."
 category: "Local Guide"
 date: 2026-12-15
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-25
 readTime: "2 min read"
 ---
 
@@ -11,7 +11,7 @@ If you are looking for a dentist near Jharpada (also written Jharapada), Dr. Arp
 
 ## Finding the clinic from Jharpada
 
-If you are near Ganesh Mandap Chowk or Jharpada High School, use **Get directions to Bomikhal** above and set your actual starting point. Check which route is available before travelling.
+Use the Ganesh Mandap Chowk route above if you are leaving from the junction. From elsewhere in Jharpada, select **Get directions to Bomikhal** and check your starting point before travelling.
 
 Ask your driver for Plot 190/2972, E Canal Road, beside Shibani Enclave, Bomikhal. Look for the red Yourdentist sign above the glass entrance. [View the entrance photograph and parking information](/contact/#entrance). There are steps at the entrance and free on-site and street parking are available.
 
@@ -24,7 +24,7 @@ You can call from Jharpada to check whether a morning or evening appointment is 
 - For a missing tooth, [ask about dental implants and alternatives](/services/dental-implants/) and an individual estimate.
 - Parents can ask about [children’s dental care](/services/paediatric-dentistry/) and plan a check-up during clinic hours.
 
-The general check-up fee covers the check-up. Confirm charges for any additional investigations and treatment before proceeding. The clinic accepts cash and UPI.
+Confirm charges for any additional investigations and treatment before proceeding. The clinic accepts cash and UPI.
 
 Read the [clinic address and hours in Odia](/or/contact/) if you prefer information in Odia.
 
@@ -35,6 +35,9 @@ The clinic is in Bomikhal, beside Shibani Enclave on E Canal Road. Patients trav
 
 ### How much does a general dental check-up cost near Jharpada?
 At Yourdentist in Bomikhal, a general dental check-up costs ₹200. Ask the clinic about costs for further investigations or treatment.
+
+### Can I visit after work from Jharpada?
+The Bomikhal clinic opens from 5 PM to 8:30 PM Tuesday through Sunday. Call +91 7064719630 before leaving Jharpada to check availability.
 
 ### Can I visit on a Sunday?
 Yes. Sunday hours are 10 AM to 1:30 PM and 5 PM to 8:30 PM. Monday is closed.

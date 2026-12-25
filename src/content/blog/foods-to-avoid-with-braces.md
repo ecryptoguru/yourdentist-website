@@ -4,10 +4,10 @@ excerpt: "What foods should you avoid with braces? Get a complete list of do's a
 category: "Orthodontics"
 date: 2026-03-03
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Getting braces means making some changes to your diet. Hard, sticky, and chewy foods can break brackets, bend wires, and slow down treatment. The good news is that you can still enjoy most foods with a little care. About 25% of braces patients experience a broken bracket during treatment, often due to eating the wrong foods.
+Getting braces means making some changes to your diet. Hard, sticky, and chewy foods can break brackets, bend wires, and slow down treatment. The good news is that you can still enjoy most foods with a little care.
 
 In Bhubaneswar, many braces patients struggle with dietary restrictions, especially when it comes to traditional Odia foods. Understanding what to avoid and how to modify your diet can prevent costly repairs and keep your treatment on track.
 
@@ -216,6 +216,8 @@ Understanding how to modify Indian foods makes braces treatment much easier.
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning during braces treatment
 - [Dental restoration](/services/dental-restoration/) — repair broken brackets or cavities
 - [Teeth whitening](/services/teeth-whitening/) — whiten teeth after braces
+
+Further reading · [NHS guide to braces and retainers](https://www.nhs.uk/tests-and-treatments/braces/)
 
 ## Frequently asked questions
 

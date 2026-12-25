@@ -4,7 +4,7 @@ excerpt: "Recovering from dental implant surgery? Learn the day-by-day timeline,
 category: "Dental Implants"
 date: 2026-01-07
 readTime: "9 min read"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-25
 ---
 
 Ask your dentist what to expect after implant surgery, when to return for review and whom to contact if you are worried about healing.
@@ -181,7 +181,7 @@ Understanding these factors helps you prepare for a smooth recovery and successf
 
 - Detailed written aftercare instructions.
 - Regular follow-up visits to monitor healing.
-- Experienced surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Emergency contact for complications.
 - Professional cleaning and maintenance for implants.
 - Central Bomikhal location.
@@ -192,6 +192,8 @@ Understanding these factors helps you prepare for a smooth recovery and successf
 - [Crown and bridge](/services/crown-and-bridge/) — implant crowns and bridges
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning and maintenance for implants
 - [Laser dentistry](/services/laser-dentistry/) — laser treatment for peri-implantitis
+
+Further reading · [FDA guide to dental implant benefits and risks](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know)
 
 ## Frequently asked questions
 
@@ -217,4 +219,4 @@ No. Smoking is the single biggest risk factor for implant failure. It reduces bl
 Avoid strenuous exercise for 48 hours after surgery. Light walking is fine after 24 hours. Resume normal exercise after 1 week, but avoid contact sports for 2 weeks. Heavy lifting can increase bleeding and swelling.
 
 ### What happens if my implant fails?
-Implant failure is rare (under 5%). If it occurs, Dr. Dash will remove the failed implant, allow the area to heal, and discuss options for re-placement, which may include bone grafting. We assess the cause to improve outcomes with the next attempt.
+Contact your dentist for an examination. Ask what may have caused the problem and which replacement options are suitable for you.

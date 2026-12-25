@@ -4,14 +4,14 @@ excerpt: "Diabetes increases the risk of gum disease, cavities, and infections. 
 category: "General Dental Health"
 date: 2025-12-27
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Diabetes affects many parts of the body, including the mouth. India has the second largest number of people with diabetes in the world, and Odisha is seeing a steady rise in cases. People with diabetes are at higher risk of gum disease, cavities, dry mouth, and oral infections. In fact, gum disease is considered the sixth most common complication of diabetes. Good blood sugar control and regular dental care can prevent these problems and protect both your oral and overall health.
 
 Many patients in Bhubaneswar are unaware of the connection between diabetes and dental health. They manage their blood sugar with medication and diet but neglect their oral hygiene, leading to a cycle where gum disease worsens blood sugar control and poor blood sugar control worsens gum disease.
 
-At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash works with diabetic patients to protect their oral health through preventive care, early intervention, and laser treatments that are particularly suitable for patients who heal slowly.
+At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash works with diabetic patients to protect their oral health through preventive care, early intervention, and individual treatment planning.
 
 ## How diabetes affects oral health
 
@@ -93,42 +93,11 @@ Always tell Dr. Arpita Dash if you have diabetes, including:
 
 This information helps plan safe and effective treatment.
 
-## Dental procedures and diabetes
+## Planning a procedure with your diabetes care team
 
-Most dental procedures are safe for diabetic patients. However, timing and precautions may be needed:
+Bring your current medicines and recent blood sugar results, including your HbA1c if available. If a procedure will change when you can eat, ask your dentist and the clinician who manages your diabetes to plan meals and medicines with you beforehand.
 
-- Schedule procedures when blood sugar is stable
-- Take medications as usual unless advised otherwise
-- Eat normally before appointments
-- Bring glucose tablets if at risk of low blood sugar
-- Follow aftercare instructions carefully
-- Monitor blood sugar before and after dental work
-- Avoid dental work during periods of poor sugar control
-
-## How HbA1c levels affect gum disease risk
-
-| HbA1c level | Blood sugar control | Gum disease risk |
-| --- | --- | --- |
-| Below 5.7% | Normal | Low |
-| 5.7 to 6.4% | Pre-diabetes | Moderate |
-| 6.5 to 7.5% | Well-controlled diabetes | Moderate to high |
-| 7.6 to 9.0% | Fairly controlled | High |
-| Above 9.0% | Poorly controlled | Very high |
-
-Patients with poorly controlled diabetes are three times more likely to develop severe gum disease than those with good control. Improving blood sugar control can significantly reduce gum inflammation and slow disease progression.
-
-## Diabetes medications and oral health
-
-Some diabetes medications can affect oral health:
-
-| Medication type | Oral health effect |
-| --- | --- |
-| Metformin | May cause dry mouth in some patients |
-| Sulfonylureas | May alter taste sensation |
-| Insulin | Rapid changes in blood sugar can affect healing |
-| SGLT2 inhibitors | May increase risk of oral thrush |
-
-Always inform Dr. Dash about all medications you are taking so she can adjust your dental treatment plan accordingly.
+High blood sugar can make gum problems harder to manage. Read the [CDC guide to oral health and diabetes](https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-oral-health.html) and the [American Dental Association’s guidance on planning dental care](https://www.ada.org/resources/ada-library/oral-health-topics/diabetes).
 
 ## Oral infections and diabetes
 
@@ -177,10 +146,10 @@ Yes, most dental treatments are safe. Inform your dentist about your condition a
 Control blood sugar, brush twice daily, floss daily, avoid smoking, and visit the dentist regularly.
 
 ### Can laser gum treatment help diabetic patients?
-Yes, laser gum treatment is particularly beneficial for diabetic patients because it is less invasive, causes less bleeding, and promotes faster healing compared to traditional gum surgery.
+Ask the dentist which treatment is appropriate for your gums and how your diabetes may affect healing.
 
 ### What HbA1c level is safe for dental treatment?
-An HbA1c below 7.5% is generally considered safe for most dental procedures. For levels above 9%, Dr. Dash may recommend postponing non-emergency treatment until blood sugar is better controlled.
+Discuss your recent results, symptoms and the planned procedure with your dentist and diabetes care team. An HbA1c result alone cannot tell you whether to proceed.
 
 ### Does dry mouth from diabetes cause cavities?
 Yes, dry mouth reduces saliva, which normally protects teeth from decay. Diabetic patients with dry mouth should drink water frequently, use sugar-free gum, and ask Dr. Dash about saliva substitutes or fluoride treatments.

@@ -4,7 +4,7 @@ excerpt: "Wondering what happens during dental implant surgery? Get a step-by-st
 category: "Dental Implants"
 date: 2026-01-03
 readTime: "8 min read"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-25
 ---
 
 Replacing a single missing tooth with an implant involves planning, surgery, healing and fitting the replacement tooth. Ask your dentist when each stage is likely to happen.
@@ -165,7 +165,7 @@ Being prepared helps you get the most out of your consultation and make informed
 ## Why choose YourDentist for dental implants in Bhubaneswar
 
 - CBCT-guided digital planning.
-- Experienced implant surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - More comfortable surgery with modern anesthesia.
 - High-quality implant systems.
 - Cash and UPI.

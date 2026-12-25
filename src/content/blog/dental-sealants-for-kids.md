@@ -4,12 +4,12 @@ excerpt: "Dental sealants protect children's back teeth from cavities by sealing
 category: "Oral Hygiene"
 date: 2026-01-22
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Children often get cavities on the chewing surfaces of their back teeth. These teeth have deep grooves and pits that trap food and bacteria. Dental sealants are a simple, more comfortable way to protect these teeth from decay. According to the CDC, school-age children without sealants have almost three times more cavities than children with sealants.
 
-In India, dental caries is the most common chronic disease among children, affecting an estimated 50 to 60% of school children. In Bhubaneswar, many parents are not aware of sealants or delay getting them until cavities have already formed. Sealants are a quick, more comfortable, and cost-effective preventive measure that can protect your child's teeth for years.
+Ask your child’s dentist to check the grooves in the back teeth and explain where a sealant could help.
 
 At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash recommends sealants for children as soon as their permanent molars come in. This simple preventive measure can save your child from fillings, pain, and costly treatment later.
 
@@ -24,7 +24,7 @@ Sealants act as a barrier between the tooth and bacteria. They:
 - Fill deep pits and grooves
 - Prevent food from getting stuck
 - Make chewing surfaces easier to clean
-- Reduce the risk of cavities by up to 80%
+- Form a barrier over the grooves of back teeth
 
 ## Which teeth should be sealed?
 
@@ -140,7 +140,7 @@ Dr. Dash will assess your child's teeth and recommend the ideal timing for seala
 
 - More comfortable sealant application.
 - Child-friendly environment.
-- Experienced paediatric dentist, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Affordable preventive care.
 - Regular sealant checks during visits.
 
@@ -151,6 +151,8 @@ Dr. Dash will assess your child's teeth and recommend the ideal timing for seala
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning and fluoride
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — smile care
 
+Further reading · [CDC guide to dental sealants](https://www.cdc.gov/oral-health/prevention/about-dental-sealants.html)
+
 ## Frequently asked questions
 
 ### At what age should children get sealants?
@@ -160,7 +162,7 @@ Children should get sealants when their permanent molars come in, usually around
 No, sealant application is more comfortable and does not require drilling or anaesthesia.
 
 ### Do sealants really prevent cavities?
-Yes, sealants can reduce the risk of cavities on molars by up to 80%.
+Yes. Sealants help protect the grooves on the chewing surfaces of back teeth. Ask the dentist whether they are suitable.
 
 ### Can adults get sealants?
 Yes, adults with deep grooves and no decay can also benefit from sealants.

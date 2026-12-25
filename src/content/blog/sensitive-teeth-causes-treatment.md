@@ -4,7 +4,7 @@ excerpt: "Sensitive teeth cause sharp pain with hot, cold, or sweet foods. Learn
 category: "Oral Hygiene"
 date: 2026-07-24
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Tooth sensitivity is a common problem that affects millions of people worldwide. It causes a sharp, sudden pain when teeth are exposed to hot, cold, sweet, or acidic foods and drinks. Sensitivity usually happens when the protective enamel is worn down or gums recede, exposing the dentin underneath. Dentin contains microscopic tubules that connect to the tooth nerve, which is why temperature changes cause pain. Studies estimate that 1 in 8 adults experiences some form of tooth sensitivity.
@@ -146,19 +146,6 @@ See Dr. Dash if:
 
 Understanding your specific triggers helps you manage sensitivity and avoid the foods and habits that worsen it.
 
-## Sensitivity treatment success rates
-
-| Treatment | Success rate | Time to relief |
-| --- | --- | --- |
-| Desensitising toothpaste | 70 to 80% | 2 to 4 weeks of regular use |
-| Fluoride gel application | 80 to 90% | Immediate to 1 week |
-| Bonding for exposed roots | 90 to 95% | Immediate |
-| Filling for cavities | 95% | Immediate |
-| Root canal (severe cases) | 98% | Immediate after treatment |
-| Gum graft | 85 to 90% | 2 to 4 weeks healing |
-
-Most sensitivity cases can be successfully managed with conservative treatments. Dr. Dash will recommend the least invasive effective treatment for your case.
-
 ## Why choose YourDentist for sensitivity treatment
 
 - Accurate diagnosis of sensitivity cause.
@@ -174,6 +161,8 @@ Most sensitivity cases can be successfully managed with conservative treatments.
 - [Dental restoration](/services/dental-restoration/) — fillings and bonding
 - [Root canal treatment](/services/root-canal-treatment/) — treatment for nerve sensitivity
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — gum grafting and cosmetic solutions
+
+Further reading · [American Dental Association guide to sensitive teeth](https://www.mouthhealthy.org/all-topics-a-z/sensitive-teeth)
 
 ## Frequently asked questions
 

@@ -4,10 +4,10 @@ excerpt: "Should you get an implant immediately after tooth extraction or wait? 
 category: "Dental Implants"
 date: 2026-04-16
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-After a tooth extraction, one of the first questions patients ask is, "When can I get an implant?" The timing depends on the condition of the tooth, the bone, and the gums. There are three main options: immediate implant placement, early implant placement, and delayed implant placement. Research shows that up to 50% of jawbone width can be lost within the first year after extraction if no socket preservation is performed.
+After a tooth extraction, one of the first questions patients ask is, "When can I get an implant?" The timing depends on the condition of the tooth, the bone, and the gums. There are three main options: immediate implant placement, early implant placement, and delayed implant placement.
 
 In Bhubaneswar, many patients delay implant planning after extraction, not realising that the jawbone shrinks rapidly once a tooth is removed. Early planning with Dr. Dash can preserve bone and reduce the need for extensive grafting later.
 
@@ -162,7 +162,7 @@ Proper care during the healing period ensures the best conditions for successful
 ## Why choose YourDentist for implants after extraction
 
 - CBCT-guided planning for precise timing.
-- Experienced implant surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Socket preservation to maintain bone.
 - Multiple timing options based on your case.
 - Transparent pricing with written estimates.
@@ -174,6 +174,8 @@ Proper care during the healing period ensures the best conditions for successful
 - [Teeth extraction](/services/teeth-extraction/) — extraction with socket preservation
 - [Crown and bridge](/services/crown-and-bridge/) — implant crowns and bridges
 - [Bone grafting](/services/dental-implants/) — socket preservation and sinus lift
+
+Further reading · [FDA guide to dental implant benefits and risks](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know)
 
 ## Frequently asked questions
 

@@ -4,10 +4,10 @@ excerpt: "A laser frenectomy releases tongue-tie or lip-tie quickly with minimal
 category: "Laser Dentistry"
 date: 2026-05-12
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Tongue-tie and lip-tie are conditions where a tight band of tissue restricts movement of the tongue or lip. They can affect feeding in infants, speech in children, and even oral hygiene in adults. A laser frenectomy is a quick, minimally invasive procedure to release this tissue. Research suggests that up to 10% of newborns are affected by tongue-tie, with boys being more commonly affected than girls. The Academy of Breastfeeding Medicine recommends frenectomy when tongue-tie causes feeding difficulties.
+Tongue-tie and lip-tie are conditions where a tight band of tissue restricts movement of the tongue or lip. They can affect feeding in infants, speech in children, and even oral hygiene in adults. A laser frenectomy is a quick, minimally invasive procedure to release this tissue. The Academy of Breastfeeding Medicine recommends frenectomy when tongue-tie causes feeding difficulties.
 
 In Bhubaneswar, many parents are unaware that their baby's feeding difficulties or their child's speech issues could be caused by tongue-tie. The condition is often missed during routine checkups. Many paediatricians and lactation consultants in Bhubaneswar are now more aware and refer patients for evaluation. Early diagnosis and treatment can prevent breastfeeding problems, speech delays, and dental issues.
 

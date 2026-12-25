@@ -4,7 +4,7 @@ excerpt: "Looking for a modern dental clinic in Bhubaneswar? YourDentist uses la
 category: "Local Guide"
 date: 2025-12-09
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Dental technology has changed dramatically in the last 20 years. Treatments that once required multiple visits, long recovery times, and significant discomfort are now faster, safer, and more precise. Modern equipment is one of the main reasons patients in Bhubaneswar choose one clinic over another.
@@ -26,7 +26,7 @@ Older dental tools can still do the job, but modern equipment offers clear advan
 
 ## Digital X-rays and imaging
 
-Traditional film X-rays take time to develop and expose patients to more radiation. Digital X-rays produce images instantly on a computer screen, use up to 90% less radiation, and can be enlarged for better diagnosis.
+Digital X-rays let the dentist enlarge an image on a screen and explain the findings during your visit.
 
 At YourDentist, we use digital X-rays for routine checkups, root canal diagnosis, implant planning, and orthodontic assessment. The images are stored digitally, making follow-up comparisons easy.
 
@@ -132,6 +132,8 @@ Patient safety is our top priority, and our sterilisation protocols meet or exce
 - [Dental implants](/services/dental-implants/) — CBCT-guided implant placement
 - [Crown and bridge](/services/crown-and-bridge/) — CAD-CAM and digital crowns
 
+Further reading · [American Dental Association guide to dental X-rays](https://www.mouthhealthy.org/all-topics-a-z/x-rays/)
+
 ## Frequently asked questions
 
 ### What technology does YourDentist use?
@@ -156,7 +158,7 @@ Some procedures may cost more, but modern technology often reduces the total num
 Yes, we use an intraoral camera that displays real-time images of your teeth and gums on a screen. This helps you understand your dental condition and the recommended treatment.
 
 ### How safe are digital X-rays?
-Digital X-rays use up to 90% less radiation than traditional film X-rays. They are safe for adults, children, and pregnant women (with protective shielding) when medically necessary.
+Ask why the X-ray is needed and whether previous images can answer the same question. Tell the dentist if you are pregnant or think you might be.
 
 ### Do you use the same equipment for children?
 Yes, we use the same modern technology for children, with age-appropriate settings and techniques. Laser dentistry is especially beneficial for children as it reduces pain and anxiety.

@@ -4,10 +4,10 @@ excerpt: "Cleaning teeth with braces takes extra effort. Learn the right brushin
 category: "Orthodontics"
 date: 2026-04-05
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Braces straighten your teeth, but they also create more places for food and plaque to hide. Without proper cleaning, braces can lead to cavities, gum disease, and white spots on your teeth. Good oral hygiene during orthodontic treatment is essential. Studies show that up to 50% of braces patients develop white spot lesions during treatment due to inadequate cleaning.
+Braces straighten your teeth, but they also create more places for food and plaque to hide. Without proper cleaning, braces can lead to cavities, gum disease, and white spots on your teeth. Good oral hygiene during orthodontic treatment is essential.
 
 In Bhubaneswar, many braces patients struggle with oral hygiene because they are not taught the proper techniques. Traditional brushing methods are not enough when brackets and wires are in the way. Learning the right cleaning routine from the start prevents permanent damage and keeps treatment on track.
 
@@ -169,6 +169,8 @@ Clear aligners are easier to clean around because they are removable, but both r
 - [Oral prophylaxis](/services/oral-prophylaxis/) — professional cleaning during braces
 - [Dental restoration](/services/dental-restoration/) — fillings for cavities during braces
 - [Teeth whitening](/services/teeth-whitening/) — brighten teeth after braces removal
+
+Further reading · [NHS guide to braces and retainers](https://www.nhs.uk/tests-and-treatments/braces/)
 
 ## Frequently asked questions
 

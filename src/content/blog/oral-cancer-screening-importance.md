@@ -4,14 +4,14 @@ excerpt: "Oral cancer can be life-threatening if not caught early. Learn the ris
 category: "General Dental Health"
 date: 2026-06-03
 readTime: "9 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Oral cancer includes cancers of the lips, tongue, cheeks, floor of the mouth, hard and soft palate, sinuses, and throat. Early detection greatly improves survival rates. Regular oral cancer screening during dental checkups can catch changes before they become serious. India accounts for nearly one-third of the global oral cancer burden, making it the most common cancer among Indian men and the third most common among women.
+A dentist can check for unusual changes in your mouth. Have a lump, a red or white patch, or an ulcer lasting more than three weeks checked by a dentist or doctor. [NHS guide to mouth cancer symptoms](https://www.nhs.uk/conditions/mouth-cancer/symptoms/)
 
 India has one of the highest rates of oral cancer in the world. Tobacco chewing, paan with supari, gutkha, and smoking are deeply embedded cultural habits in many parts of Odisha and eastern India. These habits significantly increase the risk of oral cancer. The good news is that when detected early, oral cancer is highly treatable. In Odisha, oral cancer rates are particularly high due to widespread tobacco and paan consumption.
 
-At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash performs oral cancer screening as part of routine examinations. Every adult patient who visits for a checkup receives a screening at no additional cost.
+At a visit to Yourdentist Dental Clinic in Bomikhal, tell Dr. Arpita Dash about any change you have noticed and when it started.
 
 ## What is oral cancer screening?
 
@@ -31,7 +31,7 @@ Oral cancer screening is a simple, quick examination of the mouth, lips, tongue,
 
 ## Signs and symptoms of oral cancer
 
-- Sores that do not heal within 2 weeks
+- A persistent mouth ulcer, especially one lasting more than three weeks
 - Red or white patches in the mouth
 - Lumps or thickening in the cheek or neck
 - Difficulty swallowing or speaking
@@ -66,7 +66,7 @@ If any suspicious area is found, Dr. Dash may recommend:
 
 Finding something suspicious does not mean you have cancer. Many oral lesions are benign. However, it is important to follow through:
 
-1. Dr. Dash may ask you to return in 2 weeks to see if the area has healed on its own.
+1. Your dentist will discuss whether the area needs a review or referral.
 2. If it has not healed, a biopsy may be recommended.
 3. If the biopsy is benign, the area may be monitored or removed.
 4. If the biopsy shows cancer or precancer, you will be referred to a specialist for treatment.
@@ -75,7 +75,7 @@ The key message is: do not panic, but do not delay.
 
 ## How often should you be screened?
 
-Adults should have an oral cancer screening at least once a year, usually during their routine dental checkup. People with high risk factors may need more frequent screening.
+Ask your dentist how often to return based on your history and examination. If you notice a concerning change, arrange an assessment promptly.
 
 ## Preventing oral cancer
 
@@ -87,40 +87,7 @@ Adults should have an oral cancer screening at least once a year, usually during
 - Get vaccinated against HPV
 - Attend regular dental checkups
 
-## Oral cancer screening stages and survival rates
-
-| Stage at detection | 5-year survival rate | Treatment needed | Recovery outlook |
-| --- | --- | --- | --- |
-| Stage 0 (precancer) | 95%+ | Minor surgery or laser | Excellent |
-| Stage 1 (early) | 80 to 90% | Surgery | Very good |
-| Stage 2 (localised) | 60 to 70% | Surgery + radiation | Good |
-| Stage 3 (regional) | 35 to 50% | Surgery + radiation + chemo | Moderate |
-| Stage 4 (advanced) | 15 to 30% | Extensive treatment | Poor |
-
-This dramatic difference in survival rates shows why regular screening is critical. Detecting oral cancer at stage 0 or 1 gives patients the best chance of complete recovery.
-
-## Oral cancer risk factors and their impact
-
-| Risk factor | Risk increase | Prevalence in Odisha | How to reduce risk |
-| --- | --- | --- | --- |
-| Tobacco chewing | 5 to 10 times | High | Quit completely |
-| Paan with supari | 8 to 10 times | Very high | Stop use |
-| Gutkha/khaini | 10 to 15 times | High | Stop use |
-| Smoking (bidi/cigarette) | 3 to 6 times | High | Quit smoking |
-| Heavy alcohol | 2 to 3 times | Moderate | Limit intake |
-| Tobacco + alcohol combined | 15 to 30 times | Moderate | Stop both |
-| HPV infection | 2 to 3 times | Increasing | Get vaccinated |
-| Poor diet | 1.5 to 2 times | Moderate | Eat fruits and vegetables |
-
-Understanding your personal risk profile helps you take appropriate preventive steps. Dr. Dash provides personalised risk assessment during your checkup.
-
-## Why early detection matters
-
-When oral cancer is detected early, the 5-year survival rate is over 80%. Late-stage oral cancer has a survival rate of less than 40%. The difference is dramatic.
-
-Early-stage oral cancer is treated with minor surgery and has fewer complications. Late-stage cancer may require extensive surgery, radiation, and chemotherapy. Early detection also means less pain, less disfigurement, and a faster return to normal life.
-
-In India, many oral cancer cases are diagnosed late because people do not get regular screenings. By the time symptoms are obvious, the cancer may have already spread. Regular dental checkups with screening can change this.
+Read about [how treatment for mouth cancer is planned](https://www.nhs.uk/conditions/mouth-cancer/treatment/) from the NHS.
 
 ## Oral cancer in Odisha: local risk factors
 
@@ -135,7 +102,7 @@ Dr. Dash counsels patients on the risks of these habits and provides resources f
 
 ## Why choose YourDentist for oral cancer screening
 
-- Screening included in routine checkups.
+- Discuss concerns during your check-up.
 - Thorough visual and physical examination.
 - Referral for biopsy if needed.
 - Patient education on risk factors.
@@ -164,19 +131,19 @@ Tobacco users, heavy alcohol drinkers, people with HPV infection, and those over
 Non-healing sores, red or white patches, lumps, difficulty swallowing, and persistent sore throat.
 
 ### How often should I get screened?
-Adults should be screened at least once a year, ideally during routine dental checkups.
+Your dentist can recommend a review schedule based on your risk factors and examination.
 
 ### Is oral cancer screening painful?
 No, the screening is more comfortable. It involves only a visual and physical examination. A biopsy may cause mild discomfort but is done under local anaesthesia.
 
 ### Can oral cancer be cured?
-Yes, when detected early, oral cancer is highly treatable. Early-stage cancer has a survival rate of over 80%.
+The outlook depends on the individual diagnosis. The size and location of a tumour and whether it has spread help determine treatment. Discuss the findings with your cancer specialist.
 
 ### Does paan cause oral cancer?
 Paan with tobacco and supari is a major risk factor for oral cancer in India. Long-term use significantly increases the risk.
 
 ### Is oral cancer screening covered in a regular dental checkup?
-Yes, at YourDentist, oral cancer screening is included in every routine dental checkup at no additional cost.
+Ask what the general check-up includes and confirm any charges for further tests or referral.
 
 ### Can non-smokers get oral cancer?
 Yes, while tobacco is the biggest risk factor, non-smokers can develop oral cancer due to HPV infection, alcohol use, genetics, or poor diet. This is why screening is important for all adults, not just tobacco users.

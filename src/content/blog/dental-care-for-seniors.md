@@ -4,10 +4,10 @@ excerpt: "Seniors face unique dental challenges like dry mouth, gum disease, and
 category: "General Dental Health"
 date: 2025-12-01
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-As we age, our oral health needs change. Seniors are more likely to experience dry mouth, gum disease, tooth decay, and tooth loss. In India, a significant number of adults over 60 have lost most or all of their natural teeth, often due to decades of untreated dental problems. The WHO reports that nearly 30% of adults aged 65 to 74 have lost all their natural teeth, highlighting the need for better senior dental care.
+As we age, our oral health needs change. Seniors are more likely to experience dry mouth, gum disease, tooth decay, and tooth loss. In India, a significant number of adults over 60 have lost most or all of their natural teeth, often due to decades of untreated dental problems.
 
 In Bhubaneswar, many seniors neglect dental care due to mobility issues, cost concerns, or the belief that tooth loss is a normal part of ageing. However, with modern dental care, it is entirely possible to keep most or all of your natural teeth well into your 70s and 80s. Family members often play a key role in encouraging seniors to seek dental care.
 

@@ -4,7 +4,7 @@ excerpt: "Teething can be uncomfortable for babies. Learn the symptoms, safe rem
 category: "Paediatric Dentistry"
 date: 2025-09-12
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Teething is a natural process, but it can make babies fussy and uncomfortable. Most babies start teething between 6 and 12 months, though some begin earlier or later. Understanding teething symptoms and knowing how to soothe your baby can help both of you through this phase.
@@ -133,7 +133,7 @@ Always consult your paediatrician before giving any medication to your baby.
 ## Why choose YourDentist for paediatric dental care
 
 - Child-friendly environment.
-- Experienced paediatric dentist.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Guidance for parents at every developmental stage.
 - Preventive care for baby teeth.
 - Early cavity detection.

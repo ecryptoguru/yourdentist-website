@@ -4,10 +4,10 @@ excerpt: "Your diet affects your teeth. Learn the best foods for strong enamel, 
 category: "Oral Hygiene"
 date: 2026-02-13
 readTime: "9 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-What you eat affects your teeth and gums as much as your brushing and flossing habits. Some foods strengthen enamel and fight cavities, while others increase the risk of decay and gum disease. Eating a tooth-friendly diet is one of the best ways to maintain oral health. Research shows that diet plays a significant role in dental health, with sugary and processed foods being the leading cause of tooth decay worldwide. The WHO recommends limiting free sugar intake to less than 10% of total energy intake for optimal dental health.
+What you eat affects your teeth and gums as much as your brushing and flossing habits. Some foods strengthen enamel and fight cavities, while others increase the risk of decay and gum disease. Eating a tooth-friendly diet is one of the best ways to maintain oral health. Research shows that diet plays a significant role in dental health, with sugary and processed foods being the leading cause of tooth decay worldwide. The [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) recommends keeping free sugars below 10% of daily energy intake.
 
 In Bhubaneswar, traditional Indian diets can be both beneficial and harmful for teeth. While dairy products, vegetables, and nuts support oral health, the high consumption of sweet chai, sticky sweets, and acidic pickles can damage teeth. Understanding which foods to eat and which to limit is essential for maintaining a healthy smile. The Odia diet includes many tooth-friendly foods like curd, paneer, and vegetables, but also sugary festival sweets that can harm teeth.
 
@@ -137,17 +137,7 @@ Following a tooth-friendly meal plan like this provides essential nutrients whil
 
 ## Sugar content in common Indian foods and drinks
 
-| Food/drink | Sugar content | Risk level | Safer alternative |
-| --- | --- | --- | --- |
-| Sweet chai (1 cup) | 3 to 5 teaspoons | High | Chai without sugar |
-| Soft drink (350ml) | 8 to 10 teaspoons | Very high | Coconut water |
-| Barfi (1 piece) | 4 to 6 teaspoons | High | Fresh fruit |
-| Chocolate (1 bar) | 5 to 8 teaspoons | High | Dark chocolate (70%+) |
-| Fruit juice (250ml) | 5 to 7 teaspoons | High | Whole fruit |
-| Ice cream (1 scoop) | 3 to 5 teaspoons | Moderate | Curd with fruit |
-| Biscuits (2 pieces) | 1 to 2 teaspoons | Moderate | Nuts |
-
-Being aware of hidden sugars in everyday foods helps you make smarter choices for your dental health.
+The amount of sugar in a cup of chai depends on how you prepare it. For packaged drinks, check the serving size and the sugar content on the label. Compare the amount in the whole bottle with the amount in one serving.
 
 ## Tooth-friendly Indian foods
 

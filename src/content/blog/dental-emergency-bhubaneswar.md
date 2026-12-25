@@ -4,12 +4,12 @@ excerpt: "Know what qualifies as a dental emergency and where to get urgent care
 category: "General Dental Health"
 date: 2025-12-23
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 **For heavy bleeding that will not stop or severe swelling affecting breathing, seek emergency hospital care immediately.** Do not wait for a clinic reply. [NHS emergency dental guidance](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/)
 
-Dental emergencies can happen at any time and often cause severe pain or anxiety. Knowing what counts as a dental emergency and where to go can save your tooth and prevent complications. Studies show that about 22% of people experience a dental emergency each year, yet many are unprepared when it happens.
+Dental emergencies can happen at any time and often cause severe pain or anxiety. Knowing what counts as a dental emergency and where to go can save your tooth and prevent complications.
 
 In Bhubaneswar, many patients are unsure whether their dental problem requires immediate attention or can wait for a regular appointment. Delaying treatment for true emergencies like a knocked-out tooth or abscess can lead to permanent tooth loss or serious infections. Knowing what to do and where to go before an emergency occurs can make all the difference. Having a trusted emergency dentist in Bhubaneswar saved in your contacts ensures quick access when you need it most.
 

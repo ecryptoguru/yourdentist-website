@@ -4,10 +4,10 @@ excerpt: "Bone grafting rebuilds jawbone for dental implants. Learn when graftin
 category: "Dental Implants"
 date: 2025-10-29
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Dental implants need a strong, healthy jawbone for support. When bone has been lost due to tooth extraction, gum disease, or injury, bone grafting may be needed before implant placement. Bone grafting rebuilds the jawbone so it can hold an implant securely. Studies show that up to 50% of bone width can be lost within the first year after tooth extraction if no grafting is performed.
+Dental implants need a strong, healthy jawbone for support. When bone has been lost due to tooth extraction, gum disease, or injury, bone grafting may be needed before implant placement. Bone grafting rebuilds the jawbone so it can hold an implant securely.
 
 In Bhubaneswar, many patients who have delayed implant treatment after tooth extraction require bone grafting because the jawbone has shrunk significantly. Early intervention with socket preservation at the time of extraction can often prevent the need for extensive grafting later.
 
@@ -78,7 +78,7 @@ These costs are in addition to the implant cost.
 
 ## Can implants be placed without grafting?
 
-Yes, in many cases. If the bone is healthy and thick enough, implants can be placed directly. Dr. Dash determines this from the CBCT scan. About 60% to 70% of implant cases at YourDentist do not need grafting.
+Yes, in many cases. If the bone is healthy and thick enough, implants can be placed directly. Dr. Dash determines this from the CBCT scan.
 
 ## What happens if you skip grafting when it is needed?
 
@@ -145,7 +145,7 @@ Socket preservation at the time of extraction is the best way to maintain bone f
 ## Why choose YourDentist for bone grafting in Bhubaneswar
 
 - CBCT-guided assessment of bone density.
-- Experienced surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Multiple grafting options including synthetic materials.
 - Sinus lift expertise.
 - Transparent pricing.
@@ -157,6 +157,8 @@ Socket preservation at the time of extraction is the best way to maintain bone f
 - [Crown and bridge](/services/crown-and-bridge/) — implant crowns and bridges
 - [Teeth extraction](/services/teeth-extraction/) — extraction and socket preservation
 - [Complete dentures](/services/complete-removable-dentures/) — alternative to implants
+
+Further reading · [FDA guide to dental implant benefits and risks](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know)
 
 ## Frequently asked questions
 

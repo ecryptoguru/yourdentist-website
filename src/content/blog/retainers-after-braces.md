@@ -4,10 +4,10 @@ excerpt: "Retainers keep your teeth in position after braces. Learn how long to 
 category: "Orthodontics"
 date: 2026-06-21
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Getting your braces off is exciting, but the treatment is not over. Your teeth can shift back to their old positions if you do not wear a retainer. Retainers are the final and most important phase of orthodontic treatment. Studies show that up to 50% of orthodontic patients experience some degree of relapse within 10 years, primarily due to inconsistent retainer use.
+Getting your braces off is exciting, but the treatment is not over. Your teeth can shift back to their old positions if you do not wear a retainer. Retainers are the final and most important phase of orthodontic treatment.
 
 In Bhubaneswar, many patients are relieved when braces come off and assume the treatment is complete. Unfortunately, skipping retainers is the most common reason orthodontic results are lost. Dr. Dash emphasises that retainers are just as important as the braces themselves.
 
@@ -142,6 +142,8 @@ Consistency is the key to maintaining your orthodontic results for life. Even on
 - [Teeth whitening](/services/teeth-whitening/) — brighten your smile after braces
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning during and after braces
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — smile designing after alignment
+
+Further reading · [NHS guide to braces and retainers](https://www.nhs.uk/tests-and-treatments/braces/)
 
 ## Frequently asked questions
 

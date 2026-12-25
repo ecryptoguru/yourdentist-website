@@ -4,7 +4,7 @@ excerpt: "Pregnancy increases the risk of gum disease and cavities. Learn safe o
 category: "Oral Hygiene"
 date: 2026-06-06
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Pregnancy causes many changes in the body, including changes in oral health. Hormonal changes can make gums more sensitive and prone to inflammation. At the same time, morning sickness and cravings can increase the risk of cavities. Taking care of your teeth during pregnancy is important for both you and your baby. Studies show that pregnant women with gum disease have a higher risk of premature birth and low birth weight babies.
@@ -43,7 +43,7 @@ Some pregnant women experience dry mouth, which allows bacteria to grow faster.
 
 ## Pregnancy gingivitis
 
-Pregnancy gingivitis causes red, swollen, and bleeding gums, especially during the second to eighth month. It affects up to 70% of pregnant women.
+Pregnancy gingivitis causes red, swollen, and bleeding gums, especially during the second to eighth month.
 
 ### Symptoms
 

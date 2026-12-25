@@ -1,29 +1,32 @@
 ---
 title: "Braces costs in Bhubaneswar"
-excerpt: "Questions to ask before accepting a braces estimate in Bomikhal."
+excerpt: "The ₹200 general check-up in Bomikhal is separate from braces or aligner fees. Compare fitting, adjustments, repairs and retainers before choosing."
 category: "Orthodontics"
 date: 2025-11-02
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 readTime: "1 min read"
 ---
 
-## What might be included?
+## What will braces cost from fitting to retainers?
 
-Ask how the cost of fixed braces compares with removable aligners in your case. Include the fitting, review visits, emergency repairs, replacement trays and retainers in the comparison.
+The total depends on your treatment plan. At your assessment, ask Dr. Arpita Dash which options suit your bite. Compare estimates over the whole course of treatment, including the period after the braces come off.
 
-## Comparing written estimates
+## Which charges should I compare?
 
-A general check-up is separate from the cost of treatment. Ask which items are essential, which depend on the examination, when each payment is due and what follow-up is included.
+- **Before fitting** — ask about the cost of any scans, photographs or X-rays.
+- **Fixed braces** — check the fitting fee, routine adjustments and repairs for a broken bracket.
+- **Clear aligners** — ask how many trays the plan covers and what replacement or additional trays would cost.
+- **After treatment** — check whether removal, retainers and follow-up appointments are included.
 
-See the [treatment steps](/services/orthodontic-treatment/) and [request a visit](/#appointment).
+Explore [braces and clear aligners in Bomikhal](/services/orthodontic-treatment/) or [request an assessment](/#appointment).
 
 ## Frequently asked questions
 
-### Can the clinic quote a final fee by message?
-The dentist needs to assess your situation before recommending treatment.
+### Can I get braces fitted for ₹200?
+No. ₹200 is the general check-up fee at Yourdentist Dental Clinic. The dentist can discuss treatment fees after assessing your teeth and bite.
 
-### Does a check-up cover the procedure?
-The general check-up is for assessment. Confirm separate treatment fees with the clinic.
+### Will I pay at every adjustment?
+Ask for a payment schedule showing which appointments the quoted fee covers and what is due at each visit.
 
-### What if my treatment plan changes?
-Request an updated estimate and discuss the alternatives before deciding.
+### How do I compare braces and aligner costs if I travel to Bomikhal?
+Ask how often you will need to come in for each option. Include travel costs and time away from work or school in your comparison.

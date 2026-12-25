@@ -52,7 +52,10 @@ it.skipIf(!existsSync('dist/index.html'))('keeps contact and pricing data consis
     const html = readFileSync('dist/' + file, 'utf8');
     expect(html, file).not.toMatch(/751019|within 2 hours|₹(?!200\b)|10,000\+|4\.9.star|\/images\/before-after\//i);
     for (const [, prefix, suffix] of html.matchAll(/href="(tel:|https:\/\/wa.me\/|https:\/\/www.google.com\/maps)([^"]+)"/g)) {
-      expect([clinicInfo.phoneLink, clinicInfo.whatsapp, clinicInfo.mapUrl, clinicInfo.directionsUrl.replace("&", "&amp;"), clinicInfo.directionsUrl], file).toContain(prefix + suffix);
+      const href = (prefix + suffix).replaceAll('&amp;', '&');
+      const url = new URL(href);
+      if (url.pathname === '/maps/dir/') url.searchParams.delete('origin');
+      expect([clinicInfo.phoneLink, clinicInfo.whatsapp, clinicInfo.mapUrl, clinicInfo.directionsUrl], file).toContain(url.href);
     }
     const data = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
     const clinic = data.find(d => d['@type'] === 'Dentist');
@@ -129,6 +132,16 @@ it.skipIf(!existsSync('dist/index.html'))('connects Rasulgarh and Jharpada guide
     const doc = new DOMParser().parseFromString(readFileSync(`dist/blog/${slug}/index.html`, 'utf8'), 'text/html');
     expect(doc.querySelector('h1')?.textContent).toBe(`Dentist near ${name}, Bhubaneswar`);
     expect(doc.querySelector('article')?.textContent).toContain(landmark);
+    const routes = [...doc.querySelectorAll<HTMLAnchorElement>('nav[aria-label="Routes to the Bomikhal clinic"] a')];
+    expect(routes.map(route => route.textContent?.trim())).toEqual(name === 'Rasulgarh'
+      ? ['From Rasulgarh Square', 'From Nexus Esplanade']
+      : ['From Ganesh Mandap Chowk, Jharapada']);
+    for (const route of routes) {
+      const url = new URL(route.href);
+      expect(url.searchParams.get('origin')).toContain(route.textContent!.trim().replace(/^From /, ''));
+      url.searchParams.delete('origin');
+      expect(url.href).toBe(clinicInfo.directionsUrl);
+    }
     for (const service of services) {
       expect(doc.querySelector(`article .prose a[href="/services/${service}/"]`)).not.toBeNull();
     }
@@ -141,6 +154,21 @@ it.skipIf(!existsSync('dist/index.html'))('connects Rasulgarh and Jharpada guide
     const doc = new DOMParser().parseFromString(readFileSync(`dist/services/${service}/index.html`, 'utf8'), 'text/html');
     const links = [...doc.querySelectorAll('nav[aria-label="Directions to the Bomikhal clinic"] a')].map(a => a.getAttribute('href'));
     expect(links).toEqual(areas.map(({ slug }) => `/blog/${slug}/`));
+  }
+});
+
+it.skipIf(!existsSync('dist/index.html'))('connects each priority service to its estimate guide and separates the check-up fee', () => {
+  for (const [service, topic] of [
+    ['root-canal-treatment', 'root-canal'],
+    ['orthodontic-treatment', 'braces'],
+    ['dental-implants', 'dental-implants'],
+  ]) {
+    const guide = `/blog/${topic}-cost-bhubaneswar/`;
+    const serviceHtml = readFileSync(`dist/services/${service}/index.html`, 'utf8');
+    expect(serviceHtml).toContain(`href="${guide}"`);
+    const doc = new DOMParser().parseFromString(readFileSync(`dist${guide}index.html`, 'utf8'), 'text/html');
+    expect(doc.querySelector('.speakable-summary')?.textContent).toContain(`₹${clinicInfo.fee}`);
+    expect(doc.querySelector(`article .prose a[href="/services/${service}/"]`)).not.toBeNull();
   }
 });
 

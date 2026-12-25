@@ -1,9 +1,9 @@
 ---
 title: "Dentist near Rasulgarh, Bhubaneswar"
-excerpt: "Visit Dr. Arpita Dash in Bomikhal from Rasulgarh Square or Nexus Esplanade. Find directions, the general dental check-up fee and appointment options."
+excerpt: "From Rasulgarh Square or Nexus Esplanade, visit Dr. Arpita Dash beside Shibani Enclave in Bomikhal. A general check-up costs ₹200. Open Tuesday to Sunday."
 category: "Local Guide"
 date: 2025-10-11
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-25
 readTime: "2 min read"
 ---
 
@@ -31,6 +31,9 @@ For clinic information in Odia, see the [Odia visit guide](/or/contact/).
 
 ## Frequently asked questions
 
+### Is Yourdentist inside Nexus Esplanade?
+No. Yourdentist Dental Clinic is beside Shibani Enclave on E Canal Road in Bomikhal, Bhubaneswar.
+
 ### Where is Yourdentist near Rasulgarh?
 Visit the Bomikhal clinic on E Canal Road beside Shibani Enclave. Use the directions link above rather than a mall listing or the former Saheed Nagar address.
 
@@ -40,7 +43,7 @@ Travel time depends on your starting point and traffic. Check the route from Ras
 ### How much is a general dental check-up?
 The general dental check-up fee at Yourdentist is ₹200. Ask about separate charges for investigations or treatment.
 
-### Can I visit on a Sunday?
+### Can I get a Sunday dental check-up near Rasulgarh?
 Yes. Sunday hours are 10 AM to 1:30 PM and 5 PM to 8:30 PM. Walk-ins are welcome and appointments are recommended.
 
 ### Can I discuss root canal treatment, braces or implants near Rasulgarh?

@@ -4,10 +4,10 @@ excerpt: "Cavities in children are common but preventable. Learn the causes, war
 category: "Paediatric Dentistry"
 date: 2025-11-09
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Tooth decay is one of the most common childhood diseases, affecting nearly 50% of children in India. Children are at higher risk because their enamel is thinner and they often consume more sugary foods and drinks. The good news is that cavities in kids are largely preventable with the right habits, diet, and regular dental care. According to the WHO, dental caries is the most common non-communicable disease worldwide, and children are disproportionately affected.
+Children are at higher risk because their enamel is thinner and they often consume more sugary foods and drinks. The good news is that cavities in kids are largely preventable with the right habits, diet, and regular dental care. According to the WHO, dental caries is the most common non-communicable disease worldwide, and children are disproportionately affected.
 
 In Bhubaneswar, many parents are unaware that cavities can start as early as the first tooth. The rising availability of packaged snacks, soft drinks, and sweetened juices has made tooth decay increasingly common among young children. Traditional Odia sweets and festival foods also contribute to high sugar exposure. Early prevention is key to avoiding pain, infections, and costly treatments later.
 
@@ -152,7 +152,7 @@ Consistent prevention at each age stage dramatically reduces the risk of cavitie
 ## Why choose YourDentist for paediatric cavity care
 
 - Child-friendly and more comfortable treatment approach.
-- Experienced paediatric dentist, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Preventive care and parent education.
 - Tooth-coloured fillings for children.
 - Behaviour management for anxious children.
@@ -164,6 +164,8 @@ Consistent prevention at each age stage dramatically reduces the risk of cavitie
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning and fluoride
 - [Dental restoration](/services/dental-restoration/) — fillings for children
 - [Orthodontic treatment](/services/orthodontic-treatment/) — alignment guidance
+
+Further reading · [WHO guidance on sugar and tooth decay](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries/)
 
 ## Frequently asked questions
 

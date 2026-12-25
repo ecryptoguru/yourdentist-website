@@ -4,7 +4,7 @@ excerpt: "Same-day dental implants place an implant and temporary tooth in one v
 category: "Dental Implants"
 date: 2026-07-17
 readTime: "6 min read"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-25
 ---
 
 If you are considering a same-day implant, ask two questions. Can the implant be placed at the first visit? Can a temporary tooth also be fitted that day? The answers depend on the assessment.
@@ -136,7 +136,7 @@ Dr. Dash evaluates all these factors before recommending same-day implants.
 ## Why choose YourDentist for same-day implants in Bhubaneswar
 
 - CBCT-guided planning for precise placement.
-- Experienced implant surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Careful case selection to ensure success.
 - Custom temporary crowns for natural appearance.
 - Transparent pricing with written estimates.

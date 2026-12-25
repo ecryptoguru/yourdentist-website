@@ -4,10 +4,10 @@ excerpt: "Flossing removes plaque between teeth where brushing cannot reach. Lea
 category: "Oral Hygiene"
 date: 2026-02-27
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Brushing cleans the surfaces of your teeth, but it cannot clean between them. Flossing removes plaque and food particles from these tight spaces. If you do not floss, you miss about 35% of your tooth surfaces, which can lead to cavities and gum disease. Despite this, studies show that only about 30% of Indians floss regularly. The Indian Dental Association recommends daily flossing as an essential part of oral hygiene.
+Brushing cleans the surfaces of your teeth, but it cannot clean between them. Flossing removes plaque and food particles from these tight spaces. The Indian Dental Association recommends daily flossing as an essential part of oral hygiene.
 
 In Bhubaneswar, many patients tell Dr. Dash that they find flossing time-consuming or difficult. However, flossing takes just 2 to 3 minutes a day and is one of the most effective ways to prevent gum disease, cavities between teeth, and bad breath. Once it becomes a habit, it feels as natural as brushing. Many Bhubaneswar patients only start flossing after experiencing gum problems or interdental cavities, but prevention is always better than treatment.
 
@@ -161,6 +161,8 @@ Total time: about 2 to 3 minutes. Following this systematic approach ensures no 
 - [Orthodontic treatment](/services/orthodontic-treatment/) — braces and aligners
 - [Dental restoration](/services/dental-restoration/) — fillings for cavities
 - [Laser dentistry](/services/laser-dentistry/) — laser gum treatment
+
+Further reading · [NHS guidance on brushing and cleaning between teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/)
 
 ## Frequently asked questions
 

@@ -4,12 +4,12 @@ excerpt: "Teeth grinding can wear down teeth and cause jaw pain. Learn the cause
 category: "General Dental Health"
 date: 2026-08-11
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Teeth grinding, also called bruxism, is the habit of clenching or grinding teeth, often during sleep. Many people are unaware they grind their teeth until damage appears. Over time, bruxism can wear down enamel, crack teeth, and cause jaw pain.
 
-Studies estimate that 8 to 31% of adults grind their teeth during sleep. In India, stress-related bruxism is increasing due to demanding work schedules, academic pressure, and lifestyle changes. Many patients in Bhubaneswar only discover they grind their teeth when their dentist notices worn enamel during a routine checkup.
+In India, stress-related bruxism is increasing due to demanding work schedules, academic pressure, and lifestyle changes. Many patients in Bhubaneswar only discover they grind their teeth when their dentist notices worn enamel during a routine checkup.
 
 At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash diagnoses and treats teeth grinding to protect your smile and prevent long-term damage.
 

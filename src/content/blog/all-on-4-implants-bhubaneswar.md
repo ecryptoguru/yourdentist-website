@@ -4,7 +4,7 @@ excerpt: "All-on-4 dental implants replace a full arch of teeth with just 4 impl
 category: "Dental Implants"
 date: 2025-09-04
 readTime: "7 min read"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-25
 ---
 
 With All-on-4 treatment, four implants support a fixed set of replacement teeth in one jaw. Ask your dentist which alternatives are suitable and how maintenance and repair costs compare.
@@ -137,7 +137,7 @@ Following the diet progression carefully ensures proper healing and implant inte
 ## Why choose YourDentist for All-on-4 in Bhubaneswar
 
 - Digital planning with CBCT scans.
-- Experienced implant surgeon.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Same-day temporary teeth in most cases.
 - Transparent pricing with written estimates.
 - Cash and UPI.

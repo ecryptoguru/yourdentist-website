@@ -1,17 +1,13 @@
 ---
-title: "5 Root Canal Myths Busted by a Real Dentist in Bhubaneswar"
-excerpt: "Root canal myths stop many people from getting the care they need. Dr. Arpita Dash separates fact from fiction about RCT pain, illness, and tooth extraction."
+title: "Five common myths about root canal treatment"
+excerpt: "Five common questions about root canal treatment, discomfort and alternatives to extraction for patients in Bhubaneswar."
 category: "Root Canal"
 date: 2026-07-06
 readTime: "8 min read"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-25
 ---
 
-Root canal treatment is one of the most misunderstood procedures in dentistry. Many patients in Bhubaneswar still believe it is extremely painful, causes illness, or is unnecessary compared to extraction. These myths come from old stories, outdated procedures, and internet rumours. As a dentist who has performed thousands of root canals in Bhubaneswar, I want to clear up the facts.
-
-Studies show that fear of dental procedures prevents up to 60% of Indians from seeking timely treatment. Root canal myths are a major contributor to this fear. In Bhubaneswar, many patients arrive with severe infections that could have been treated more easily months earlier, simply because they believed these myths.
-
-This article addresses five common root canal myths that I hear from patients at YourDentist Dental Clinic.
+If you are deciding whether to have a root canal, start by asking whether the tooth can be restored and what other options you have.
 
 ## Myth 1: Root canal treatment is very painful
 
@@ -112,6 +108,8 @@ These prices do not include the crown. We provide a full estimate before startin
 - [Laser dentistry](/services/laser-dentistry/) — laser-assisted disinfection
 - [Crown and bridge](/services/crown-and-bridge/) — protect your tooth after RCT
 - [Teeth extraction](/services/teeth-extraction/) — when a tooth cannot be saved
+
+Further reading · [NHS guide to root canal treatment](https://www.nhs.uk/tests-and-treatments/root-canal-treatment/)
 
 ## Frequently asked questions
 

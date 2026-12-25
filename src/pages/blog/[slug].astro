@@ -35,6 +35,11 @@ const faqs = parseFaq(post.body ?? '');
 const wordCount = countWords(post.body ?? '');
 const toc = extractToc(post.body ?? '');
 const categorySlug = slugifyCategory(data.category);
+const routeOrigins: Record<string, string[]> = {
+  'best-dentist-near-rasulgarh': ['Rasulgarh Square', 'Nexus Esplanade'],
+  'dentist-near-jharpada': ['Ganesh Mandap Chowk, Jharapada'],
+};
+const origins = routeOrigins[post.id];
 const serviceLinks: Record<string, [string, string]> = {
   'paediatric-dentistry': ['paediatric-dentistry', 'Children’s dental care'],
   'cosmetic-dentistry': ['aesthetic-dentistry', 'Cosmetic dentistry'],
@@ -110,7 +115,7 @@ const faqLd = {
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Blog', href: '/blog/' }, { name: data.title, href: `/blog/${slug}/` }]} />
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
       <article>
-        {categorySlug !== 'local-guide' && (
+        {categorySlug !== 'local-guide' && !post.id.endsWith('-cost-bhubaneswar') && (
           <div class="reveal">
             <div class="aspect-video rounded-xl overflow-hidden mb-8 border border-slate-200/40 dark:border-warm-600 shadow-premium">
               <img
@@ -190,6 +195,20 @@ const faqLd = {
               <a href="/contact/#entrance" class="block py-2 font-semibold underline underline-offset-4 text-teal-800 dark:text-teal-300">View the full photo and parking details</a>
             </figcaption>
           </figure>
+        )}
+
+        {origins && (
+          <nav aria-label="Routes to the Bomikhal clinic" class="mb-6 text-sm">
+            <p class="font-semibold text-slate-900 dark:text-warm-100">Plan your route in Google Maps</p>
+            <div class="flex flex-wrap gap-x-5">
+              {origins.map(origin => (
+                <a class="py-3 underline underline-offset-4 text-teal-800 dark:text-teal-300"
+                  href={`${clinicInfo.directionsUrl}&origin=${encodeURIComponent(origin + ', Bhubaneswar, Odisha')}`}>
+                  From {origin}
+                </a>
+              ))}
+            </div>
+          </nav>
         )}
 
         {toc.length >= 3 && (

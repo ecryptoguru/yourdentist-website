@@ -4,10 +4,10 @@ excerpt: "Brushing your teeth the right way prevents cavities, gum disease, and 
 category: "Oral Hygiene"
 date: 2026-06-10
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Most people in Bhubaneswar brush their teeth twice a day, but many are still doing it wrong. Brushing too hard, too fast, or with the wrong motion can damage enamel and leave plaque behind. Proper brushing technique matters as much as frequency. Studies show that only about 30% of people brush correctly, and even fewer floss daily.
+Most people in Bhubaneswar brush their teeth twice a day, but many are still doing it wrong. Brushing too hard, too fast, or with the wrong motion can damage enamel and leave plaque behind. Proper brushing technique matters as much as frequency.
 
 In Bhubaneswar, common brushing mistakes include using hard bristles, brushing immediately after tea or coffee, and spending less than a minute on the entire mouth. These habits may seem harmless but contribute significantly to enamel wear, gum recession, and cavity formation over time.
 
@@ -136,6 +136,8 @@ Following this routine consistently prevents most common dental problems and kee
 | Not replacing brush | Ineffective cleaning | Bacteria on old brush |
 
 Small daily mistakes compound over years into serious dental problems. Correcting your technique now prevents costly treatment later.
+
+Further reading · [NHS guidance on brushing and cleaning between teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/)
 
 ## Frequently asked questions
 

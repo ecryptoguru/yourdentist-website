@@ -1,29 +1,32 @@
 ---
 title: "Dental implant costs in Bhubaneswar"
-excerpt: "Questions to ask before accepting a dental implant estimate in Bomikhal."
+excerpt: "A ₹200 general check-up in Bomikhal is separate from implant treatment. Ask for the cost of the implant, connector and final crown together."
 category: "Dental Implants"
 date: 2026-01-11
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 readTime: "1 min read"
 ---
 
-## What might be included?
+## How much does it cost to replace one missing tooth?
 
-Ask for separate amounts for imaging, implant placement, the connector and the final crown. Additional procedures such as grafting can change the overall estimate.
+Bring any existing scans to Yourdentist Dental Clinic in Bomikhal. Dr. Arpita Dash can discuss whether an implant is suitable and what extra assessment is needed before quoting a fee. A price for the implant alone can leave out the visible replacement tooth.
 
-## Comparing written estimates
+## What belongs in a single-tooth implant quote?
 
-A general check-up is separate from the cost of treatment. Ask which items are essential, which depend on the examination, when each payment is due and what follow-up is included.
+- **Planning** — ask about imaging and any preparation recommended for your case.
+- **Placement** — check whether the estimate includes both the implant and the procedure to place it.
+- **Replacement tooth** — look for the connector, also called an abutment, and the final crown.
+- **Follow-up** — ask when you will return for checks and what each visit costs.
 
-See the [treatment steps](/services/dental-implants/) and [request a visit](/#appointment).
+Read about [dental implants in Bomikhal](/services/dental-implants/) or [request a consultation](/#appointment).
 
 ## Frequently asked questions
 
-### Can the clinic quote a final fee by message?
-The dentist needs to assess your situation before recommending treatment.
+### Does ₹200 cover an implant scan?
+₹200 covers the general dental check-up. Confirm the cost of any recommended imaging separately before proceeding.
 
-### Does a check-up cover the procedure?
-The general check-up is for assessment. Confirm separate treatment fees with the clinic.
+### Is bone grafting part of every estimate?
+Ask whether grafting is recommended in your case. If so, request a separate price and ask how it changes the appointment schedule.
 
-### What if my treatment plan changes?
-Request an updated estimate and discuss the alternatives before deciding.
+### How can I compare an implant with a bridge?
+Request written estimates for replacing the same missing tooth. Compare the complete restoration, visits and follow-up care for each option.

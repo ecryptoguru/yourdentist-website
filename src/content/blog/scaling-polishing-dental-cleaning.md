@@ -4,10 +4,10 @@ excerpt: "Scaling and polishing removes tartar and stains that brushing cannot. 
 category: "Oral Hygiene"
 date: 2026-07-20
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-No matter how well you brush and floss, some plaque hardens into tartar that cannot be removed at home. Professional scaling and polishing removes this tartar, prevents gum disease, and keeps your smile looking clean. In India, gum disease affects over 60% of adults, largely due to irregular professional cleaning. The Indian Dental Association recommends professional cleaning every 6 months.
+No matter how well you brush and floss, some plaque hardens into tartar that cannot be removed at home. Professional scaling and polishing removes this tartar, prevents gum disease, and keeps your smile looking clean. The Indian Dental Association recommends professional cleaning every 6 months.
 
 In Bhubaneswar, many patients avoid professional cleaning due to fear that it will damage teeth or cause pain. This is a common myth. Professional scaling is safe, more comfortable, and essential for long-term oral health. Skipping professional cleaning allows tartar to build up, leading to gum disease, bad breath, and eventually tooth loss. Many Bhubaneswar patients only seek cleaning when they notice yellow deposits or bleeding gums, by which point gum disease may already be present.
 

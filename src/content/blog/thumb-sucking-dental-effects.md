@@ -4,10 +4,10 @@ excerpt: "Thumb sucking is normal in babies but can affect teeth if it continues
 category: "Paediatric Dentistry"
 date: 2026-08-22
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Thumb sucking is a natural reflex that helps babies feel secure. Most children stop on their own between ages 2 and 4. However, if thumb sucking continues after permanent teeth start coming in, it can affect how the teeth and jaws develop. Research shows that prolonged thumb sucking beyond age 5 can lead to significant orthodontic problems that may require years of treatment to correct. Studies indicate that about 15% of children still suck their thumbs after age 5.
+Thumb sucking is a natural reflex that helps babies feel secure. Most children stop on their own between ages 2 and 4. However, if thumb sucking continues after permanent teeth start coming in, it can affect how the teeth and jaws develop. Research shows that prolonged thumb sucking beyond age 5 can lead to significant orthodontic problems that may require years of treatment to correct.
 
 In Bhubaneswar, many parents are unsure when to intervene. Some try to stop the habit too early, causing unnecessary stress, while others wait too long and end up needing orthodontic treatment. Understanding the right timing and approach is key to protecting your child's dental development. Cultural practices in Odisha sometimes encourage thumb sucking as a soothing mechanism, making it harder to break.
 
@@ -142,7 +142,7 @@ Early intervention at age 4 to 5 can prevent many of these problems and save sig
 ## Why choose YourDentist for paediatric habit guidance
 
 - Child-friendly counselling.
-- Experienced paediatric dentist, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Habit-breaking appliances if needed.
 - Early orthodontic assessment.
 - Supportive approach for children and parents.

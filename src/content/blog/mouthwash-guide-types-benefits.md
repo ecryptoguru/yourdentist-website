@@ -4,10 +4,10 @@ excerpt: "Mouthwash freshens breath and fights bacteria, but it is not a substit
 category: "Oral Hygiene"
 date: 2026-05-30
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Mouthwash is a popular oral hygiene product. It can freshen breath, reduce bacteria, and provide fluoride. However, many people use mouthwash incorrectly, thinking it replaces brushing and flossing. Mouthwash is a helpful addition, not a substitute. Studies show that using mouthwash alongside brushing and flossing can reduce plaque by up to 20% more than brushing alone. The Indian Dental Association recommends mouthwash as a supplementary oral hygiene measure, not a primary one.
+Mouthwash is a popular oral hygiene product. It can freshen breath, reduce bacteria, and provide fluoride. However, many people use mouthwash incorrectly, thinking it replaces brushing and flossing. Mouthwash is a helpful addition, not a substitute. The Indian Dental Association recommends mouthwash as a supplementary oral hygiene measure, not a primary one.
 
 In Bhubaneswar, many patients ask Dr. Dash whether they need mouthwash and which type is best. The answer depends on individual oral health needs. Some people benefit from fluoride mouthwash for cavity prevention, while others need antibacterial mouthwash for gum disease. The wide variety of mouthwashes available in Bhubaneswar pharmacies can be confusing, making professional guidance valuable.
 
@@ -159,6 +159,8 @@ Following a consistent routine maximises the benefits of mouthwash. Avoid using 
 - [Dental restoration](/services/dental-restoration/) — fillings for cavities
 - [Laser dentistry](/services/laser-dentistry/) — laser gum treatment
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — smile care
+
+Further reading · [NHS guidance on brushing and cleaning between teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/)
 
 ## Frequently asked questions
 

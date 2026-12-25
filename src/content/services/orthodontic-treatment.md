@@ -24,4 +24,6 @@ At a first visit, explain what you would like to change and ask how your bite af
 
 Ask about fitting, follow-up appointments, repairs and retainers. Check which items are included in the written estimate and how frequently you will need to travel to Bomikhal.
 
+[Compare braces and aligner costs in Bhubaneswar](/blog/braces-cost-bhubaneswar/).
+
 Read the [NHS guide to braces](https://www.nhs.uk/tests-and-treatments/braces/).

@@ -4,10 +4,10 @@ excerpt: "Root canal recovery is usually fast. Learn how soon you can return to 
 category: "Root Canal"
 date: 2026-07-09
 readTime: "9 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-One of the most practical questions after a root canal is, "How soon can I get back to work?" The good news is that root canal recovery is usually quick. Most patients treated by Dr. Arpita Dash at YourDentist Dental Clinic in Bhubaneswar return to normal activities the next day. Studies show that over 95% of root canal patients return to work within 24 to 48 hours of treatment.
+One of the most practical questions after a root canal is, "How soon can I get back to work?" The good news is that root canal recovery is usually quick. Most patients treated by Dr. Arpita Dash at YourDentist Dental Clinic in Bhubaneswar return to normal activities the next day.
 
 In Bhubaneswar, many patients delay root canal treatment because they worry about taking time off work. Understanding that recovery is typically just 1 to 2 days helps patients seek treatment sooner rather than postponing until the infection worsens.
 
@@ -145,6 +145,8 @@ Understanding your expected recovery time based on tooth type helps you plan you
 - [Crown and bridge](/services/crown-and-bridge/) — permanent crown after root canal
 - [Laser dentistry](/services/laser-dentistry/) — laser-assisted disinfection for faster healing
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning and checkups after recovery
+
+Further reading · [NHS guide to root canal treatment](https://www.nhs.uk/tests-and-treatments/root-canal-treatment/)
 
 ## Frequently asked questions
 

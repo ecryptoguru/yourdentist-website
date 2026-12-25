@@ -4,10 +4,10 @@ excerpt: "Dental anxiety is common in children. Learn practical tips to make den
 category: "Paediatric Dentistry"
 date: 2025-11-17
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Many children feel nervous about visiting the dentist. In fact, studies suggest that up to 20% of children experience significant dental anxiety. Negative experiences in early childhood can lead to lifelong dental anxiety, causing adults to avoid dental care and suffer preventable oral health problems. The good news is that with the right approach, dental visits can become calm, positive, and even enjoyable for children.
+Many children feel nervous about visiting the dentist. Negative experiences in early childhood can lead to lifelong dental anxiety, causing adults to avoid dental care and suffer preventable oral health problems. The good news is that with the right approach, dental visits can become calm, positive, and even enjoyable for children.
 
 In Bhubaneswar, many parents worry about their child's first dental visit. Some delay it for years, hoping the child will outgrow their fear. Unfortunately, delaying dental visits often leads to untreated cavities, pain, and more traumatic experiences later. The key is to start early, stay positive, and choose a dentist who understands children. Research shows that children who have positive dental experiences before age 5 are far less likely to develop dental anxiety as adults.
 
@@ -170,7 +170,7 @@ Dr. Dash selects the most appropriate technique based on your child's age, anxie
 ## Why choose YourDentist for anxious children
 
 - Child-friendly environment.
-- Experienced paediatric dentist, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Patient and gentle approach.
 - Behaviour management for nervous children.
 - Parent counselling and support.

@@ -4,10 +4,10 @@ excerpt: "Baby bottle tooth decay can damage baby teeth. Learn the causes, preve
 category: "Paediatric Dentistry"
 date: 2025-09-08
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Baby bottle tooth decay, also called early childhood caries, is a serious form of tooth decay that affects infants and toddlers. It happens when baby teeth are frequently exposed to sugary liquids for long periods, especially during sleep. This condition is alarmingly common in India, affecting up to 50% of preschool children in some regions. The WHO identifies early childhood caries as a significant public health problem worldwide.
+Baby bottle tooth decay, also called early childhood caries, is a serious form of tooth decay that affects infants and toddlers. It happens when baby teeth are frequently exposed to sugary liquids for long periods, especially during sleep. The WHO identifies early childhood caries as a significant public health problem worldwide.
 
 In Bhubaneswar, many parents are unaware that putting a baby to sleep with a bottle of milk or juice can cause severe tooth decay. The sugar pools around the teeth overnight, feeding bacteria that produce acids which destroy tooth enamel. Traditional practices of giving sweetened water or honey to infants also contribute. By the time parents notice the problem, significant damage may have already occurred.
 
@@ -136,7 +136,7 @@ Prevention is much cheaper and easier than treatment.
 - Child-friendly treatment if cavities occur.
 - Preventive fluoride and sealants.
 - Dietary guidance for parents.
-- Experienced paediatric dentist.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 
 ## Related dental services at YourDentist
 
@@ -144,6 +144,8 @@ Prevention is much cheaper and easier than treatment.
 - [Oral prophylaxis](/services/oral-prophylaxis/) — cleaning and fluoride
 - [Dental restoration](/services/dental-restoration/) — fillings for children
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — cosmetic care
+
+Further reading · [WHO guidance on sugar and tooth decay](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries/)
 
 ## Frequently asked questions
 

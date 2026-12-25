@@ -24,4 +24,6 @@ Tell Dr. Dash when the pain began and what triggers it. An examination and, wher
 
 Ask how many visits are likely and whether the estimate covers X-rays, the final filling and a crown if one is needed. A tooth that has been treated before may need a different plan.
 
+[Compare root canal costs in Bhubaneswar](/blog/root-canal-cost-bhubaneswar/).
+
 Read the [NHS patient guide to root canal treatment](https://www.nhs.uk/tests-and-treatments/root-canal-treatment/).

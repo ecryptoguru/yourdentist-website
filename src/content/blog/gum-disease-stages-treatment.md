@@ -4,12 +4,12 @@ excerpt: "Gum disease ranges from mild gingivitis to severe periodontitis. Learn
 category: "General Dental Health"
 date: 2026-03-14
 readTime: "7 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 Gum disease is one of the leading causes of tooth loss in adults. It starts silently with gum inflammation and can progress to damage the bone that supports teeth. Early detection and treatment can save your gums and teeth.
 
-In India, gum disease affects an estimated 60 to 70% of adults. Many people ignore bleeding gums, thinking it is normal. But bleeding gums are never normal — they are the first warning sign of gum disease. The good news is that gum disease is preventable and treatable at every stage.
+Many people ignore bleeding gums, thinking it is normal. But bleeding gums are never normal — they are the first warning sign of gum disease. The good news is that gum disease is preventable and treatable at every stage.
 
 At YourDentist Dental Clinic in Bhubaneswar, Dr. Arpita Dash diagnoses and treats gum disease at every stage. She uses modern techniques including laser gum therapy for more comfortable, effective treatment.
 

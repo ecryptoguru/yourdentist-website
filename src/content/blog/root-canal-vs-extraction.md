@@ -4,7 +4,7 @@ excerpt: "Root canal vs extraction: which is better for your tooth? Learn the pr
 category: "Root Canal"
 date: 2026-07-13
 readTime: "8 min read"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-25
 ---
 
 If a tooth is badly damaged, ask whether it can be restored. Compare root canal treatment and the final restoration with removal and any plans for replacing the tooth.
@@ -120,7 +120,7 @@ We do not push unnecessary treatments. If the tooth can be saved, we explain why
 - Single-sitting root canal treatment for most cases.
 - Laser-assisted disinfection for better outcomes.
 - Transparent cost estimates.
-- Experienced dental surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Full range of replacement options if extraction is needed.
 
 ## Related dental services at YourDentist
@@ -129,6 +129,8 @@ We do not push unnecessary treatments. If the tooth can be saved, we explain why
 - [Teeth extraction](/services/teeth-extraction/) — when extraction is the only option
 - [Dental implants](/services/dental-implants/) — replace teeth after extraction
 - [Crown and bridge](/services/crown-and-bridge/) — protect and restore teeth
+
+Further reading · [NHS guide to root canal treatment](https://www.nhs.uk/tests-and-treatments/root-canal-treatment/)
 
 ## Frequently asked questions
 
@@ -151,7 +153,7 @@ With proper care and a crown, a root canal-treated tooth can last a lifetime.
 Most patients experience mild soreness for 1 to 2 days, which is manageable with pain medication.
 
 ### Can a root canal fail and need extraction later?
-Yes, in about 5 to 10% of cases, a root canal may fail due to missed canals, reinfection, or a cracked root. If this happens, Dr. Dash can often retreat the tooth or recommend an apicoectomy. Extraction is the last resort.
+Yes. If symptoms return, ask a dentist to examine the tooth and discuss whether further treatment could help.
 
 ### How soon can I eat after a root canal or extraction?
 After a root canal, wait until the anesthesia wears off (2 to 3 hours) and eat soft foods. After extraction, wait 2 to 3 hours, avoid hot foods, and do not chew on the extraction side for at least a week.

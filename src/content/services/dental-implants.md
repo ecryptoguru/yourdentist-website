@@ -23,4 +23,6 @@ Bring any available scans and a list of medicines to your visit. Gum health, ava
 
 Ask about imaging, the implant itself, the connector, the crown and follow-up care. Check if extra procedures are expected, what the risks are and how healing affects the timing.
 
+[Compare implant costs in Bhubaneswar](/blog/dental-implants-cost-bhubaneswar/).
+
 Read the [FDA patient guide to implant benefits and risks](https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know).

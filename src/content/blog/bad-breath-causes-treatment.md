@@ -4,10 +4,10 @@ excerpt: "Bad breath or halitosis can be embarrassing. Learn the causes, home re
 category: "Oral Hygiene"
 date: 2025-09-15
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Bad breath, also called halitosis, is a common problem that affects confidence and social interactions. In most cases, it originates in the mouth from bacteria, food particles, or gum disease. The good news is that bad breath is usually treatable. Studies estimate that up to 50% of adults experience bad breath at some point, with tongue coating and gum disease being the most common causes.
+Bad breath, also called halitosis, is a common problem that affects confidence and social interactions. In most cases, it originates in the mouth from bacteria, food particles, or gum disease. The good news is that bad breath is usually treatable.
 
 In Bhubaneswar, many people with bad breath are unaware they have it, or they try to mask it with mouthwash instead of treating the underlying cause. Bad breath can strain personal and professional relationships. Identifying and treating the root cause is far more effective than temporary fixes.
 
@@ -133,7 +133,7 @@ See your dentist if:
 
 | Source | Examples | Treatment |
 | --- | --- | --- |
-| Oral (90% of cases) | Tongue coating, gum disease, cavities | Dental treatment |
+| Oral | Tongue coating, gum disease, cavities | Dental treatment |
 | ENT | Tonsil stones, sinus infection | ENT consultation |
 | Gastrointestinal | Acid reflux, H. pylori | Gastroenterologist |
 | Systemic | Diabetes, liver/kidney disease | Physician |
@@ -168,6 +168,8 @@ Following this routine consistently prevents most cases of bad breath.
 - [Dental restoration](/services/dental-restoration/) — fillings and restorations
 - [Laser dentistry](/services/laser-dentistry/) — laser gum therapy
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — smile and gum aesthetics
+
+Further reading · [NHS advice on bad breath and tongue cleaning](https://www.nhs.uk/symptoms/bad-breath/)
 
 ## Frequently asked questions
 

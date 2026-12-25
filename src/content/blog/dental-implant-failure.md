@@ -4,7 +4,7 @@ excerpt: "What to discuss with your dentist if an implant feels loose or painful
 category: "Dental Implants"
 date: 2025-12-31
 readTime: "7 min read"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-25
 ---
 
 If an implant feels loose or painful, contact your dental provider promptly. A dentist can check whether the problem involves the implant, the connector or the crown.
@@ -136,7 +136,7 @@ Early diagnosis and treatment are always less expensive than implant removal and
 
 ## Why choose YourDentist for implant care in Bhubaneswar
 
-- Experienced implant surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - CBCT imaging for accurate diagnosis.
 - Laser-assisted treatment for peri-implantitis.
 - Bone grafting expertise for implant replacement.

@@ -4,10 +4,10 @@ excerpt: "Cavities are preventable with the right habits. Learn 10 dentist-appro
 category: "Oral Hygiene"
 date: 2026-04-09
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Cavities are one of the most common dental problems, but they are also one of the most preventable. Tooth decay happens when bacteria in plaque produce acids that dissolve enamel. With the right habits, you can prevent cavities and avoid fillings, root canals, and extractions. In India, dental cavities affect over 70% of adults and nearly 50% of children, making it one of the most widespread health issues.
+Cavities are one of the most common dental problems, but they are also one of the most preventable. Tooth decay happens when bacteria in plaque produce acids that dissolve enamel. With the right habits, you can prevent cavities and avoid fillings, root canals, and extractions.
 
 In Bhubaneswar, many patients only visit the dentist when they experience pain, by which time cavities have already formed. Preventive care is far more effective and affordable than treatment. Simple daily habits, combined with regular dental visits, can keep your teeth cavity-free for life.
 
@@ -144,6 +144,8 @@ Prevention is always more affordable than treatment.
 - [Paediatric dentistry](/services/paediatric-dentistry/) — preventive care for children
 - [Root canal treatment](/services/root-canal-treatment/) — treatment for deep decay
 
+Further reading · [CDC guide to dental sealants](https://www.cdc.gov/oral-health/prevention/about-dental-sealants.html)
+
 ## Frequently asked questions
 
 ### Can cavities be prevented completely?
@@ -153,7 +155,7 @@ Yes, most cavities can be prevented with good oral hygiene, a low-sugar diet, fl
 Brush twice daily for two minutes, and floss once a day.
 
 ### Do dental sealants prevent cavities?
-Yes, sealants reduce the risk of cavities on chewing surfaces by up to 80%.
+Yes. Sealants help protect the grooves on the chewing surfaces of back teeth. Ask the dentist whether they are suitable.
 
 ### Is fluoride safe?
 Yes, fluoride is safe and effective when used as directed. It strengthens enamel and prevents cavities.

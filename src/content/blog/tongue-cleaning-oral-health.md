@@ -4,10 +4,10 @@ excerpt: "Cleaning your tongue removes bacteria, prevents bad breath, and improv
 category: "Oral Hygiene"
 date: 2026-08-26
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Most people brush their teeth twice a day, but many forget to clean their tongue. The tongue has tiny bumps called papillae that trap bacteria, dead cells, and food particles. This coating is one of the main causes of bad breath and can also affect taste. Research shows that the tongue harbours up to 50% of the bacteria in the mouth, making it a major contributor to oral health problems.
+Most people brush their teeth twice a day, but many forget to clean their tongue. The tongue has tiny bumps called papillae that trap bacteria, dead cells, and food particles. This coating is one of the main causes of bad breath and can also affect taste.
 
 In Bhubaneswar, many patients are surprised to learn that their persistent bad breath is not caused by their teeth but by their tongue. Even with regular brushing and flossing, skipping tongue cleaning leaves a significant source of bacteria untouched. Adding tongue cleaning to your daily routine takes less than a minute but has a major impact on oral health. In Indian culture, tongue scraping has been a traditional practice using copper or steel scrapers, but many people have moved away from this habit.
 
@@ -116,7 +116,7 @@ See a dentist if you notice:
 
 ## Tongue cleaning and bad breath
 
-Studies show that tongue cleaning can reduce bad breath by up to 50%. Combined with brushing and flossing, it is one of the most effective ways to maintain fresh breath.
+Gentle tongue cleaning can help with bad breath. If the problem persists, ask a dentist to check for other causes.
 
 ## Complete oral hygiene routine with tongue cleaning
 
@@ -157,6 +157,8 @@ Monitoring your tongue's appearance can provide early warning signs of oral and 
 - [Dental restoration](/services/dental-restoration/) — fillings and restorations
 - [Laser dentistry](/services/laser-dentistry/) — laser gum treatment
 - [Aesthetic dentistry](/services/aesthetic-dentistry/) — smile aesthetics
+
+Further reading · [NHS advice on bad breath and tongue cleaning](https://www.nhs.uk/symptoms/bad-breath/)
 
 ## Frequently asked questions
 

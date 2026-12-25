@@ -4,10 +4,10 @@ excerpt: "Mouth ulcers are painful but usually harmless. Learn common causes, ho
 category: "General Dental Health"
 date: 2026-05-26
 readTime: "8 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
-Mouth ulcers, also called canker sores, are small, painful sores that form inside the mouth. They are not contagious and usually heal on their own within 1 to 2 weeks. However, frequent or large ulcers may need treatment. Studies show that up to 25% of adults experience recurrent mouth ulcers, making them one of the most common oral health problems.
+Mouth ulcers, also called canker sores, are small, painful sores that form inside the mouth. They are not contagious and usually heal on their own within 1 to 2 weeks. However, frequent or large ulcers may need treatment.
 
 In Bhubaneswar, many patients suffer from mouth ulcers triggered by stress, spicy food, nutritional deficiencies, or minor injuries from brushing. The local diet, which often includes spicy and acidic foods, can contribute to ulcer formation. While most ulcers are harmless, they can be extremely painful and interfere with eating, drinking, and speaking. Understanding the cause is key to preventing recurrent ulcers.
 

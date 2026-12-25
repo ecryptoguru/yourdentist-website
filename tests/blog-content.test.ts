@@ -34,6 +34,17 @@ describe('blog content integrity', () => {
     expect(files.length).toBe(107);
   });
 
+  it('keeps a source alongside numerical percentage claims', () => {
+    for (const file of files) {
+      const content = readFileSync(join(blogDir, file), 'utf8');
+      for (const paragraph of content.split('\n\n')) {
+        if (/\d\s*%/.test(paragraph)) {
+          expect(paragraph, file).toMatch(/\]\(https:\/\//);
+        }
+      }
+    }
+  });
+
   it('should have valid frontmatter with required fields in every post', () => {
     for (const file of files) {
       const parsed = parseFrontmatter(readFileSync(join(blogDir, file), 'utf8'));

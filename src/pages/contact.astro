@@ -23,8 +23,9 @@ import ContactSection from '@/components/sections/ContactSection.astro';
           Visit us in <span class="text-gradient-teal">Bomikhal</span>
         </h1>
         <p class="speakable-summary text-slate-600 dark:text-warm-400 max-w-2xl mx-auto text-[15px] leading-relaxed">
-          {clinicInfo.name} is beside Shibani Enclave on E Canal Road. {clinicInfo.visitPolicy}
-          Call or send a WhatsApp request. Staff will confirm your time.
+          {doctor.name} now sees patients at {clinicInfo.name}, {clinicInfo.address}.
+          The former Saheed Nagar clinic has moved here. A general check-up costs ₹{clinicInfo.fee}.
+          {clinicInfo.visitPolicy} Staff confirm appointment requests by phone or WhatsApp.
           <a class="inline-block p-3 underline underline-offset-4" href="/or/contact/" lang="or">ଓଡ଼ିଆରେ କ୍ଲିନିକ୍ ସୂଚନା</a>
           <a class="block py-3 underline underline-offset-4" href="#entrance">See the entrance, parking and access details</a>
         </p>

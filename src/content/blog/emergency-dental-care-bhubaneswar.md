@@ -4,7 +4,7 @@ excerpt: "Need emergency dental care in Bhubaneswar? YourDentist handles severe 
 category: "Local Guide"
 date: 2026-02-24
 readTime: "6 min read"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-25
 ---
 
 **For heavy bleeding that will not stop or severe swelling affecting breathing, seek emergency hospital care immediately.** Do not wait for a clinic reply. [NHS emergency dental guidance](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/)
@@ -97,7 +97,7 @@ Our goal is to stop pain and stabilise the problem. Some emergencies can be full
 
 - Quick assessment and pain relief.
 - Digital X-rays for fast diagnosis.
-- Experienced dental surgeon, Dr. Arpita Dash.
+- Consultation with Dr. Arpita Dash in Bomikhal.
 - Single-sitting root canal for infected teeth when appropriate.
 - Central Bomikhal location reachable from Saheed Nagar, Rasulgarh, and KIIT.
 - Open Tuesday to Sunday, including Sunday evening.

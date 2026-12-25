@@ -104,7 +104,19 @@ export const testimonials = [
   },
 ];
 
+export const entrancePhotos = [
+  { id: 7, caption: "Daytime", src: "/images/gallery/bomikhal-day.webp", alt: "Red Yourdentist sign and steps to the glass entrance in Bomikhal by day" },
+  { id: 8, caption: "Evening", src: "/images/gallery/bomikhal-evening.webp", alt: "Illuminated Yourdentist entrance in Bomikhal in the evening" },
+];
+
+export const clinicPhotos = [
+  ...entrancePhotos,
+  { id: 9, src: "/images/hero-welcome.jpg", alt: "Dental chair beneath the tooth-shaped ceiling light in the treatment room" },
+  { id: 10, src: doctor.image, alt: "Dr. Arpita Dash at her consultation desk" },
+];
+
 export const galleryImages = [
+  ...clinicPhotos,
   { id: 1, src: "/images/gallery/Image-2.jpeg", alt: "Reception at YourDentist in Bomikhal" },
   { id: 2, src: "/images/gallery/Image-7.jpeg", alt: "Waiting area beside reception" },
   { id: 3, src: "/images/gallery/Image-11.jpeg", alt: "Dental chair and examination light" },

@@ -95,14 +95,16 @@ describe('built dist schema output', () => {
 
     it('does not preload the hero image on non-home pages', () => {
       const html = read('blog/root-canal-cost-bhubaneswar/index.html');
-      expect(html).not.toContain('hero-welcome');
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      expect(doc.querySelector('link[rel="preload"][as="image"]')).toBeNull();
     });
   });
 
   describeIf('homepage', () => {
     it('preloads the dentist portrait', () => {
       const html = read('index.html');
-      expect(html).toContain('/images/gallery/1.jpg');
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      expect(doc.querySelector('link[rel="preload"][as="image"]')?.getAttribute('href')).toBe('/images/gallery/1.jpg');
       expect(html).not.toContain('src="/images/hero-welcome.jpeg"');
     });
   });

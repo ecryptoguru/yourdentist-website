@@ -95,10 +95,14 @@ it.skipIf(!existsSync('dist/index.html'))('publishes the walk-in policy in visib
   }
 });
 
-it.skipIf(!existsSync('dist/index.html'))('shows the entrance and current visit details alongside the older sign', () => {
+it.skipIf(!existsSync('dist/index.html'))('shows both entrance views and current visit details', () => {
   const doc = new DOMParser().parseFromString(readFileSync('dist/contact/index.html', 'utf8'), 'text/html');
   const entrance = doc.querySelector('#entrance');
-  expect(entrance?.querySelector('img')?.alt).toContain('Bomikhal');
+  const images = Array.from(entrance!.querySelectorAll('img'));
+  expect(images.map(img => img.getAttribute('src'))).toEqual([
+    '/images/gallery/bomikhal-day.webp', '/images/gallery/bomikhal-evening.webp',
+  ]);
+  for (const img of images) expect(img.alt).toContain('Bomikhal');
   for (const detail of ['8:30 PM', 'no wheelchair-accessible entrance', 'Free on-site parking and free street parking are available', 'We accept cash and UPI.', 'do not offer home visits']) {
     expect(entrance?.textContent).toContain(detail);
   }

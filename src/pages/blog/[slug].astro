@@ -11,8 +11,6 @@ import { parseFaq, countWords, extractToc } from '@/lib/blog-faq';
 import { slugifyCategory } from '@/lib/blog-categories';
 import { SITE_URL } from '@/lib/site';
 import { jsonLd } from '@/lib/json-ld';
-import { Image } from 'astro:assets';
-import entrance from '@/assets/yourdentist-bomikhal-entrance.jpeg';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -187,12 +185,12 @@ const faqLd = {
 
         {categorySlug === 'local-guide' && (
           <figure class="flex flex-wrap sm:flex-nowrap items-center gap-4 mb-8 rounded-xl bg-cream dark:bg-warm-700/40 p-4 border border-slate-200 dark:border-warm-600">
-            <Image src={entrance} width={408} loading="lazy"
+            <img src="/images/gallery/bomikhal-day-small.webp" width="408" height="544" loading="lazy"
               alt="Red Yourdentist sign above the glass entrance and steps in Bomikhal"
               class="w-36 sm:w-40 h-auto rounded-lg shrink-0" />
             <figcaption class="text-sm text-slate-700 dark:text-warm-200">
-              Look for this entrance beside Shibani Enclave on E Canal Road. The lower sign displays older hours. Follow the current times above.
-              <a href="/contact/#entrance" class="block py-2 font-semibold underline underline-offset-4 text-teal-800 dark:text-teal-300">View the full photo and parking details</a>
+              Look for this entrance beside Shibani Enclave on E Canal Road.
+              <a href="/contact/#entrance" class="block py-2 font-semibold underline underline-offset-4 text-teal-800 dark:text-teal-300">See daytime and evening photos and parking details</a>
             </figcaption>
           </figure>
         )}

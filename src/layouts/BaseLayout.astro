@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { clinicInfo, doctor, faqItems, serviceList } from '@/lib/data';
+import { clinicInfo, clinicPhotos, doctor, faqItems, serviceList } from '@/lib/data';
 import { SITE_URL } from '@/lib/site';
 import { jsonLd } from '@/lib/json-ld';
 import EmergencyBanner from '@/components/EmergencyBanner.astro';
@@ -46,7 +46,7 @@ const dentistSchema = {
   url: SITE_URL,
   telephone: clinicInfo.phone,
   email: clinicInfo.email,
-  image: `${SITE_URL}/images/gallery/Image-2.jpeg`,
+  image: clinicPhotos.map(photo => SITE_URL + photo.src),
   logo: SITE_URL + clinicInfo.logo,
   hasMap: clinicInfo.mapUrl,
   sameAs: [clinicInfo.mapUrl, ...Object.values(clinicInfo.socialProfiles)],

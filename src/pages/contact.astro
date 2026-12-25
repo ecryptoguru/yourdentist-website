@@ -1,7 +1,5 @@
 ---
-import { Image } from 'astro:assets';
-import entrance from '@/assets/yourdentist-bomikhal-entrance.jpeg';
-import { clinicInfo, doctor } from '@/lib/data';
+import { clinicInfo, doctor, entrancePhotos } from '@/lib/data';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
@@ -40,18 +38,25 @@ import ContactSection from '@/components/sections/ContactSection.astro';
         <a class="py-3 underline" href="/blog/dental-clinic-near-saheed-nagar/">From the old Saheed Nagar clinic</a>
       </div>
     </nav>
-    <section id="entrance" aria-labelledby="entrance-title" class="max-w-4xl mx-auto px-5 py-12 grid md:grid-cols-[17rem_1fr] gap-7 md:gap-12 items-center">
+    <section id="entrance" aria-labelledby="entrance-title" class="max-w-4xl mx-auto px-5 py-12 grid md:grid-cols-[minmax(0,1fr)_1.2fr] gap-7 md:gap-12 items-center">
       <div class="md:order-last space-y-4 text-slate-700 dark:text-warm-200 leading-relaxed">
         <h2 id="entrance-title" class="font-heading text-3xl font-semibold text-slate-900 dark:text-warm-100">Finding the entrance</h2>
         <p>Beside Shibani Enclave on E Canal Road, look for the glass door below the red Yourdentist sign.</p>
         <p>{clinicInfo.access} We see patients at the clinic only and do not offer home visits.</p>
         <p>{clinicInfo.payments}</p>
-        <p><strong>Current hours</strong><br />{clinicInfo.days}<br />{clinicInfo.hours}<br />{clinicInfo.closed}. The lower sign shows an earlier closing time.</p>
+        <p><strong>Current hours</strong><br />{clinicInfo.days}<br />{clinicInfo.hours}<br />{clinicInfo.closed}.</p>
         <a class="inline-block py-3 font-semibold underline underline-offset-4 text-teal-800 dark:text-teal-300" href={clinicInfo.phoneLink}>Call {clinicInfo.phone} before travelling</a>
       </div>
-      <Image src={entrance} width={816} widths={[408, 816]} sizes="(min-width: 768px) 272px, min(100vw, 384px)" loading="lazy"
-        alt="The red Yourdentist sign above the glass entrance and steps in Bomikhal"
-        class="w-full max-w-sm mx-auto h-auto rounded-2xl" />
+      <div class="grid grid-cols-2 gap-3">
+        {entrancePhotos.map(({ src, alt, caption }) => (
+          <figure>
+            <a href={src} class="block rounded-xl overflow-hidden">
+              <img src={src} alt={alt} width="1086" height="1448" loading="lazy" class="w-full h-auto" />
+            </a>
+            <figcaption class="mt-2 text-center text-sm">{caption}</figcaption>
+          </figure>
+        ))}
+      </div>
     </section>
   </main>
   <Footer />

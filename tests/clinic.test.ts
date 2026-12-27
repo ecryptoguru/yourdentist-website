@@ -199,3 +199,18 @@ it.skipIf(!existsSync('dist/index.html'))('publishes reciprocal Odia visit infor
   expect(person.sameAs).toContain(expert);
   expect(about.querySelector('a[href="' + expert + '"]')).not.toBeNull();
 });
+
+it.skipIf(!existsSync('dist/index.html'))('describes the visible clinic photos and links to entrance details', () => {
+  const doc = new DOMParser().parseFromString(readFileSync('dist/gallery/index.html', 'utf8'), 'text/html');
+  const gallery = Array.from(doc.querySelectorAll('script[type="application/ld+json"]'))
+    .map(script => JSON.parse(script.textContent!))
+    .find(schema => schema['@type'] === 'ImageGallery');
+  const photos = Array.from(doc.querySelectorAll<HTMLImageElement>('#gallery-grid-full img'));
+  expect(photos.length).toBeGreaterThanOrEqual(4);
+  expect(gallery.image).toEqual(photos.map(img => ({
+    '@type': 'ImageObject',
+    contentUrl: SITE_URL + img.getAttribute('src'),
+    caption: img.alt,
+  })));
+  expect(doc.querySelector('main a[href="/contact/#entrance"]')).toBeTruthy();
+});

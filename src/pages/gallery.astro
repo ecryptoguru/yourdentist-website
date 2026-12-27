@@ -4,23 +4,43 @@ import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import GalleryGrid from '@/components/sections/GalleryGrid.astro';
+import { galleryImages } from '@/lib/data';
+import { jsonLd } from '@/lib/json-ld';
+import { absoluteUrl } from '@/lib/site';
+
+const gallerySchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ImageGallery',
+  '@id': absoluteUrl('/gallery/'),
+  about: { '@id': absoluteUrl('/#organization') },
+  image: galleryImages.map(({ src, alt }) => ({
+    '@type': 'ImageObject',
+    contentUrl: absoluteUrl(src),
+    caption: alt,
+  })),
+};
 ---
 
 <BaseLayout
   title="Dental Clinic Gallery in Bhubaneswar | Yourdentist Dental Clinic"
   description="Browse daytime and evening entrance photos, meet Dr. Arpita Dash and see the treatment rooms at Yourdentist Dental Clinic in Bomikhal before planning your visit."
 >
+  <script slot="head" type="application/ld+json" is:inline set:html={jsonLd(gallerySchema)} />
   <Header />
   <main class="flex-1 pt-36">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Gallery', href: '/gallery/' }]} />
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
-      <div class="text-center mb-16 lg:mb-20 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+      <div class="text-center mb-8 md:mb-10 reveal">
         <span class="text-teal-700 dark:text-teal-400 font-medium text-sm tracking-[0.15em] uppercase">Gallery</span>
         <h1 class="font-heading text-4xl sm:text-5xl lg:text-[56px] font-semibold text-slate-900 dark:text-warm-100 mt-4 mb-5 tracking-tight leading-[1.1]">
-          Our <span class="text-gradient-teal">Clinic</span>
+          Our clinic in <span class="text-gradient-teal">Bomikhal</span>
         </h1>
-        <p class="text-slate-500 dark:text-warm-400 max-w-2xl mx-auto text-[15px] leading-relaxed">
-          Take a look at our modern facilities designed for your comfort and care.
+        <p class="text-slate-700 dark:text-warm-200 max-w-2xl mx-auto text-[15px] leading-relaxed">
+          Look for the red Yourdentist sign beside Shibani Enclave on E Canal Road, Bhubaneswar.
+          Steps lead up to the glass door.
+        </p>
+        <p class="mt-3">
+          <a href="/contact/#entrance" class="inline-block py-2 font-semibold underline underline-offset-4 text-teal-800 dark:text-teal-300">Check opening hours, parking and entrance access</a>
         </p>
       </div>
       <GalleryGrid />
